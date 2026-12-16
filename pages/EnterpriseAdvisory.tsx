@@ -8,8 +8,8 @@ const content = {
   heroImage: 'https://i.postimg.cc/xjRrkZYh/image.png',
   sections: [
     {
-      title: 'Package Investment',
-      content: '$10,000 / month',
+      title: 'Engagement Fee',
+      content: 'Tailored to your markets and scope. Book a call to receive a proposal.',
       isDark: true,
     },
     {

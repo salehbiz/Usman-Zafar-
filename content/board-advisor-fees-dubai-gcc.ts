@@ -20,7 +20,7 @@ const content = `<div class="article-body">
 <tbody>
 <tr><td>Independent / non-executive director (listed company)</td><td>Votes on the board, sits on committees, carries legal duties</td><td>Annual retainer plus committee and meeting fees, approved by shareholders</td><td>UAE: USD 40,000–120,000 base retainer; Saudi Arabia: USD 30,000–100,000 <sup><a href="#src-1">[1]</a></sup></td></tr>
 <tr><td>Advisory board member (startup or scale-up)</td><td>Monthly meetings, introductions, occasional projects. No vote</td><td>Equity vesting over two years, sometimes with a small cash fee</td><td>0.10%–1.00% of the company, by stage and involvement <sup><a href="#src-5">[5]</a></sup></td></tr>
-<tr><td>Retained board advisor / market accelerator</td><td>Strategy, C-level introductions, deal support and board reporting for a defined market</td><td>Monthly retainer, sometimes with a success element</td><td>My own packages: USD 2,500–10,000 per month (see below)</td></tr>
+<tr><td>Retained board advisor / market accelerator</td><td>Strategy, C-level introductions, deal support and board reporting for a defined market</td><td>Monthly retainer, sometimes with a success element</td><td>Set by scope, markets and level of access; usually agreed in a written proposal</td></tr>
 <tr><td>Fractional CSO or CEO</td><td>Runs a function or a regional launch part-time, inside the team</td><td>Monthly retainer for a set number of days</td><td>Priced on days per month and scope; no reliable public benchmark</td></tr>
 </tbody>
 </table>
@@ -95,23 +95,23 @@ const content = `<div class="article-body">
 
 <p>Track record is the one buyers check least. For context, my own includes delivering 100+ transformation programmes worth more than US$200 million as a former UAE public-sector CIO, and securing more than AED 50 million in GCC public-sector contracts as UAE Country Manager for ]init[ AG. In October 2026 I joined Meridian Ventures as Senior Board Advisor, with a mandate covering private equity, enterprise and government across all six GCC states. You can read the details in my <a href="/board-engagements">board engagements</a>.</p>
 
-<h2>How I price retained board advisory</h2>
+<h2>How I structure retained board advisory</h2>
 
-<p>I publish my prices because buyers deserve to compare like with like. Through World Business Hub in Dubai, retained board advisory runs on four monthly packages:</p>
+<p>Through World Business Hub in Dubai, retained board advisory runs on four monthly packages. The fee for each is set after a first call, because it depends on which markets you are entering, which sectors you sell into and how much senior access you need.</p>
 
 <div class="table-wrap">
 <table>
-<thead><tr><th>Package</th><th>Monthly fee</th><th>Access</th></tr></thead>
+<thead><tr><th>Package</th><th>Best for</th><th>Access</th></tr></thead>
 <tbody>
-<tr><td><a href="/essential-market-entry">Essential Market Entry</a></td><td>USD 2,500</td><td>5 qualified introductions per month</td></tr>
-<tr><td><a href="/growth-acceleration">Growth Acceleration</a></td><td>USD 5,000</td><td>8–10 introductions per month</td></tr>
-<tr><td><a href="/premium-strategic">Premium Strategic Advisory</a></td><td>USD 7,000</td><td>12–15 introductions per month</td></tr>
-<tr><td><a href="/enterprise-advisory">Enterprise Board Advisory</a></td><td>USD 10,000</td><td>5–7 meetings per week</td></tr>
+<tr><td><a href="/essential-market-entry">Essential Market Entry</a></td><td>Testing demand in one market</td><td>5 qualified introductions per month</td></tr>
+<tr><td><a href="/growth-acceleration">Growth Acceleration</a></td><td>Scaling with a KPI-driven plan</td><td>8–10 introductions per month</td></tr>
+<tr><td><a href="/premium-strategic">Premium Strategic Advisory</a></td><td>C-level and government access, PPP/BOT</td><td>12–15 introductions per month</td></tr>
+<tr><td><a href="/enterprise-advisory">Enterprise Board Advisory</a></td><td>End-to-end regional execution</td><td>5–7 meetings per week</td></tr>
 </tbody>
 </table>
 </div>
 
-<p>Each package is built around a market plan, a monthly cadence of qualified introductions and regular reporting to your team and board. The aim is simple: give you a senior representative in the region without making you hire a regional sales team first. More detail is on the <a href="/board-advisory">Board Advisory Platform</a> page.</p>
+<p>Each package is built around a market plan, a monthly cadence of qualified introductions and regular reporting to your team and board. The aim is simple: give you a senior representative in the region without making you hire a regional sales team first. More detail is on the <a href="/board-advisory">Board Advisory Platform</a> page, or you can <a href="/contact">book a call</a> for a tailored proposal.</p>
 
 <h2>Seven questions to ask before you sign</h2>
 <ol>

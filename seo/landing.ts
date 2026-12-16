@@ -35,7 +35,7 @@ export const LANDING_PAGES: LandingPageData[] = [
     h1: 'Board Advisory for Companies Scaling into the GCC & MENA',
     intro: 'Dr. Usman Zafar sits on and advises the boards of technology companies, investment groups and government-linked organisations entering the Middle East. Through World Business Hub (WBH) in Dubai, he gives your board direct access to C-level decision makers, a market-entry plan your team can execute, and a senior representative on the ground — without building a regional sales team first.',
     seoTitle: 'Board Advisory Platform for GCC & MENA | Dr. Usman Zafar, Dubai',
-    seoDescription: 'Board advisory, non-executive director and C-level market acceleration for companies entering the UAE, Saudi Arabia and the wider GCC. Four packages from $2,500/month.',
+    seoDescription: 'Board advisory, non-executive director and C-level market acceleration for companies entering the UAE, Saudi Arabia and the wider GCC. Four advisory packages, tailored to scope.',
     breadcrumb: 'Board Advisory',
     serviceType: 'Board advisory and market acceleration',
     areaServed: [...GCC, 'Middle East', 'North Africa', 'Africa', 'Asia Pacific'],
@@ -77,7 +77,7 @@ export const LANDING_PAGES: LandingPageData[] = [
     ],
     faqs: [
       { q: 'What is the difference between a board advisor and a non-executive director?', a: 'A non-executive director is a formal board member with voting rights and fiduciary duties. A board advisor sits alongside the board without those legal duties and focuses on strategy, access and execution. Dr. Zafar serves in both capacities depending on the company, its jurisdiction and its stage.' },
-      { q: 'How much does board advisory cost?', a: 'Engagements are structured as monthly retainers: Essential Market Entry at $2,500/month, Growth Acceleration at $5,000/month, Premium Strategic Advisory at $7,000/month and Enterprise Board Advisory at $10,000/month. Each includes a 12-month plan, a defined number of C-level introductions and regular reporting.' },
+      { q: 'How much does board advisory cost?', a: 'Engagements are structured as monthly retainers across four packages: Essential Market Entry, Growth Acceleration, Premium Strategic Advisory and Enterprise Board Advisory. Fees depend on markets, scope and access, and are shared in a tailored proposal after a first call. Each package includes a 12-month plan, a defined number of C-level introductions and regular reporting.' },
       { q: 'Which countries do you cover?', a: 'The core focus is the six GCC states — the UAE, Saudi Arabia, Qatar, Bahrain, Kuwait and Oman — with wider coverage across the Middle East, North Africa, Africa and Asia Pacific.' },
       { q: 'Do we need a local sales team before starting?', a: 'No. The model is designed so you can validate demand and win first accounts through board-level access before committing to local hires or an entity.' },
     ],
@@ -117,7 +117,7 @@ export const LANDING_PAGES: LandingPageData[] = [
       },
       {
         title: 'Engagement options',
-        body: 'Start with Essential Market Entry ($2,500/month) to validate the market with five key introductions a month, or move straight to Growth, Premium or Enterprise advisory when you need a full KPI-driven plan, 8 to 15+ introductions a month and board-level reporting.',
+        body: 'Start with Essential Market Entry to validate the market with five key introductions a month, or move straight to Growth, Premium or Enterprise advisory when you need a full KPI-driven plan, 8 to 15+ introductions a month and board-level reporting.',
       },
     ],
     faqs: [
@@ -160,7 +160,7 @@ export const LANDING_PAGES: LandingPageData[] = [
       },
       {
         title: 'Best-fit packages',
-        body: 'Saudi engagements typically start at Premium Strategic Advisory ($7,000/month), which includes 12–15 introductions a month and PPP/BOT advisory support, or Enterprise Board Advisory ($10,000/month) for end-to-end funding and project execution.',
+        body: 'Saudi engagements typically start at Premium Strategic Advisory, which includes 12–15 introductions a month and PPP/BOT advisory support, or Enterprise Board Advisory for end-to-end funding and project execution.',
       },
     ],
     faqs: [
@@ -321,7 +321,7 @@ export const LANDING_PAGES: LandingPageData[] = [
       },
     ],
     faqs: [
-      { q: 'Which package includes PPP/BOT support?', a: 'PPP and BOT advisory is included in Premium Strategic Advisory ($7,000/month) and Enterprise Board Advisory ($10,000/month).' },
+      { q: 'Which package includes PPP/BOT support?', a: 'PPP and BOT advisory is included in Premium Strategic Advisory and Enterprise Board Advisory.' },
     ],
     related: ['/pages/smart-cities-strategic-advisory', '/saudi-arabia-market-entry', '/premium-strategic', '/board-advisory'],
     engagements: ['tr1ton-group', 'init-ag-gcc-public-sector', 'locus-chain'],
@@ -339,17 +339,17 @@ export const LINK_LABELS: Record<string, string> = {
   '/fractional-cso-mena': 'Fractional CSO for MENA',
   '/ppp-bot-advisory': 'PPP & BOT Advisory',
   '/board-engagements': 'Board Engagements',
-  '/enterprise-advisory': 'Enterprise Board Advisory ($10,000/mo)',
-  '/premium-strategic': 'Premium Strategic Advisory ($7,000/mo)',
-  '/growth-acceleration': 'Growth Acceleration ($5,000/mo)',
-  '/essential-market-entry': 'Essential Market Entry ($2,500/mo)',
+  '/enterprise-advisory': 'Enterprise Board Advisory',
+  '/premium-strategic': 'Premium Strategic Advisory',
+  '/growth-acceleration': 'Growth Acceleration',
+  '/essential-market-entry': 'Essential Market Entry',
   '/pages/smart-cities-strategic-advisory': 'Smart Cities Strategic Advisory',
   '/blogs/board-advisor-fees-dubai-gcc': 'Guide: Board Advisor Fees in Dubai & the GCC',
 };
 
 export const PACKAGES = [
-  { path: '/essential-market-entry', name: 'Essential Market Entry', price: '$2,500', note: '5 introductions/month' },
-  { path: '/growth-acceleration', name: 'Growth Acceleration', price: '$5,000', note: '8–10 introductions/month' },
-  { path: '/premium-strategic', name: 'Premium Strategic Advisory', price: '$7,000', note: '12–15 introductions/month' },
-  { path: '/enterprise-advisory', name: 'Enterprise Board Advisory', price: '$10,000', note: '5–7 meetings/week' },
+  { path: '/essential-market-entry', name: 'Essential Market Entry', price: 'Fee on request', note: '5 introductions/month' },
+  { path: '/growth-acceleration', name: 'Growth Acceleration', price: 'Fee on request', note: '8–10 introductions/month' },
+  { path: '/premium-strategic', name: 'Premium Strategic Advisory', price: 'Fee on request', note: '12–15 introductions/month' },
+  { path: '/enterprise-advisory', name: 'Enterprise Board Advisory', price: 'Fee on request', note: '5–7 meetings/week' },
 ];
