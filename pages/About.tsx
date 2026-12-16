@@ -6,14 +6,14 @@ import {
   GraduationCap, BookOpen, Users
 } from 'lucide-react';
 
-const WORK_EXPERIENCE: { id: number; role: string; company: string; period: string; location: string; logo?: string; initials?: string; impact: string[]; skills: string[] }[] = [
+const WORK_EXPERIENCE: { id: number; role: string; company: string; period: string; location: string; logo?: string; initials?: string; icon?: 'mic'; impact: string[]; skills: string[] }[] = [
   {
     id: 1,
     role: "Chief Executive Officer",
     company: "World Business Hub (WBH)",
     period: "Dec 2019 – Present",
     location: "Dubai, UAE",
-    logo: "https://i.postimg.cc/qvN55XHt/image.png",
+    logo: "/logos/wbh.png",
     impact: [
       "Delivered a US$200M+ portfolio of government and enterprise technology programmes across 20+ countries.",
       "C-level market acceleration: helping international companies enter and scale in the UAE, GCC, Africa and emerging markets without building large sales teams.",
@@ -27,7 +27,7 @@ const WORK_EXPERIENCE: { id: number; role: string; company: string; period: stri
   {
     id: 2,
     role: "Board Advisor (Public Sector CIO Practice)",
-    company: "Meridian Ventures", initials: "MV",
+    company: "Meridian Ventures", initials: "MV", logo: "/logos/meridian-ventures.jpg",
     period: "Oct 2026 – Present",
     location: "Dubai, UAE",
     impact: [
@@ -41,7 +41,7 @@ const WORK_EXPERIENCE: { id: number; role: string; company: string; period: stri
   {
     id: 3,
     role: "Strategic Board Advisor",
-    company: "HaiSaoi", initials: "HS",
+    company: "HaiSaoi", initials: "HS", logo: "/logos/haisaoi.jpg",
     period: "Nov 2025 – Present",
     location: "Dublin, Ireland · Remote",
     impact: [
@@ -55,7 +55,7 @@ const WORK_EXPERIENCE: { id: number; role: string; company: string; period: stri
   {
     id: 4,
     role: "Independent Board Advisor & Non-Executive Director",
-    company: "C Level Board Advisory Services", initials: "CL",
+    company: "C Level Board Advisory Services", initials: "CL", logo: "/logos/c-level-board-advisory.jpg",
     period: "Aug 2017 – Present",
     location: "Dubai, UAE · Hybrid",
     impact: [
@@ -72,7 +72,7 @@ const WORK_EXPERIENCE: { id: number; role: string; company: string; period: stri
   {
     id: 5,
     role: "Keynote Speaker & Panelist",
-    company: "Global conferences and forums", initials: "KS",
+    company: "Global conferences and forums", icon: "mic",
     period: "Jan 2010 – Present",
     location: "EMEA",
     impact: [
@@ -88,7 +88,7 @@ const WORK_EXPERIENCE: { id: number; role: string; company: string; period: stri
     company: "Bizmoni – AI Business Network",
     period: "Sep 2024 – Aug 2026",
     location: "Remote",
-    logo: "https://i.postimg.cc/qv25rBgJ/image.png",
+    logo: "/logos/bizmoni.png",
     impact: [
       "Advised an AI-powered business networking and deal-flow platform connecting entrepreneurs, investors and strategic partners.",
       "MENA and GCC market strategy, investor relations and strategic partnerships.",
@@ -102,7 +102,7 @@ const WORK_EXPERIENCE: { id: number; role: string; company: string; period: stri
     company: "Sriven Solutions (SRIVEN GEN AI L.L.C-FZ)",
     period: "Nov 2024 – May 2026",
     location: "Remote",
-    logo: "https://i.postimg.cc/1RTCNVN7/image.png",
+    logo: "/logos/sriven.png",
     impact: [
       "Advised a UAE-based AI and technology services firm serving governments across MENA, Africa and Central Asia.",
       "AI strategy, enterprise digital transformation and government investment portal projects in Kenya, Tajikistan and other markets.",
@@ -116,7 +116,7 @@ const WORK_EXPERIENCE: { id: number; role: string; company: string; period: stri
     company: "HYGEAR",
     period: "Apr 2022 – Jan 2024",
     location: "Middle East, Africa & Asia-Pacific · Remote",
-    logo: "https://i.postimg.cc/13WJsgsh/image.png",
+    logo: "/logos/hygear.png",
     impact: [
       "Appointed Regional Director & Senior Board Advisor to expand HYGEAR's MENA and Asia-Pacific presence.",
       "Signed distribution partners in the GCC and India, with India generating significant revenue."
@@ -129,7 +129,7 @@ const WORK_EXPERIENCE: { id: number; role: string; company: string; period: stri
     company: "DUC Consulting International",
     period: "Jan 2012 – Sep 2019",
     location: "Dubai, UAE",
-    logo: "https://i.postimg.cc/K84t70Sq/image.png",
+    logo: "/logos/duc.png",
     impact: [
       "Supported 80+ companies from the UK, US, Europe, India and Africa in entering the MENA region.",
       "Secured 100+ projects worth over US$100M.",
@@ -144,7 +144,7 @@ const WORK_EXPERIENCE: { id: number; role: string; company: string; period: stri
     company: "Locus Chain MENA",
     period: "May 2018 – May 2019",
     location: "Dubai, UAE",
-    logo: "https://i.postimg.cc/pr2FmZJz/image.png",
+    logo: "/logos/locus-chain.png",
     impact: [
       "Introduced Locus Chain's blockchain platform to the MENA region and built a network of channel partners.",
       "Led fundraising and investor relations with private and public investors.",
@@ -158,7 +158,7 @@ const WORK_EXPERIENCE: { id: number; role: string; company: string; period: stri
     company: "e-takeaway.dk",
     period: "Sep 2015 – Jan 2018",
     location: "Middle East & Asia-Pacific · Remote",
-    logo: "https://i.postimg.cc/JzyBHtZK/image.png",
+    logo: "/logos/e-takeaway.png",
     impact: [
       "Led strategic expansion across the Middle East, Africa and Asia-Pacific.",
       "Established partnerships, secured investment and oversaw platform launches in new markets, including a joint-venture agreement signed in London in 2016."
@@ -171,7 +171,7 @@ const WORK_EXPERIENCE: { id: number; role: string; company: string; period: stri
     company: "IMEX Systems",
     period: "Aug 2015 – Dec 2017",
     location: "MENA & Asia · Hybrid",
-    logo: "https://i.postimg.cc/Y2srGRR2/image.png",
+    logo: "/logos/imex.png",
     impact: [
       "Advised a global e-Government and smart city solutions provider built around the i-Gov platform.",
       "Helped secure several multi-million-dollar public-sector engagements."
@@ -184,7 +184,7 @@ const WORK_EXPERIENCE: { id: number; role: string; company: string; period: stri
     company: "cloudBuy PLC (UK)",
     period: "Jul 2014 – Apr 2017",
     location: "United Kingdom · Hybrid",
-    logo: "https://i.postimg.cc/R0d9MLhX/image.png",
+    logo: "/logos/cloudbuy.png",
     impact: [
       "Secured government contracts for eMarketplace and spend-analysis solutions in the Middle East.",
       "Launched UniBuy Middle East, a UK purchasing portal for the education sector, in Dubai in 2015.",
@@ -198,7 +198,7 @@ const WORK_EXPERIENCE: { id: number; role: string; company: string; period: stri
     company: "]init[ AG for Digital Communication",
     period: "Feb 2012 – Jul 2014",
     location: "Abu Dhabi, UAE",
-    logo: "https://i.postimg.cc/4xTTVS9C/image.png",
+    logo: "/logos/init-ag.png",
     impact: [
       "Secured more than AED 50 million in public-sector deals across the GCC, including Abu Dhabi and Bahrain.",
       "Partnered with the Economic Department, Health Authority, ADSIC and Municipality on large-scale eGovernment and eBusiness solutions.",
@@ -212,7 +212,7 @@ const WORK_EXPERIENCE: { id: number; role: string; company: string; period: stri
     company: "Al-Taqnyah Business Solutions",
     period: "Aug 2006 – Nov 2011",
     location: "Dubai, UAE",
-    logo: "https://i.postimg.cc/2Sw86DXx/image.png",
+    logo: "/logos/al-taqnyah.png",
     impact: [
       "Grew a start-up into a multi-million-dollar business in under three years.",
       "Led major public-sector projects for Dubai Chamber, ENOC, Abu Dhabi Judicial Department and the Ministry of Health."
@@ -225,7 +225,7 @@ const WORK_EXPERIENCE: { id: number; role: string; company: string; period: stri
     company: "Ajman Government",
     period: "Aug 2004 – Aug 2006",
     location: "Ajman, UAE",
-    logo: "https://i.postimg.cc/Qxgj4Ds8/image.png",
+    logo: "/logos/ajman-government.png",
     impact: [
       "Pioneered e-Government initiatives for the Emirate of Ajman as Chair of the IT Steering Committee.",
       "Led infrastructure and data-centre set-up and the deployment of ERP, GIS and DMS systems.",
@@ -266,6 +266,8 @@ const RoleCard: React.FC<{ data: typeof WORK_EXPERIENCE[0]; isDark: boolean }> =
                     className="w-full h-full object-contain opacity-90"
                     loading="lazy"
                   />
+                ) : data.icon === 'mic' ? (
+                  <Mic size={24} className={isDark ? 'text-[#C8F16B]' : 'text-[#124442]'} />
                 ) : (
                   <span className={`text-sm font-bold tracking-wide ${isDark ? 'text-[#C8F16B]' : 'text-[#124442]'}`}>
                     {data.initials ?? data.company.replace(/[^A-Za-z ]/g, '').split(' ').filter(Boolean).slice(0, 2).map(w => w[0]).join('').toUpperCase()}
