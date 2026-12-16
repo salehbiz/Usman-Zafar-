@@ -1,6 +1,6 @@
 import React from 'react';
 import { ArrowRight, Calendar, Clock, Tag } from 'lucide-react';
-import { useNavigate } from 'react-router-dom';
+import { Link } from 'react-router-dom';
 
 const STATIC_ARTICLES = [
   {
@@ -36,7 +36,6 @@ const STATIC_ARTICLES = [
 ];
 
 const Insights: React.FC = () => {
-  const navigate = useNavigate();
 
   return (
     <section className="py-24 relative overflow-hidden bg-[#0B1F1C]">
@@ -62,12 +61,12 @@ const Insights: React.FC = () => {
             </h2>
           </div>
           
-          <button 
-             onClick={() => navigate('/blogs')}
+          <Link 
+             to={'/blogs'}
              className="group flex items-center gap-2 text-white/60 hover:text-[#C8F16B] transition-colors text-sm font-medium uppercase tracking-widest border-b border-transparent hover:border-[#C8F16B] pb-1"
           >
              Show All Articles <ArrowRight size={16} className="group-hover:translate-x-1 transition-transform" />
-          </button>
+          </Link>
         </div>
 
         {/* Static Grid */}

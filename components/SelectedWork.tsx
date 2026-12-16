@@ -1,22 +1,12 @@
 import React from 'react';
 import { ArrowRight, ArrowUpRight } from 'lucide-react';
-import { useNavigate } from 'react-router-dom';
+import { Link } from 'react-router-dom';
 import { PORTFOLIO_ITEMS } from '../constants';
 
 const SelectedWork: React.FC = () => {
-  const navigate = useNavigate();
   // We only show the first 3 items on the home page
   const featuredWorks = PORTFOLIO_ITEMS.slice(0, 3);
 
-  const handleCardClick = (slug: string) => {
-    navigate('/work-experience');
-    // In a real implementation with scrolling, we might pass state or use a hash
-    // navigate('/work-experience', { state: { scrollTo: slug } });
-    setTimeout(() => {
-        const element = document.getElementById(slug);
-        if (element) element.scrollIntoView({ behavior: 'smooth' });
-    }, 100);
-  };
 
   return (
     <section className="py-24 px-6 md:px-12 bg-[#F6F5EF] relative overflow-hidden">
@@ -45,23 +35,23 @@ const SelectedWork: React.FC = () => {
              <p className="text-[#124442]/70 text-lg leading-relaxed font-light mb-8">
                 Real-world advisory outcomes across government, enterprise, and emerging technologies. Explore selected engagements, initiatives, and strategic programs.
              </p>
-             <button 
-                onClick={() => navigate('/work-experience')}
+             <Link 
+                to={'/board-engagements'}
                 className="group flex items-center gap-2 text-[#124442] font-semibold text-sm uppercase tracking-widest border-b border-[#124442]/20 pb-1 hover:border-[#124442] transition-all"
              >
                 View Work Experience
                 <ArrowRight size={18} className="group-hover:translate-x-1 transition-transform" />
-             </button>
+             </Link>
           </div>
         </div>
 
         {/* 3-Card Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {featuredWorks.map((work, idx) => (
-             <div 
+             <Link
                key={idx}
-               onClick={() => handleCardClick(work.slug)}
-               className="group cursor-pointer flex flex-col gap-5 relative"
+               to="/board-engagements"
+               className="group flex flex-col gap-5 relative"
              >
                 {/* Image Card */}
                 <div className="relative h-[360px] w-full rounded-[24px] overflow-hidden shadow-[0_10px_30px_-10px_rgba(18,68,66,0.1)] border border-[#124442]/5 bg-white transition-all duration-500 group-hover:-translate-y-2 group-hover:shadow-[0_30px_60px_-15px_rgba(18,68,66,0.15)] group-hover:border-[#C8F16B]/50">
@@ -94,7 +84,7 @@ const SelectedWork: React.FC = () => {
                       {work.summary}
                    </p>
                 </div>
-             </div>
+             </Link>
           ))}
         </div>
 

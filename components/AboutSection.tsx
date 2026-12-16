@@ -1,9 +1,8 @@
 import React from 'react';
 import { ArrowRight, CheckCircle2, ArrowUpRight } from 'lucide-react';
-import { useNavigate } from 'react-router-dom';
+import { Link } from 'react-router-dom';
 
 const AboutSection: React.FC = () => {
-  const navigate = useNavigate();
 
   return (
     <section className="relative w-full overflow-hidden bg-gradient-to-b from-[#F7F6F2] to-[#ECEAE4] py-20 lg:py-24">
@@ -56,21 +55,21 @@ const AboutSection: React.FC = () => {
 
                 {/* CTAs */}
                 <div className="flex flex-wrap gap-4">
-                   <button 
-                      onClick={() => navigate('/about')}
+                   <Link 
+                      to={'/about'}
                       className="group/btn px-8 py-4 bg-[#C8F16B] text-[#0B1F1C] rounded-full font-bold text-sm hover:bg-[#124442] hover:text-white transition-all duration-300 flex items-center gap-2 shadow-lg shadow-[#C8F16B]/20 hover:-translate-y-1"
                    >
                       View Full Profile
                       <ArrowRight size={18} className="transition-transform group-hover/btn:translate-x-1" />
-                   </button>
+                   </Link>
                    
-                   <button 
-                      onClick={() => navigate('/contact')}
+                   <Link 
+                      to={'/contact'}
                       className="group/btn-sec px-8 py-4 bg-transparent border border-[#124442]/20 text-[#124442] rounded-full font-medium text-sm hover:bg-[#124442] hover:text-white hover:border-[#124442] transition-all duration-300 flex items-center gap-2 hover:-translate-y-1"
                    >
                       Request Consultation
                       <ArrowUpRight size={18} />
-                   </button>
+                   </Link>
                 </div>
 
              </div>

@@ -101,7 +101,7 @@ const YoutubeVideos: React.FC = () => {
               {/* Thumbnail Play Container */}
               <div 
                 className="relative lg:w-3/5 aspect-[16/9] rounded-[24px] overflow-hidden group cursor-pointer bg-[#0B1F1C]"
-                onClick={() => setActiveVideoId(featuredVideo.youtubeId)}
+                onClick={() => setActiveVideoId(featuredVideo.youtubeId)} role="button" tabIndex={0} aria-label={`Play video: ${featuredVideo.title}`} onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); setActiveVideoId(featuredVideo.youtubeId); } }}
               >
                 <img 
                   src={`https://img.youtube.com/vi/${featuredVideo.youtubeId}/maxresdefault.jpg`} 
@@ -140,7 +140,7 @@ const YoutubeVideos: React.FC = () => {
 
                 <div>
                   <button 
-                    onClick={() => setActiveVideoId(featuredVideo.youtubeId)}
+                    onClick={() => setActiveVideoId(featuredVideo.youtubeId)} role="button" tabIndex={0} aria-label={`Play video: ${featuredVideo.title}`} onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); setActiveVideoId(featuredVideo.youtubeId); } }}
                     className="inline-flex items-center gap-2 px-8 py-3.5 bg-[#124442] text-white hover:bg-[#C8F16B] hover:text-[#0B1F1C] rounded-full font-semibold text-sm transition-all duration-300 shadow-md"
                   >
                     Watch Now <Play size={14} className="fill-current" />
@@ -211,7 +211,7 @@ const YoutubeVideos: React.FC = () => {
               {filteredVideos.map((video) => (
                 <div 
                   key={video.id}
-                  onClick={() => setActiveVideoId(video.youtubeId)}
+                  onClick={() => setActiveVideoId(video.youtubeId)} role="button" tabIndex={0} aria-label={`Play video: ${video.title}`} onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); setActiveVideoId(video.youtubeId); } }}
                   className="group cursor-pointer flex flex-col gap-6 bg-white p-6 rounded-[32px] border border-[#124442]/5 shadow-sm hover:shadow-[0_20px_40px_-10px_rgba(18,68,66,0.1)] hover:-translate-y-1 transition-all duration-300"
                 >
                   {/* Thumbnail Image Container */}

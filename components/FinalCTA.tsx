@@ -1,9 +1,8 @@
 import React from 'react';
 import { ArrowRight, Globe, ShieldCheck, TrendingUp } from 'lucide-react';
-import { useNavigate } from 'react-router-dom';
+import { Link } from 'react-router-dom';
 
 const FinalCTA: React.FC = () => {
-    const navigate = useNavigate();
   return (
     <section className="py-12 px-6 md:px-12 bg-[#F6F5EF]">
       <div className="max-w-[1400px] mx-auto relative group cursor-default">
@@ -76,29 +75,27 @@ const FinalCTA: React.FC = () => {
             <div className="flex flex-col md:flex-row items-center gap-6 w-full md:w-auto">
                
                {/* Primary Button */}
-               <button 
-                 onClick={() => navigate('/contact')} 
-                 className="
-                   group/btn relative w-full md:w-auto
+               <Link 
+                 to={'/contact'} 
+                 className="group/btn relative w-full md:w-auto
                    px-10 py-5 rounded-full 
                    bg-[#C8F16B] text-[#0B1F1C] 
                    font-bold text-lg tracking-wide
                    transition-all duration-300 ease-out
                    hover:bg-white hover:scale-105 hover:shadow-[0_0_30px_rgba(200,241,107,0.3)]
-                   flex items-center justify-center gap-3
-                 "
+                   flex items-center justify-center gap-3"
                >
                  Book a Strategic Call
                  <ArrowRight size={20} className="transition-transform duration-300 group-hover/btn:translate-x-1" />
-               </button>
+               </Link>
 
                {/* Secondary Link */}
-               <button 
-                  onClick={() => navigate('/services')}
+               <Link 
+                  to={'/services'}
                   className="text-white/60 hover:text-white font-medium text-sm md:text-base border-b border-transparent hover:border-[#C8F16B] pb-0.5 transition-all"
                >
                   Or explore how we work →
-               </button>
+               </Link>
             </div>
 
           </div>

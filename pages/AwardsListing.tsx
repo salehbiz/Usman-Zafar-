@@ -1,5 +1,5 @@
 import React, { useEffect } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { Link } from 'react-router-dom';
 import { ArrowRight, Trophy, Star, Award, ShieldCheck, Eye } from 'lucide-react';
 
 // --- AWARDS DATA ---
@@ -133,7 +133,6 @@ const AWARDS_DATA = [
 ];
 
 const AwardsListing: React.FC = () => {
-  const navigate = useNavigate();
 
   useEffect(() => {
     window.scrollTo(0, 0);
@@ -242,12 +241,12 @@ const AwardsListing: React.FC = () => {
                   From governments to global institutions, Dr. Usman Zafar’s work continues to shape the future of smart economies.
                </p>
                
-               <button 
-                  onClick={() => navigate('/contact')}
+               <Link 
+                  to={'/contact'}
                   className="px-10 py-5 bg-[#C8F16B] text-[#0B1F1C] rounded-full font-bold text-lg hover:bg-white hover:scale-105 transition-all duration-300 shadow-lg shadow-[#C8F16B]/20 flex items-center gap-3"
                >
                   Work With Dr. Usman <ArrowRight size={20} />
-               </button>
+               </Link>
             </div>
          </div>
       </section>

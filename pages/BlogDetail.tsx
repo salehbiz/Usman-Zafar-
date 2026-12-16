@@ -1,12 +1,11 @@
 import React, { useEffect } from 'react';
-import { useParams, useNavigate } from 'react-router-dom';
+import { useParams, Link } from 'react-router-dom';
 import { ArrowLeft, Calendar, Clock, Share2, Tag, Linkedin, Twitter, ExternalLink } from 'lucide-react';
 import { BLOGS_DATA } from '../constants';
 import FinalCTA from '../components/FinalCTA';
 
-const BlogDetail: React.FC = () => {
+const BlogDetail: React.FC<{ NotFound?: React.FC }> = ({ NotFound }) => {
   const { slug } = useParams<{ slug: string }>();
-  const navigate = useNavigate();
   const article = BLOGS_DATA.find((item) => item.slug === slug);
 
   useEffect(() => {
@@ -14,11 +13,13 @@ const BlogDetail: React.FC = () => {
   }, [slug]);
 
   if (!article) {
+    // Match the prerendered 404 page so hydration stays consistent
+    if (NotFound) return <NotFound />;
     return (
       <div className="min-h-screen flex items-center justify-center bg-[#F6F5EF] text-[#124442] font-sans">
         <div className="text-center">
             <h2 className="text-4xl font-bold mb-4">Blog Not Found</h2>
-            <button onClick={() => navigate('/blogs')} className="text-sm underline hover:text-[#C8F16B]">Back to Blogs</button>
+            <Link to={'/blogs'} className="text-sm underline hover:text-[#C8F16B]">Back to Blogs</Link>
         </div>
       </div>
     );
@@ -40,12 +41,12 @@ const BlogDetail: React.FC = () => {
        
        {/* Breadcrumb / Back */}
        <div className="px-6 md:px-12 max-w-[1000px] mx-auto mb-8">
-          <button 
-             onClick={() => navigate('/blogs')}
+          <Link 
+             to={'/blogs'}
              className="flex items-center gap-2 text-[#124442]/60 hover:text-[#124442] font-medium transition-colors"
           >
              <ArrowLeft size={18} /> Back to Blogs
-          </button>
+          </Link>
        </div>
 
        {/* Article Header */}

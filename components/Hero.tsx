@@ -1,9 +1,8 @@
 import React, { useState, useEffect } from 'react';
 import { ArrowRight, Box, TrendingUp, Mic, Building2 } from 'lucide-react';
-import { useNavigate } from 'react-router-dom';
+import { Link } from 'react-router-dom';
 
 const Hero: React.FC = () => {
-  const navigate = useNavigate();
   const [activeIndex, setActiveIndex] = useState(0);
   const [isPaused, setIsPaused] = useState(false);
 
@@ -98,20 +97,20 @@ const Hero: React.FC = () => {
 
           {/* Buttons */}
           <div className="flex flex-col sm:flex-row flex-wrap gap-3 sm:gap-4 w-full">
-            <button
-              onClick={() => navigate('/contact')}
+            <Link
+              to={'/contact'}
               className="w-full sm:w-auto px-8 py-3.5 bg-[#C8F16B] text-[#134443] rounded-full font-medium transition-all duration-300 flex items-center justify-center gap-2 hover:bg-white hover:scale-105 shadow-lg shadow-[#C8F16B]/10 text-sm tracking-wide"
             >
               Book a Strategic Call
               <ArrowRight size={16} />
-            </button>
+            </Link>
 
-            <button
-              onClick={() => navigate('/services')}
+            <Link
+              to={'/services'}
               className="w-full sm:w-auto px-8 py-3.5 bg-transparent border border-white/30 text-white rounded-full font-medium hover:bg-white/10 transition-all duration-300 backdrop-blur-[2px] text-sm tracking-wide flex items-center justify-center"
             >
               Explore Services
-            </button>
+            </Link>
           </div>
         </div>
 

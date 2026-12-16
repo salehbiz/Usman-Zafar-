@@ -1,6 +1,6 @@
 import React, { useEffect } from 'react';
 import { ArrowRight, Check, ArrowUpRight } from 'lucide-react';
-import { useNavigate } from 'react-router-dom';
+import { Link } from 'react-router-dom';
 import { ServicePageContent } from '../types';
 
 interface AdvisoryDetailProps {
@@ -10,7 +10,6 @@ interface AdvisoryDetailProps {
 const DEFAULT_HERO_IMAGE = "https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=2940&auto=format&fit=crop";
 
 const AdvisoryDetail: React.FC<AdvisoryDetailProps> = ({ content }) => {
-  const navigate = useNavigate();
 
   useEffect(() => {
     window.scrollTo(0, 0);
@@ -24,9 +23,9 @@ const AdvisoryDetail: React.FC<AdvisoryDetailProps> = ({ content }) => {
          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-24 items-center">
             
             <div className="animate-slide-up-fade">
-               <button onClick={() => navigate('/')} className="text-sm font-semibold uppercase tracking-widest text-[#124442]/50 mb-8 hover:text-[#124442] transition-colors">
+               <Link to={'/'} className="inline-block text-sm font-semibold uppercase tracking-widest text-[#124442]/50 mb-8 hover:text-[#124442] transition-colors">
                   ← Back to Home
-               </button>
+               </Link>
                <h1 className="text-5xl lg:text-7xl font-semibold text-[#124442] tracking-tighter leading-[1.05] mb-6">
                   {content.title}
                </h1>
@@ -113,9 +112,9 @@ const AdvisoryDetail: React.FC<AdvisoryDetailProps> = ({ content }) => {
                         <div className="relative z-10">
                            <h3 className="text-2xl font-semibold mb-2">Ready to accelerate?</h3>
                            <p className="text-[#F3F6F4]/70 text-sm mb-6">Schedule a strategic consultation to discuss your specific requirements.</p>
-                           <button onClick={() => navigate('/contact')} className="w-full py-4 bg-[#C8F16B] text-[#0B1F1C] rounded-xl font-bold hover:bg-white transition-colors">
+                           <Link to={'/contact'} className="inline-block w-full py-4 bg-[#C8F16B] text-[#0B1F1C] rounded-xl font-bold hover:bg-white transition-colors">
                               Book a Strategic Call
-                           </button>
+                           </Link>
                         </div>
                      </div>
 
@@ -134,9 +133,9 @@ const AdvisoryDetail: React.FC<AdvisoryDetailProps> = ({ content }) => {
                <h2 className="text-4xl lg:text-5xl font-semibold text-white mb-8 tracking-tight">
                   Ready to Accelerate Your MENA Expansion?
                </h2>
-               <button onClick={() => navigate('/contact')} className="px-10 py-5 bg-[#C8F16B] text-[#0B2625] rounded-full font-bold text-lg hover:bg-white transition-colors">
+               <Link to={'/contact'} className="inline-block px-10 py-5 bg-[#C8F16B] text-[#0B2625] rounded-full font-bold text-lg hover:bg-white transition-colors">
                   Book a Strategic Call
-               </button>
+               </Link>
             </div>
          </div>
       </section>

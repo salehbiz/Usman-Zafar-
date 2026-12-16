@@ -1,5 +1,5 @@
 import React, { useEffect } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { Link } from 'react-router-dom';
 import { ArrowRight, MapPin, Calendar, ArrowUpRight } from 'lucide-react';
 import FinalCTA from '../components/FinalCTA';
 
@@ -359,7 +359,6 @@ const KEYNOTES_DATA = [
 ];
 
 const KeynotesListing: React.FC = () => {
-    const navigate = useNavigate();
 
     useEffect(() => {
         window.scrollTo(0, 0);
@@ -387,7 +386,7 @@ const KeynotesListing: React.FC = () => {
                         <div>
                             {/* Breadcrumb */}
                             <div className="flex items-center gap-3 mb-6 text-sm font-medium tracking-wide">
-                                <span className="text-white/60 cursor-pointer hover:text-white transition-colors" onClick={() => navigate('/')}>Home</span>
+                                <Link className="text-white/60 hover:text-white transition-colors" to={'/'}>Home</Link>
                                 <ArrowRight size={12} className="text-[#C8F16B]" />
                                 <span className="text-[#C8F16B]">Keynotes</span>
                             </div>

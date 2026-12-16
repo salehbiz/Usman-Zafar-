@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useCallback } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { Link } from 'react-router-dom';
 import { ArrowRight, X, ChevronLeft, ChevronRight, ZoomIn, ImageOff } from 'lucide-react';
 
 // NOTE: Use direct image links that end in .jpg/.png/.webp. 
@@ -89,7 +89,6 @@ const MediaCard: React.FC<MediaCardProps> = ({ item, onClick }) => {
 };
 
 const MediaListing: React.FC = () => {
-  const navigate = useNavigate();
   const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
 
   useEffect(() => {
@@ -149,7 +148,7 @@ const MediaListing: React.FC = () => {
         <div className="relative z-20 w-full px-6 md:px-12 max-w-[1400px] mx-auto mb-16 animate-fade-in">
           {/* Breadcrumb */}
           <div className="flex items-center gap-3 mb-6 text-sm font-medium tracking-wide">
-             <span className="text-white/60 cursor-pointer hover:text-white transition-colors" onClick={() => navigate('/')}>Home</span>
+             <Link className="text-white/60 hover:text-white transition-colors" to={'/'}>Home</Link>
              <ArrowRight size={12} className="text-[#C8F16B]" />
              <span className="text-[#C8F16B]">Media</span>
           </div>
@@ -191,12 +190,12 @@ const MediaListing: React.FC = () => {
             <p className="text-xl md:text-2xl font-medium text-white tracking-tight">
                For media inquiries, reach out anytime.
             </p>
-            <button 
-               onClick={() => navigate('/contact')}
+            <Link 
+               to={'/contact'}
                className="px-8 py-3 bg-[#C8F16B] text-[#0B1F1C] rounded-full font-bold text-sm hover:bg-white transition-all duration-300 shadow-lg shadow-[#C8F16B]/20 flex items-center gap-2"
             >
                Contact Team <ArrowRight size={16} />
-            </button>
+            </Link>
          </div>
       </section>
 

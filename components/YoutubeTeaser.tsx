@@ -1,10 +1,9 @@
 import React, { useState } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { Link } from 'react-router-dom';
 import { YOUTUBE_VIDEOS_DATA } from '../constants';
 import { Play, Calendar, ArrowRight, X } from 'lucide-react';
 
 const YoutubeTeaser: React.FC = () => {
-  const navigate = useNavigate();
   const [activeVideoId, setActiveVideoId] = useState<string | null>(null);
 
   // Take the latest 3 videos (excluding the main featured one or just the first 3)
@@ -31,12 +30,12 @@ const YoutubeTeaser: React.FC = () => {
           </div>
 
           <div>
-            <button 
-              onClick={() => navigate('/youtube')}
+            <Link 
+              to={'/youtube'}
               className="inline-flex items-center gap-2 px-6 py-3 border border-[#124442] text-[#124442] hover:bg-[#124442] hover:text-white rounded-full font-semibold text-sm transition-all duration-300"
             >
               View All Videos <ArrowRight size={16} />
-            </button>
+            </Link>
           </div>
         </div>
 
@@ -45,7 +44,7 @@ const YoutubeTeaser: React.FC = () => {
           {teaserVideos.map((video) => (
             <div 
               key={video.id}
-              onClick={() => setActiveVideoId(video.youtubeId)}
+              onClick={() => setActiveVideoId(video.youtubeId)} role="button" tabIndex={0} aria-label={`Play video: ${video.title}`} onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); setActiveVideoId(video.youtubeId); } }}
               className="group cursor-pointer flex flex-col gap-6 bg-[#F6F5EF]/50 p-6 rounded-[32px] border border-[#124442]/5 shadow-sm hover:shadow-[0_20px_40px_-10px_rgba(18,68,66,0.08)] hover:-translate-y-1 hover:bg-white transition-all duration-300"
             >
               {/* Thumbnail Container */}

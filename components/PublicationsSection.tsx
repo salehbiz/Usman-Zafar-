@@ -1,9 +1,8 @@
 import React from 'react';
 import { ArrowRight, ArrowUpRight } from 'lucide-react';
-import { useNavigate, useLocation } from 'react-router-dom';
+import { useLocation, Link } from 'react-router-dom';
 
 const PublicationsSection: React.FC = () => {
-  const navigate = useNavigate();
   const location = useLocation();
 
   const books = [
@@ -30,17 +29,13 @@ const PublicationsSection: React.FC = () => {
     }
   ];
 
-  const handleBookClick = (book: typeof books[0]) => {
-    // Rule 2: On Books Page, open Amazon
-    if (location.pathname === '/books') {
-        window.open(book.amazonLink, '_blank', 'noopener,noreferrer');
-    } else {
-        // Rule 1: On other pages, navigate to Books page
-        navigate('/books');
-    }
-  };
 
   const isBooksPage = location.pathname === '/books';
+  // On /books each card goes to Amazon; elsewhere it is a crawlable link to /books
+  const Card: any = isBooksPage ? 'a' : Link;
+  const cardProps = (book: typeof books[0]) => isBooksPage
+    ? { href: book.amazonLink, target: '_blank', rel: 'noopener noreferrer' }
+    : { to: '/books' };
 
   return (
     <section id="books-section" className="pt-32 pb-24 px-6 md:px-12 bg-[#F6F5EF] relative overflow-hidden scroll-mt-28">
@@ -77,13 +72,13 @@ const PublicationsSection: React.FC = () => {
             </div>
 
             <div className="shrink-0">
-               <button 
-                  onClick={() => navigate('/books')}
+               <Link 
+                  to={'/books'}
                   className="px-8 py-4 bg-[#124442] text-[#F6F5EF] rounded-full font-semibold text-sm hover:bg-[#0F3A39] transition-all duration-300 flex items-center gap-2 shadow-lg shadow-[#124442]/10 hover:shadow-xl"
                >
                   View All Books
                   <ArrowRight size={16} />
-               </button>
+               </Link>
             </div>
           </div>
         )}
@@ -91,10 +86,11 @@ const PublicationsSection: React.FC = () => {
         {/* --- CARDS ROW: 3 side-by-side --- */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
            {books.map((book, idx) => (
-              <div 
+              <Card 
                 key={idx}
-                onClick={() => handleBookClick(book)}
-                className="group relative aspect-[4/5] w-full rounded-[32px] overflow-hidden border border-[#124442]/10 bg-white shadow-[0_20px_60px_rgba(0,0,0,0.08)] hover:shadow-[0_30px_70px_rgba(0,0,0,0.12)] transition-all duration-500 hover:scale-[1.02] cursor-pointer"
+                {...cardProps(book)}
+                aria-label={isBooksPage ? `${book.title} on Amazon` : `${book.title} – view books`}
+                className="block group relative aspect-[4/5] w-full rounded-[32px] overflow-hidden border border-[#124442]/10 bg-white shadow-[0_20px_60px_rgba(0,0,0,0.08)] hover:shadow-[0_30px_70px_rgba(0,0,0,0.12)] transition-all duration-500 hover:scale-[1.02] cursor-pointer"
               >
                 {/* Background Image - Aspect ratio matched to 4:5 covers */}
                 <img 
@@ -120,12 +116,12 @@ const PublicationsSection: React.FC = () => {
                       {book.teaser}
                    </p>
                    
-                   <button className="group/btn flex items-center gap-2 px-5 py-2.5 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-white text-sm font-semibold transition-all duration-300 group-hover:bg-[#C8F16B] group-hover:text-[#0B2625] group-hover:border-[#C8F16B] group-hover:-translate-y-1">
+                   <span className="group/btn inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-white text-sm font-semibold transition-all duration-300 group-hover:bg-[#C8F16B] group-hover:text-[#0B2625] group-hover:border-[#C8F16B] group-hover:-translate-y-1">
                       {location.pathname === '/books' ? 'Buy on Amazon' : 'Learn More'}
                       <ArrowUpRight size={14} />
-                   </button>
+                   </span>
                 </div>
-              </div>
+              </Card>
            ))}
         </div>
 

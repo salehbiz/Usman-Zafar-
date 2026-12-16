@@ -1,6 +1,6 @@
 import React, { useRef, useState, useEffect } from 'react';
 import { ChevronLeft, ChevronRight, Check, ArrowRight } from 'lucide-react';
-import { Link, useNavigate } from 'react-router-dom';
+import { Link } from 'react-router-dom';
 
 interface Package {
   title: string;
@@ -21,7 +21,7 @@ const ADVISORY_PACKAGES: Package[] = [
       "Basic investor mapping",
       "Monthly progress report"
     ],
-    path: "/services/essential-market-entry"
+    path: "/essential-market-entry"
   },
   {
     title: "Growth Acceleration",
@@ -33,7 +33,7 @@ const ADVISORY_PACKAGES: Package[] = [
       "Active funding facilitation",
       "Bi-monthly board reports"
     ],
-    path: "/services/growth-acceleration"
+    path: "/growth-acceleration"
   },
   {
     title: "Premium Strategic Advisory",
@@ -45,7 +45,7 @@ const ADVISORY_PACKAGES: Package[] = [
       "PPP/BOT advisory support",
       "Bi-weekly reporting"
     ],
-    path: "/services/premium-strategic-advisory"
+    path: "/premium-strategic"
   },
   {
     title: "Enterprise Board Advisory",
@@ -57,14 +57,13 @@ const ADVISORY_PACKAGES: Package[] = [
       "End-to-end funding & project execution",
       "Executive + Board reporting"
     ],
-    path: "/services/enterprise-advisory"
+    path: "/enterprise-advisory"
   }
 ];
 
 const AdvisoryPackages: React.FC = () => {
   const scrollRef = useRef<HTMLDivElement>(null);
   const [isPaused, setIsPaused] = useState(false);
-  const navigate = useNavigate();
 
   const SCROLL_AMOUNT = 356;
 
@@ -133,16 +132,14 @@ const AdvisoryPackages: React.FC = () => {
             <Link
               to={pkg.path}
               key={idx}
-              className="
-                cursor-pointer block text-left
+              className="block text-left
                 snap-start flex-shrink-0
                 w-[85vw] md:w-[320px] lg:w-[350px] xl:w-[calc((100vw-6rem-3*1.5rem)/4)] max-w-[380px]
                 bg-[#124442]/35 backdrop-blur-[16px] border border-white/[0.08]
                 rounded-[24px] p-6 lg:p-8
                 flex flex-col justify-start min-h-[440px] h-auto
                 hover:shadow-[0_20px_40px_rgba(0,0,0,0.25)] hover:bg-[#124442]/50 hover:border-[#C8F16B]/30
-                transition-all duration-500 group relative
-              "
+                transition-all duration-500 group relative"
             >
               {/* Glow Overlay */}
               <div className="absolute inset-0 rounded-[24px] bg-gradient-to-br from-[#C8F16B]/0 to-[#C8F16B]/10 opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none"></div>

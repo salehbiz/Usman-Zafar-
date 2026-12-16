@@ -1,11 +1,10 @@
 import React, { useEffect } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { Link } from 'react-router-dom';
 import { BLOGS_DATA } from '../constants';
 import { ArrowUpRight, Clock, Calendar } from 'lucide-react';
 import FinalCTA from '../components/FinalCTA';
 
 const BlogsListing: React.FC = () => {
-  const navigate = useNavigate();
 
   useEffect(() => {
     window.scrollTo(0, 0);
@@ -29,10 +28,10 @@ const BlogsListing: React.FC = () => {
       <div className="px-6 md:px-12 pb-24 max-w-[1400px] mx-auto">
          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {BLOGS_DATA.map((article) => (
-               <div 
+               <Link 
                   key={article.id}
-                  onClick={() => navigate(`/blogs/${article.slug}`)}
-                  className="group cursor-pointer flex flex-col gap-6 bg-white p-6 rounded-[32px] border border-[#124442]/5 shadow-sm hover:shadow-[0_20px_40px_-10px_rgba(18,68,66,0.1)] hover:-translate-y-1 transition-all duration-300"
+                  to={`/blogs/${article.slug}`}
+                  className="group flex flex-col gap-6 bg-white p-6 rounded-[32px] border border-[#124442]/5 shadow-sm hover:shadow-[0_20px_40px_-10px_rgba(18,68,66,0.1)] hover:-translate-y-1 transition-all duration-300"
                >
                   <div className="relative aspect-[16/9] w-full rounded-[20px] overflow-hidden bg-[#124442]/5 flex justify-center items-center">
                      <img
@@ -69,7 +68,7 @@ const BlogsListing: React.FC = () => {
                         </div>
                      </div>
                   </div>
-               </div>
+               </Link>
             ))}
          </div>
       </div>

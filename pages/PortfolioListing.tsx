@@ -1,11 +1,10 @@
 import React, { useEffect } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { Link } from 'react-router-dom';
 import { ArrowUpRight } from 'lucide-react';
 import { PORTFOLIO_ITEMS } from '../constants';
 import FinalCTA from '../components/FinalCTA';
 
 const PortfolioListing: React.FC = () => {
-  const navigate = useNavigate();
 
   useEffect(() => {
     window.scrollTo(0, 0);
@@ -29,10 +28,10 @@ const PortfolioListing: React.FC = () => {
       <div className="px-6 md:px-12 pb-24 max-w-[1400px] mx-auto">
          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12">
             {PORTFOLIO_ITEMS.map((work) => (
-               <div 
+               <Link 
                   key={work.id}
-                  onClick={() => navigate(`/portfolio/${work.slug}`)}
-                  className="group cursor-pointer flex flex-col gap-6"
+                  to={`/portfolio/${work.slug}`}
+                  className="group flex flex-col gap-6"
                >
                   <div className="relative aspect-[4/3] w-full rounded-[32px] overflow-hidden shadow-sm border border-[#124442]/5 bg-white transition-all duration-500 group-hover:shadow-[0_20px_50px_-10px_rgba(18,68,66,0.15)] group-hover:-translate-y-1">
                      <img 
@@ -56,7 +55,7 @@ const PortfolioListing: React.FC = () => {
                         {work.summary}
                      </p>
                   </div>
-               </div>
+               </Link>
             ))}
          </div>
       </div>
