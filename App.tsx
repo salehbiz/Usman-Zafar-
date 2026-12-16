@@ -5,6 +5,7 @@ import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import Home from './pages/Home';
 import { SERVICE_CONTENT } from './constants';
+import { LANDING_PAGES } from './seo/landing';
 
 const About = lazy(() => import('./pages/About'));
 const GenericPage = lazy(() => import('./pages/GenericPage'));
@@ -26,6 +27,9 @@ const PremiumStrategicAdvisory = lazy(() => import('./pages/PremiumStrategicAdvi
 const EnterpriseAdvisory = lazy(() => import('./pages/EnterpriseAdvisory'));
 const Solutions = lazy(() => import('./pages/Solutions'));
 const Aria = lazy(() => import('./pages/Aria'));
+const LandingPage = lazy(() => import('./pages/LandingPage'));
+const EngagementsListing = lazy(() => import('./pages/EngagementsListing'));
+const EngagementDetail = lazy(() => import('./pages/EngagementDetail'));
 
 // Old links used hash URLs (e.g. /#/about). Send them to the real path.
 const HashRedirect = () => {
@@ -145,6 +149,13 @@ const App: React.FC = () => {
 
             <Route path="/contact" element={<Contact />} />
             <Route path="/aria" element={<Aria />} />
+            {/* SEO landing pages: Board Advisory hub, markets and roles */}
+            {LANDING_PAGES.map(p => (
+              <React.Fragment key={p.path}><Route path={p.path} element={<LandingPage page={p} />} /></React.Fragment>
+            ))}
+            <Route path="/board-engagements" element={<EngagementsListing />} />
+            <Route path="/board-engagements/:slug" element={<EngagementDetail NotFound={NotFound} />} />
+
             <Route path="*" element={<NotFound />} />
 
           </Routes>

@@ -29,7 +29,7 @@ await writeFile(join(DIST, '404.html'), page(headHtml(NOT_FOUND), await render('
 // Sitemap: only canonical URLs
 const canon = [...new Set(routes.map(r => getSeo(r).canonical))];
 const today = new Date().toISOString().slice(0, 10);
-const prio = u => u === SITE + '/' ? '1.0' : /enterprise|premium|growth|essential|board-advisory|\/services$/.test(u) ? '0.9' : /\/blogs\//.test(u) ? '0.6' : '0.8';
+const prio = u => u === SITE + '/' ? '1.0' : /enterprise|premium|growth|essential|board-advis|market-entry|non-executive|fractional|ppp-bot|\/services$/.test(u) ? '0.9' : /\/blogs\//.test(u) ? '0.6' : '0.8';
 await writeFile(join(DIST, 'sitemap.xml'),
   `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` +
   canon.map(u => `  <url><loc>${u}</loc><lastmod>${today}</lastmod><priority>${prio(u)}</priority></url>`).join('\n') +

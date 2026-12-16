@@ -1,5 +1,7 @@
 import { BLOGS_DATA, BOOKS_CONTENT, SERVICE_CONTENT } from '../constants';
 import schema from './schema.json';
+import { LANDING_BY_PATH, LANDING_PAGES } from './landing';
+import { ENGAGEMENT_BY_SLUG, ENGAGEMENTS } from './engagements';
 
 export const SITE = 'https://www.usmanzafar.com';
 export const DEFAULT_OG = `${SITE}/og-image.jpg`;
@@ -73,6 +75,31 @@ export function getSeo(rawPath: string): Seo | null {
     const canonical = SITE + (e.canonical ?? (path === '/' ? '/' : path));
     return { ...base, ...e, canonical, jsonLd: path === '/' ? [schema] : [schema, crumbs([['Home', '/'], [e.title.split(' | ')[0].split(' – ')[0], path]])] };
   }
+  const lp = LANDING_BY_PATH[path];
+  if (lp) {
+    const trail: [string, string][] = path === '/board-advisory' ? [['Home', '/'], ['Board Advisory', path]] : [['Home', '/'], ['Board Advisory', '/board-advisory'], [lp.breadcrumb, path]];
+    const ld: object[] = [schema, crumbs(trail), {
+      '@context': 'https://schema.org', '@type': 'Service', name: lp.h1, serviceType: lp.serviceType, description: lp.seoDescription, url: SITE + path,
+      provider: { '@id': `${SITE}/#person` }, areaServed: lp.areaServed,
+      offers: { '@type': 'AggregateOffer', priceCurrency: 'USD', lowPrice: '2500', highPrice: '10000', offerCount: 4 },
+    }];
+    if (lp.faqs.length) ld.push({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: lp.faqs.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) });
+    return { ...base, title: lp.seoTitle, description: lp.seoDescription, canonical: SITE + path, jsonLd: ld };
+  }
+  if (path === '/board-engagements') {
+    return { ...base, title: 'Board Engagements & Case Studies | Dr. Usman Zafar', description: 'Board, advisory and executive mandates held by Dr. Usman Zafar: Meridian Ventures, Belobaba, ]init[ AG, HYGEAR, AFIK Group, TR1ton Group and more across the GCC, Europe, Africa and Asia.', canonical: SITE + path,
+      jsonLd: [schema, crumbs([['Home', '/'], ['Board Advisory', '/board-advisory'], ['Board Engagements', path]]), { '@context': 'https://schema.org', '@type': 'ItemList', itemListElement: ENGAGEMENTS.map((e, i) => ({ '@type': 'ListItem', position: i + 1, name: e.org, url: `${SITE}/board-engagements/${e.slug}` })) }] };
+  }
+  const em = path.match(/^\/board-engagements\/([a-z0-9-]+)$/);
+  if (em && ENGAGEMENT_BY_SLUG[em[1]]) {
+    const e = ENGAGEMENT_BY_SLUG[em[1]];
+    return { ...base, type: 'article', title: `${e.org}: ${e.role} | Dr. Usman Zafar`, description: clean(e.summary), canonical: SITE + path,
+      jsonLd: [schema, crumbs([['Home', '/'], ['Board Engagements', '/board-engagements'], [e.org, path]]), {
+        '@context': 'https://schema.org', '@type': 'Article', headline: `${e.org} — ${e.role}`, description: clean(e.summary), url: SITE + path,
+        author: { '@id': `${SITE}/#person` }, publisher: { '@id': `${SITE}/#org` }, about: { '@type': 'Organization', name: e.org },
+        ...(e.source ? { citation: e.source.url } : {}),
+      }] };
+  }
   let m = path.match(/^\/pages\/([a-z0-9-]+)$/);
   if (m && SERVICE_CONTENT[m[1]]) {
     const s = SERVICE_CONTENT[m[1]];
@@ -115,6 +142,9 @@ export function allRoutes(): string[] {
     ...Object.keys(SERVICE_CONTENT).map(k => `/pages/${k}`),
     ...Object.keys(BOOKS_CONTENT).map(k => `/books/${k}`),
     ...BLOGS_DATA.map(b => `/blogs/${b.slug}`),
+    ...LANDING_PAGES.map(p => p.path),
+    '/board-engagements',
+    ...ENGAGEMENTS.map(e => `/board-engagements/${e.slug}`),
   ];
 }
 

@@ -43,7 +43,7 @@ const Navbar: React.FC = () => {
 
   // Helper to get active link class
   const getNavLinkClass = ({ isActive }: { isActive: boolean }) => 
-    `text-xs xl:text-sm font-medium tracking-wide px-2.5 xl:px-4 py-2 rounded-full transition-all duration-300 whitespace-nowrap shrink-0 ${
+    `text-[13px] 2xl:text-sm font-medium tracking-wide px-3 2xl:px-4 py-2 rounded-full transition-all duration-300 whitespace-nowrap shrink-0 ${
       isActive 
         ? 'text-[#C8F16B] bg-white/5' 
         : `text-[#F6F5EF] hover:bg-white/10 hover:text-white ${isHomePage && !isScrolled ? 'drop-shadow-sm' : ''}`
@@ -59,44 +59,42 @@ const Navbar: React.FC = () => {
       <div className="w-full px-6 md:px-8 flex items-center justify-between">
         
         {/* LEFT NAV GROUP */}
-        <div className="hidden lg:flex items-center space-x-1 w-5/12 justify-start">
-          <NavLink to="/" className={getNavLinkClass}>Home</NavLink>
+        <div className="hidden xl:flex flex-1 min-w-0 items-center gap-0.5 justify-start">
+          <NavLink to="/" end className={getNavLinkClass}>Home</NavLink>
           <NavLink to="/about" className={getNavLinkClass}>About</NavLink>
+          <NavLink to="/board-advisory" className={getNavLinkClass}>Board Advisory</NavLink>
           <NavLink to="/services" className={getNavLinkClass}>Services</NavLink>
-          <NavLink to="/solutions" className={getNavLinkClass}>Solutions</NavLink>
           <NavLink to="/keynotes" className={getNavLinkClass}>Keynotes</NavLink>
-          <NavLink to="/books" className={getNavLinkClass}>Books</NavLink>
         </div>
 
         {/* CENTER LOGO */}
-        <div className="flex justify-center w-full lg:w-2/12 cursor-pointer group" onClick={() => navigate('/')}>
+ <NavLink to="/" aria-label="Dr. Usman Zafar – home" className="flex justify-center w-full xl:w-auto shrink-0 xl:px-6 group">
            <img 
              src="/logo-new.webp"
              alt="usmanzafar.com"
+             width="120" height="64"
              className={`h-12 md:h-16 w-auto object-contain transition-all duration-300 ${isHomePage && !isScrolled ? 'drop-shadow-lg' : ''}`}
            />
-        </div>
+        </NavLink>
 
         {/* RIGHT NAV GROUP */}
-        <div className="hidden lg:flex items-center space-x-2 w-5/12 justify-end">
+        <div className="hidden xl:flex flex-1 min-w-0 items-center gap-0.5 justify-end">
+          <NavLink to="/books" className={getNavLinkClass}>Books</NavLink>
           <NavLink to="/aria" className={getNavLinkClass}>Aria</NavLink>
-          <NavLink to="/blogs" className={getNavLinkClass}>Blogs</NavLink>
+          <NavLink to="/blogs" className={getNavLinkClass}>Insights</NavLink>
           <NavLink to="/media" className={getNavLinkClass}>Media</NavLink>
-          <NavLink to="/youtube" className={getNavLinkClass}>YouTube</NavLink>
-          <NavLink to="/awards" className={getNavLinkClass}>Awards</NavLink>
-          <NavLink to="/contact" className={getNavLinkClass}>Contact</NavLink>
           
-          <button 
-            onClick={() => navigate('/contact')} 
-            className="ml-2 xl:ml-4 px-4 xl:px-6 py-2.5 text-xs xl:text-sm font-semibold bg-[#C8F16B] text-[#134443] rounded-full hover:bg-white hover:scale-105 transition-all duration-300 shadow-[0_0_15px_rgba(200,241,107,0.2)] whitespace-nowrap shrink-0"
+          <NavLink 
+            to="/contact" 
+            className="ml-2 2xl:ml-4 px-5 2xl:px-6 py-2.5 text-[13px] 2xl:text-sm font-semibold bg-[#C8F16B] text-[#134443] rounded-full hover:bg-white hover:scale-105 transition-all duration-300 shadow-[0_0_15px_rgba(200,241,107,0.2)] whitespace-nowrap shrink-0"
           >
             Book a Call
-          </button>
+          </NavLink>
         </div>
 
         {/* Mobile Menu Toggle */}
-        <div className="lg:hidden absolute right-6">
-          <button onClick={() => setIsOpen(!isOpen)} className="text-[#F6F5EF] p-2 hover:text-[#C8F16B] transition-colors drop-shadow-md">
+        <div className="xl:hidden absolute right-6">
+          <button onClick={() => setIsOpen(!isOpen)} aria-label={isOpen ? 'Close menu' : 'Open menu'} aria-expanded={isOpen} className="text-[#F6F5EF] p-2 hover:text-[#C8F16B] transition-colors drop-shadow-md">
             {isOpen ? <X size={24} /> : <Menu size={24} />}
           </button>
         </div>
@@ -104,13 +102,13 @@ const Navbar: React.FC = () => {
 
       {/* Mobile Menu Overlay */}
       {isOpen && (
-        <div className="absolute top-full left-0 right-0 mt-3 bg-[#134443] border border-white/10 lg:hidden flex flex-col p-6 space-y-4 shadow-2xl animate-fade-in z-40 rounded-[24px]">
+        <div className="absolute top-full left-0 right-0 mt-3 bg-[#134443] border border-white/10 xl:hidden flex flex-col p-6 space-y-1 max-h-[75vh] overflow-y-auto shadow-2xl animate-fade-in z-40 rounded-[24px]">
           {NAV_ITEMS.map((item) => (
             <NavLink 
               key={item.path} 
               to={item.path}
               onClick={() => setIsOpen(false)}
-              className={({ isActive }) => `text-lg font-medium py-2 ${isActive ? 'text-[#C8F16B]' : 'text-[#F6F5EF]'}`}
+              className={({ isActive }) => `text-base font-medium py-2 ${isActive ? 'text-[#C8F16B]' : 'text-[#F6F5EF]'}`}
             >
               {item.label}
             </NavLink>

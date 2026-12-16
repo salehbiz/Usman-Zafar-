@@ -1,9 +1,8 @@
 import React from 'react';
-import { Linkedin, Twitter, Instagram, ArrowUpRight } from 'lucide-react';
-import { useNavigate } from 'react-router-dom';
+import { Linkedin, Youtube, ArrowUpRight } from 'lucide-react';
+import { Link } from 'react-router-dom';
 
 const Footer: React.FC = () => {
-  const navigate = useNavigate();
   const year = new Date().getFullYear();
 
   return (
@@ -19,48 +18,60 @@ const Footer: React.FC = () => {
           <div className="lg:col-span-4 space-y-8">
             <h3 className="text-2xl font-semibold tracking-tight text-white">usmanzafar.com</h3>
             <p className="text-[#F3F6F4]/60 leading-relaxed max-w-xs font-light">
-              Advising leaders and institutions to build scalable, resilient systems for the future economy.
+              Board advisor and C-level market accelerator helping companies, investors and governments grow across the GCC, MENA, Africa and Asia Pacific.
             </p>
             <div className="flex gap-4 pt-4">
-                <a href="#" className="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center text-white/60 hover:text-[#C8F16B] hover:border-[#C8F16B] transition-all"><Linkedin size={18}/></a>
-                <a href="#" className="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center text-white/60 hover:text-[#C8F16B] hover:border-[#C8F16B] transition-all"><Twitter size={18}/></a>
+                <a href="https://www.linkedin.com/in/drusmanzafar" target="_blank" rel="noopener me" aria-label="LinkedIn" className="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center text-white/60 hover:text-[#C8F16B] hover:border-[#C8F16B] transition-all"><Linkedin size={18}/></a>
+                <a href="https://www.youtube.com/@drusmansofficial" target="_blank" rel="noopener me" aria-label="YouTube" className="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center text-white/60 hover:text-[#C8F16B] hover:border-[#C8F16B] transition-all"><Youtube size={18}/></a>
             </div>
           </div>
 
           {/* Links Column 1 */}
-          <div className="lg:col-span-3">
-            <h4 className="text-sm font-medium mb-6 text-[#C8F16B] uppercase tracking-widest">Capabilities</h4>
+          <nav aria-label="Board advisory" className="lg:col-span-3">
+            <h4 className="text-sm font-medium mb-6 text-[#C8F16B] uppercase tracking-widest">Board Advisory</h4>
             <ul className="space-y-4 text-[#F3F6F4]/60 font-light">
-              <li><button onClick={() => navigate('/services/board-advisory')} className="hover:text-white transition-colors">Board Advisory</button></li>
-              <li><button onClick={() => navigate('/services/market-acceleration')} className="hover:text-white transition-colors">Market Acceleration</button></li>
-              <li><button onClick={() => navigate('/services/government-enterprise')} className="hover:text-white transition-colors">Government & Enterprise</button></li>
-              <li><button onClick={() => navigate('/services/smart-cities')} className="hover:text-white transition-colors">Smart Cities</button></li>
+              <li><Link to="/board-advisory" className="hover:text-white transition-colors">Board Advisory Platform</Link></li>
+              <li><Link to="/board-advisor-dubai" className="hover:text-white transition-colors">Board Advisor in Dubai</Link></li>
+              <li><Link to="/saudi-arabia-market-entry" className="hover:text-white transition-colors">Saudi Arabia Market Entry</Link></li>
+              <li><Link to="/gcc-market-entry" className="hover:text-white transition-colors">GCC Market Entry</Link></li>
+              <li><Link to="/non-executive-director-uae" className="hover:text-white transition-colors">Non-Executive Director</Link></li>
+              <li><Link to="/fractional-cso-mena" className="hover:text-white transition-colors">Fractional CSO</Link></li>
+              <li><Link to="/ppp-bot-advisory" className="hover:text-white transition-colors">PPP &amp; BOT Advisory</Link></li>
+              <li><Link to="/board-engagements" className="hover:text-white transition-colors">Board Engagements</Link></li>
             </ul>
-          </div>
+          </nav>
 
           {/* Links Column 2 */}
-          <div className="lg:col-span-3">
-            <h4 className="text-sm font-medium mb-6 text-[#C8F16B] uppercase tracking-widest">Insights</h4>
+          <nav aria-label="Services and insights" className="lg:col-span-3">
+            <h4 className="text-sm font-medium mb-6 text-[#C8F16B] uppercase tracking-widest">Services &amp; Insights</h4>
             <ul className="space-y-4 text-[#F3F6F4]/60 font-light">
-              <li><button onClick={() => navigate('/media')} className="hover:text-white transition-colors">Media & Press</button></li>
-              <li><button onClick={() => navigate('/books')} className="hover:text-white transition-colors">Publications</button></li>
-              <li><button onClick={() => navigate('/services/global-keynotes')} className="hover:text-white transition-colors">Keynotes</button></li>
+              <li><Link to="/services" className="hover:text-white transition-colors">All Services</Link></li>
+              <li><Link to="/solutions" className="hover:text-white transition-colors">Solutions</Link></li>
+              <li><Link to="/pages/artificial-intelligence-advisory" className="hover:text-white transition-colors">AI Advisory</Link></li>
+              <li><Link to="/pages/smart-cities-strategic-advisory" className="hover:text-white transition-colors">Smart Cities</Link></li>
+              <li><Link to="/pages/fund-raising-services" className="hover:text-white transition-colors">Fundraising</Link></li>
+              <li><Link to="/keynotes" className="hover:text-white transition-colors">Keynotes</Link></li>
+              <li><Link to="/blogs" className="hover:text-white transition-colors">Insights</Link></li>
+              <li><Link to="/books" className="hover:text-white transition-colors">Books</Link></li>
+              <li><Link to="/media" className="hover:text-white transition-colors">Media &amp; Press</Link></li>
+              <li><Link to="/youtube" className="hover:text-white transition-colors">Videos</Link></li>
+              <li><Link to="/awards" className="hover:text-white transition-colors">Awards</Link></li>
             </ul>
-          </div>
+          </nav>
 
           {/* Contact Column */}
           <div className="lg:col-span-2">
              <h4 className="text-sm font-medium mb-6 text-[#C8F16B] uppercase tracking-widest">Contact</h4>
-             <ul className="space-y-4 text-[#F3F6F4]/60 font-light">
-               <li>Dubai, UAE</li>
-               <li>London, UK</li>
-               <li>New York, USA</li>
-               <li className="pt-4">
-                 <button onClick={() => navigate('/contact')} className="text-white border-b border-white/20 pb-1 hover:border-[#C8F16B] transition-colors flex items-center gap-2">
+             <address className="not-italic space-y-4 text-[#F3F6F4]/60 font-light">
+               <p>World Business Hub<br />Churchill Tower, Business Bay<br />Dubai, UAE</p>
+               <p>London, UK</p>
+               <p><a href="mailto:advisor@usmanzafar.com" className="hover:text-white transition-colors break-all">advisor@usmanzafar.com</a></p>
+               <p className="pt-2">
+                 <Link to="/contact" className="text-white border-b border-white/20 pb-1 hover:border-[#C8F16B] transition-colors inline-flex items-center gap-2">
                    Get in Touch <ArrowUpRight size={14} />
-                 </button>
-               </li>
-             </ul>
+                 </Link>
+               </p>
+             </address>
           </div>
 
         </div>
@@ -68,8 +79,8 @@ const Footer: React.FC = () => {
         <div className="max-w-[1400px] mx-auto pt-16 border-t border-white/5 flex flex-col md:flex-row justify-between items-center text-xs text-[#F3F6F4]/30 mt-12 relative z-10 font-medium tracking-wide">
           <p>© {year} Dr. Usman Zafar. All rights reserved.</p>
           <div className="flex gap-8 mt-4 md:mt-0">
-            <a href="#" className="hover:text-white transition-colors">Privacy Policy</a>
-            <a href="#" className="hover:text-white transition-colors">Terms of Service</a>
+            <Link to="/contact" className="hover:text-white transition-colors">Contact</Link>
+            <Link to="/about" className="hover:text-white transition-colors">About</Link>
           </div>
         </div>
       </div>
