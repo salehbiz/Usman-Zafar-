@@ -81,7 +81,7 @@ export const LANDING_PAGES: LandingPageData[] = [
       { q: 'Which countries do you cover?', a: 'The core focus is the six GCC states — the UAE, Saudi Arabia, Qatar, Bahrain, Kuwait and Oman — with wider coverage across the Middle East, North Africa, Africa and Asia Pacific.' },
       { q: 'Do we need a local sales team before starting?', a: 'No. The model is designed so you can validate demand and win first accounts through board-level access before committing to local hires or an entity.' },
     ],
-    related: ['/board-advisor-dubai', '/saudi-arabia-market-entry', '/non-executive-director-uae', '/fractional-cso-mena'],
+    related: ['/board-advisor-dubai', '/saudi-arabia-market-entry', '/non-executive-director-uae', '/fractional-cso-mena', '/blogs/board-advisor-fees-dubai-gcc'],
     engagements: ['meridian-ventures', 'belobaba', 'init-ag-gcc-public-sector'],
   },
   {
@@ -249,7 +249,7 @@ export const LANDING_PAGES: LandingPageData[] = [
       { q: 'Do you accept equity or board-fee arrangements?', a: 'Appointments are structured case by case. Advisory retainers, board fees and performance-linked elements are all possible depending on the company’s stage.' },
       { q: 'What sectors do you focus on?', a: 'AI and enterprise software, smart cities and digital government, FinTech and digital assets, HR Tech, and infrastructure delivered through PPP and BOT models.' },
     ],
-    related: ['/board-advisory', '/fractional-cso-mena', '/board-engagements', '/enterprise-advisory'],
+    related: ['/board-advisory', '/fractional-cso-mena', '/board-engagements', '/enterprise-advisory', '/blogs/board-advisor-fees-dubai-gcc'],
     engagements: ['meridian-ventures', 'belobaba', 'afik-group'],
   },
   {
@@ -344,6 +344,7 @@ export const LINK_LABELS: Record<string, string> = {
   '/growth-acceleration': 'Growth Acceleration ($5,000/mo)',
   '/essential-market-entry': 'Essential Market Entry ($2,500/mo)',
   '/pages/smart-cities-strategic-advisory': 'Smart Cities Strategic Advisory',
+  '/blogs/board-advisor-fees-dubai-gcc': 'Guide: Board Advisor Fees in Dubai & the GCC',
 };
 
 export const PACKAGES = [

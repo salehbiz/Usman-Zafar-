@@ -29,3 +29,26 @@ body {
   -webkit-backdrop-filter: blur(16px);
   border: 1px solid rgba(18, 68, 66, 0.08);
 }
+
+/* Long-form article styling (scoped; legacy posts are unaffected) */
+.article-body { color: rgba(18,68,66,0.85); font-size: 1.0625rem; line-height: 1.75; }
+.article-body > * + * { margin-top: 1.1rem; }
+.article-body p.lead { font-size: 1.2rem; line-height: 1.7; color: #124442; }
+.article-body h2 { color: #124442; font-size: 1.65rem; line-height: 1.25; font-weight: 700; margin-top: 2.75rem; letter-spacing: -0.01em; }
+.article-body h3 { color: #124442; font-size: 1.25rem; font-weight: 700; margin-top: 2rem; }
+.article-body strong { color: #124442; }
+.article-body a { color: #124442; text-decoration: underline; text-underline-offset: 3px; text-decoration-color: rgba(18,68,66,0.35); }
+.article-body a:hover { text-decoration-color: #C8F16B; }
+.article-body ul, .article-body ol { padding-left: 1.4rem; }
+.article-body ul { list-style: disc; }
+.article-body ol { list-style: decimal; }
+.article-body li { margin-top: 0.45rem; padding-left: 0.2rem; }
+.article-body sup a { text-decoration: none; font-size: 0.72em; font-weight: 600; }
+.article-body .table-wrap { overflow-x: auto; border: 1px solid rgba(18,68,66,0.12); border-radius: 16px; background: #fff; }
+.article-body table { width: 100%; border-collapse: collapse; font-size: 0.95rem; line-height: 1.5; }
+.article-body th { background: #124442; color: #F6F5EF; text-align: left; font-weight: 600; padding: 0.75rem 1rem; }
+.article-body td { padding: 0.75rem 1rem; border-top: 1px solid rgba(18,68,66,0.1); vertical-align: top; }
+.article-body tbody tr:nth-child(even) td { background: rgba(18,68,66,0.03); }
+.article-body p.note { font-size: 0.9rem; color: rgba(18,68,66,0.6); }
+.article-body ol.sources { font-size: 0.9rem; color: rgba(18,68,66,0.7); }
+.article-body [id^="src-"] { scroll-margin-top: 120px; }
