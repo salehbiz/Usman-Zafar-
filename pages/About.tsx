@@ -6,305 +6,232 @@ import {
   GraduationCap, BookOpen, Users
 } from 'lucide-react';
 
-const WORK_EXPERIENCE = [
+const WORK_EXPERIENCE: { id: number; role: string; company: string; period: string; location: string; logo?: string; initials?: string; impact: string[]; skills: string[] }[] = [
   {
     id: 1,
-    role: "CEO",
+    role: "Chief Executive Officer",
     company: "World Business Hub (WBH)",
-    period: "2021 – Present",
+    period: "Dec 2019 – Present",
+    location: "Dubai, UAE",
     logo: "https://i.postimg.cc/qvN55XHt/image.png",
     impact: [
-      "Drive 30+ PPP/BOT projects across MENA & Africa.",
-      "Market entry strategies & strategic partnerships.",
-      "Multi-million-dollar contracts for smart infrastructure."
+      "Delivered a US$200M+ portfolio of government and enterprise technology programmes across 20+ countries.",
+      "C-level market acceleration: helping international companies enter and scale in the UAE, GCC, Africa and emerging markets without building large sales teams.",
+      "Developed PPP and BOT frameworks for national-scale smart city and infrastructure programmes, with projects secured in Kenya, Cyprus, Africa and the GCC.",
+      "Advised 90+ organisations across MENA, APAC, Europe, the UK and Africa.",
+      "Facilitated multi-million-dollar cross-border deals, including a EUR 6M European eCommerce transaction.",
+      "Built G2G and B2B strategic alliances across 3+ continents."
     ],
-    skills: ["Smart Cities Strategy", "Global Market Expansion", "Investment & Fundraising", "PPP", "BOT", "C-Level Advisory", "Digital Transformation", "Strategic Partnerships", "Executive Leadership"]
+    skills: ["Smart Cities Strategy", "Executive Leadership", "PPP", "BOT", "C-Level Advisory", "Global Market Expansion", "Investment & Fundraising", "Strategic Partnerships"]
   },
   {
     id: 2,
-    role: "Board Advisor",
-    company: "Bizmoni — All In One Super App",
-    period: "2024 – Present",
-    logo: "https://i.postimg.cc/qv25rBgJ/image.png",
+    role: "Board Advisor (Public Sector CIO Practice)",
+    company: "Meridian Ventures", initials: "MV",
+    period: "Oct 2026 – Present",
+    location: "Dubai, UAE",
     impact: [
-      "Drive global expansion & attract investors.",
-      "AI platform integrating social + marketplace + CRM.",
-      "AI personalization & operations management."
+      "Advise Meridian's leadership on public-sector and higher-education strategy for agentic AI adoption across the GCC and MENA.",
+      "Serve as Public Sector CIO advisor on technology governance, AI deployment frameworks and compliance-aligned digital transformation.",
+      "Introduced and advanced opportunities with multiple universities for agentic AI deployments, supporting Meridian's expansion into education.",
+      "Accelerate C-level access to government bodies, public-sector leaders and academic institutions across the region."
     ],
-    skills: ["International Business Development", "Director level", "Fundraising", "Non-Executive Director", "Digital Strategy", "Working with Investors", "Global Market Expansion", "Board of Directors", "Blockchain Consulting"]
+    skills: ["Board Advisory Services", "MENA Expansion", "Agentic AI", "Public Sector Strategy", "Technology Governance", "Higher Education"]
   },
   {
     id: 3,
-    role: "Senior Board Advisor",
-    company: "SRIVEN",
-    period: "2024 – Present",
-    logo: "https://i.postimg.cc/1RTCNVN7/image.png",
+    role: "Strategic Board Advisor",
+    company: "HaiSaoi", initials: "HS",
+    period: "Nov 2025 – Present",
+    location: "Dublin, Ireland · Remote",
     impact: [
-      "Expansion across MENA/Africa regions.",
-      "Digital strategy, cloud, cybersecurity & analytics.",
-      "Investment growth & executive management."
+      "Strategic board advisor to a Human-Augmented Intelligence firm helping professional service firms turn siloed knowledge into adaptive organisations through its CERA framework.",
+      "MENA market entry and international expansion strategy.",
+      "AI and digital transformation advisory for service-based firms.",
+      "Strategic partnerships, investor relations, go-to-market acceleration, and smart cities and public-sector advisory."
     ],
-    skills: ["International Business Development", "Investments", "Executive Management", "Board Development", "Business Strategy", "Channel Partners"]
+    skills: ["MENA Market Entry", "AI Strategy", "Go-to-Market", "Investor Relations", "Smart Cities", "Strategic Partnerships"]
   },
   {
     id: 4,
-    role: "Board Advisor",
-    company: "X0PA AI",
-    period: "2024 – Present",
-    logo: "https://i.postimg.cc/SRjPbWY5/image.png",
+    role: "Independent Board Advisor & Non-Executive Director",
+    company: "C Level Board Advisory Services", initials: "CL",
+    period: "Aug 2017 – Present",
+    location: "Dubai, UAE · Hybrid",
     impact: [
-      "Expand operations in MENA region.",
-      "AI recruitment platform & bias-free hiring strategy.",
-      "Faster talent matching & strategic partnerships."
+      "X0PA AI (Singapore): MENA expansion strategy for AI-powered recruitment.",
+      "Afik Group (Northern Cyprus): Chief Strategy Officer.",
+      "TR1ton Data (Austria): Smart City Advisor for the EMEA region.",
+      "SkILLZ Middle East (Dubai): digital transformation and smart city initiatives.",
+      "International Prime Awards: Strategic Advisor and Global Jury Member.",
+      "Board Member at Baloch Royals Investment (Dubai), Microlink Networks (Dubai), Belobaba (Estonia/Dubai) and BIN SHAMIKH Group (Saudi Arabia).",
+      "ICONMA USA: Regional Head, Public Sector & System Integration (GCC)."
     ],
-    skills: ["Artificial Intelligence (AI)", "Board Advisory Services", "Global Market Expansion", "International Business Development", "SaaS Development", "Director level", "Strategic Planning", "Channel Partners"]
+    skills: ["Board Governance", "Non-Executive Leadership", "Market Entry", "Fundraising", "AI Strategy", "FinTech", "Smart Cities", "HR Tech"]
   },
   {
     id: 5,
-    role: "Business Partner & Senior Board Member",
-    company: "Let’s Fame",
-    period: "2025 – Present",
-    logo: "https://i.postimg.cc/zGYxxmpZ/image.png",
+    role: "Keynote Speaker & Panelist",
+    company: "Global conferences and forums", initials: "KS",
+    period: "Jan 2010 – Present",
+    location: "EMEA",
     impact: [
-      "Global expansion & funding strategy.",
-      "Partnerships democratizing talent opportunities.",
-      "Managing Director & Board Development."
+      "Delivered 100+ keynotes, moderated panels and led workshops on AI, blockchain, IoT and IP, including at UN and Smart Cities Council events.",
+      "Recognised as a \"Leading Smart City Expert in MENA\" at the 25th GCC Smart Government and Smart Cities Conference.",
+      "Jury member for regional CIO and leadership awards."
     ],
-    skills: ["Director level", "International Business Development", "Working with Investors", "Fund Raising", "Managing Director", "Board Development", "Strategic Partnerships"]
+    skills: ["Keynote Speaking", "Workshop Facilitation", "Smart Cities", "Digital Governance"]
   },
   {
     id: 6,
-    role: "Smart City Advisor",
-    company: "EMEA Region TR1ton Group",
-    period: "2023 – Present",
-    logo: "https://i.postimg.cc/fLPKX1kp/image.png",
+    role: "Advisory Board Member",
+    company: "Bizmoni – AI Business Network",
+    period: "Sep 2024 – Aug 2026",
+    location: "Remote",
+    logo: "https://i.postimg.cc/qv25rBgJ/image.png",
     impact: [
-      "Smart city strategies connecting tech to climate/congestion challenges.",
-      "Sustainable communities & blockchain integration.",
-      "International Business Development."
+      "Advised an AI-powered business networking and deal-flow platform connecting entrepreneurs, investors and strategic partners.",
+      "MENA and GCC market strategy, investor relations and strategic partnerships.",
+      "Cross-border deal origination, ecosystem building and SME digital transformation."
     ],
-    skills: ["Blockchain", "International Business Development", "Smart Cities", "Cryptocurrency", "Business Strategy", "Marketing Strategy"]
+    skills: ["Global Market Expansion", "Investor Relations", "Fundraising", "Digital Strategy", "Board of Directors"]
   },
   {
     id: 7,
-    role: "Board Advisor",
-    company: "Prime Event",
-    period: "2022 – Present",
-    logo: "https://i.postimg.cc/pLvgp5wt/image.png",
+    role: "Strategic Advisor",
+    company: "Sriven Solutions (SRIVEN GEN AI L.L.C-FZ)",
+    period: "Nov 2024 – May 2026",
+    location: "Remote",
+    logo: "https://i.postimg.cc/1RTCNVN7/image.png",
     impact: [
-      "Guide awards strategy + global expansion.",
-      "Secure C-level participation & jury credibility.",
-      "Guest of honor & non-executive director roles."
+      "Advised a UAE-based AI and technology services firm serving governments across MENA, Africa and Central Asia.",
+      "AI strategy, enterprise digital transformation and government investment portal projects in Kenya, Tajikistan and other markets.",
+      "Market entry, business development, partnerships and investor relations."
     ],
-    skills: ["Digital Strategy", "Director level", "International Business Development", "Non-Executive Director", "Corporate Events", "Awards", "Market Research", "Sponsorship"]
+    skills: ["AI Strategy", "Digital Transformation", "Government Technology", "Business Development", "Investor Relations"]
   },
   {
     id: 8,
-    role: "Board Advisor & Smart Cities Expert",
-    company: "ExpertSkillz Middle East FZ",
-    period: "2017 – Present",
-    logo: "https://i.postimg.cc/05J3nCxM/image.png",
+    role: "Senior Business Advisor – MEA & APAC",
+    company: "HYGEAR",
+    period: "Apr 2022 – Jan 2024",
+    location: "Middle East, Africa & Asia-Pacific · Remote",
+    logo: "https://i.postimg.cc/13WJsgsh/image.png",
     impact: [
-      "Digital media/marketing strategy for smart city innovation.",
-      "Engagements in gov, education & creative industries.",
-      "Change Management & AI transformation."
+      "Appointed Regional Director & Senior Board Advisor to expand HYGEAR's MENA and Asia-Pacific presence.",
+      "Signed distribution partners in the GCC and India, with India generating significant revenue."
     ],
-    skills: ["Blockchain", "Channel Partners", "International Business Development", "Smart Cities", "Business Strategy", "Change Management", "Social Media", "Executive Management"]
+    skills: ["Channel Partners", "International Business Development", "Distribution Strategy"]
   },
   {
     id: 9,
-    role: "Strategic Business Advisor",
-    company: "Cinch Technologies Ltd",
-    period: "2019 – Present",
-    logo: "https://i.postimg.cc/9Q1N08PJ/image.png",
+    role: "Chief Executive Officer",
+    company: "DUC Consulting International",
+    period: "Jan 2012 – Sep 2019",
+    location: "Dubai, UAE",
+    logo: "https://i.postimg.cc/K84t70Sq/image.png",
     impact: [
-      "Global expansion & public sector engagement.",
-      "Partnerships across MENA, Africa & APAC.",
-      "ROI insights & IT management."
+      "Supported 80+ companies from the UK, US, Europe, India and Africa in entering the MENA region.",
+      "Secured 100+ projects worth over US$100M.",
+      "Raised US$500M+ in funding for strategic initiatives.",
+      "Strategic alliances including Bin Shamikh Group (Saudi Arabia) and Aspire World."
     ],
-    skills: ["Channel Partners", "International Business Development", "Business Analysis", "Smart Cities", "Change Management", "Executive Management", "IT Management"]
+    skills: ["Smart Cities Strategy", "Channel Partners", "C-Level Advisory", "Fundraising", "Market Entry"]
   },
   {
     id: 10,
-    role: "Council Member",
-    company: "GLG",
-    period: "2018 – Present",
-    logo: "https://i.postimg.cc/wvRWW6Kg/image.png",
+    role: "Senior Advisor",
+    company: "Locus Chain MENA",
+    period: "May 2018 – May 2019",
+    location: "Dubai, UAE",
+    logo: "https://i.postimg.cc/pr2FmZJz/image.png",
     impact: [
-      "Consulting projects worldwide.",
-      "Compliance framework & connecting global expertise.",
-      "Channel Partners & Executive Management."
+      "Introduced Locus Chain's blockchain platform to the MENA region and built a network of channel partners.",
+      "Led fundraising and investor relations with private and public investors.",
+      "Presented the platform to public-sector officials, including at the Federal Authority for Identity and Citizenship."
     ],
-    skills: ["Channel Partners", "Executive Management"]
+    skills: ["Blockchain", "Channel Partners", "Investor Relations", "Key Account Management"]
   },
   {
     id: 11,
-    role: "Chief Strategy Officer",
-    company: "AFIK Group",
-    period: "2023 – 2024",
-    logo: "https://i.postimg.cc/1R6Cw5cr/image.png",
+    role: "Regional Advisor – Middle East & Asia-Pacific",
+    company: "e-takeaway.dk",
+    period: "Sep 2015 – Jan 2018",
+    location: "Middle East & Asia-Pacific · Remote",
+    logo: "https://i.postimg.cc/JzyBHtZK/image.png",
     impact: [
-      "Strategic guidance for construction growth.",
-      "Operations in Turkey, Cyprus, Germany & Greece.",
-      "Marketing Strategy & Smart Cities."
+      "Led strategic expansion across the Middle East, Africa and Asia-Pacific.",
+      "Established partnerships, secured investment and oversaw platform launches in new markets, including a joint-venture agreement signed in London in 2016."
     ],
-    skills: ["International Business Development", "Smart Cities", "Business Strategy", "Consultancy", "Marketing Strategy", "Leadership"]
+    skills: ["Channel Partners", "International Business Development", "Market Launch"]
   },
   {
     id: 12,
-    role: "Senior Business Advisor",
-    company: "HyGear",
-    period: "2022 – 2024",
-    logo: "https://i.postimg.cc/13WJsgsh/image.png",
+    role: "Board Advisor",
+    company: "IMEX Systems",
+    period: "Aug 2015 – Dec 2017",
+    location: "MENA & Asia · Hybrid",
+    logo: "https://i.postimg.cc/Y2srGRR2/image.png",
     impact: [
-      "Distribution partners in GCC + India.",
-      "Expand premium fitness tech & new market growth.",
-      "Operations Management & IT Strategy."
+      "Advised a global e-Government and smart city solutions provider built around the i-Gov platform.",
+      "Helped secure several multi-million-dollar public-sector engagements."
     ],
-    skills: ["Channel Partners", "International Business Development", "Management Consulting", "Team Management", "Operations Management", "IT Strategy", "Executive Management"]
+    skills: ["e-Government", "Smart Cities", "International Business Development", "Business Analysis"]
   },
   {
     id: 13,
-    role: "Business Head Development",
-    company: "KSI Malta",
-    period: "2020 – 2023",
-    logo: "https://i.postimg.cc/C5V4mkHY/image.png",
+    role: "Board Advisor",
+    company: "cloudBuy PLC (UK)",
+    period: "Jul 2014 – Apr 2017",
+    location: "United Kingdom · Hybrid",
+    logo: "https://i.postimg.cc/R0d9MLhX/image.png",
     impact: [
-      "MENA business development & taxation/legal services.",
-      "Leveraging Morison KSi global network.",
-      "Customer Relations & Strategic Planning."
+      "Secured government contracts for eMarketplace and spend-analysis solutions in the Middle East.",
+      "Launched UniBuy Middle East, a UK purchasing portal for the education sector, in Dubai in 2015.",
+      "Signed a strategic alliance with Bin Shamikh Group to serve Saudi Arabia's public and private sectors."
     ],
-    skills: ["Channel Partners", "International Business Development", "Customer Relations", "Strategic Planning", "Business Management", "Consultancy", "Executive Management"]
+    skills: ["Channel Partners", "Public Sector Sales", "eCommerce", "Regional Strategy"]
   },
   {
     id: 14,
-    role: "Analyst Advisor",
-    company: "TNC Group",
-    period: "2019 – 2022",
-    logo: "https://i.postimg.cc/fRbf2wXJ/image.png",
+    role: "Country Manager & Board Advisor – MENA",
+    company: "]init[ AG for Digital Communication",
+    period: "Feb 2012 – Jul 2014",
+    location: "Abu Dhabi, UAE",
+    logo: "https://i.postimg.cc/4xTTVS9C/image.png",
     impact: [
-      "Blockchain advisory, funding & M&A.",
-      "Board composition & governance.",
-      "Represent at industry events & marketing."
+      "Secured more than AED 50 million in public-sector deals across the GCC, including Abu Dhabi and Bahrain.",
+      "Partnered with the Economic Department, Health Authority, ADSIC and Municipality on large-scale eGovernment and eBusiness solutions.",
+      "Worked with the board on long-term strategy for public-sector digital transformation."
     ],
-    skills: ["Channel Partners", "Investment & Fundraising", "M&A", "Cryptocurrency", "Network Management", "Strategic Advisory", "Board Composition"]
+    skills: ["e-Government", "International Business Development", "Business Analysis", "Public Sector Sales"]
   },
   {
     id: 15,
-    role: "CEO & Founder",
-    company: "DUC CONSULTING INT",
-    period: "2003 – Present",
-    logo: "https://i.postimg.cc/K84t70Sq/image.png",
+    role: "Managing Director",
+    company: "Al-Taqnyah Business Solutions",
+    period: "Aug 2006 – Nov 2011",
+    location: "Dubai, UAE",
+    logo: "https://i.postimg.cc/2Sw86DXx/image.png",
     impact: [
-      "80+ companies supported; 100+ projects worth $100M+.",
-      "Raised $500M+ & provided C-level advisory.",
-      "Smart Cities, BOT & PPP models."
+      "Grew a start-up into a multi-million-dollar business in under three years.",
+      "Led major public-sector projects for Dubai Chamber, ENOC, Abu Dhabi Judicial Department and the Ministry of Health."
     ],
-    skills: ["Channel Partners", "International Business Development", "Smart Cities", "Cryptocurrency", "Business Strategy", "Entrepreneurship", "IT Strategy", "Board Development", "BOT", "PPP"]
+    skills: ["Team Management", "Customer Relations", "IT Strategy", "Public Sector Projects"]
   },
   {
     id: 16,
-    role: "Senior Advisor",
-    company: "Locus Chain MENA",
-    period: "2018 – 2019",
-    logo: "https://i.postimg.cc/pr2FmZJz/image.png",
-    impact: [
-      "Channel partners, investor relations & public sector accounts.",
-      "Localization, branding & global representation.",
-      "Blockchain & Business Planning."
-    ],
-    skills: ["Blockchain", "Channel Partners", "International Business Development", "Business Planning", "Customer Relations", "Management Consulting", "Business Strategy"]
-  },
-  {
-    id: 17,
-    role: "Regional Adviser",
-    company: "TAKEAWAY",
-    period: "2015 – Present",
-    logo: "https://i.postimg.cc/JzyBHtZK/image.png",
-    impact: [
-      "Expansion Middle East/Africa/APAC.",
-      "Partnerships, investments & operations setup.",
-      "Board Development & Marketing Strategy."
-    ],
-    skills: ["Channel Partners", "International Business Development", "Business Planning", "Investments", "Operations Management", "Executive Management", "Board Development"]
-  },
-  {
-    id: 18,
-    role: "Business Development Manager",
-    company: "IMEX System Ltd.",
-    period: "2015 – 2017",
-    logo: "https://i.postimg.cc/Y2srGRR2/image.png",
-    impact: [
-      "Smart city + eGovernment solutions.",
-      "Multi-million public sector engagements.",
-      "i-Gov platform growth."
-    ],
-    skills: ["International Business Development", "Business Analysis", "Customer Relations", "Smart Cities", "IT Governance", "Enterprise Software"]
-  },
-  {
-    id: 19,
-    role: "Advisory Board Member",
-    company: "CloudBuy",
-    period: "2014 – 2017",
-    logo: "https://i.postimg.cc/R0d9MLhX/image.png",
-    impact: [
-      "Transactional eCommerce platform & government contracts.",
-      "Regional plans & UK board insights.",
-      "Competitive Analysis & Cloud Computing."
-    ],
-    skills: ["Channel Partners", "International Business Development", "Business Analysis", "Enterprise Software", "Consulting", "Competitive Analysis", "Marketing Strategy", "Cloud Computing"]
-  },
-  {
-    id: 20,
-    role: "Managing Partner",
-    company: "ICONMA",
-    period: "2014 – 2016",
-    logo: "https://i.postimg.cc/DZYTGfqt/image.png",
-    impact: [
-      "Public sector projects & partnerships.",
-      "Revenue growth & gov solutions delivery.",
-      "Team Leadership & Software Project Management."
-    ],
-    skills: ["Team Leadership", "Software Project Management", "Team Management", "Enterprise Software", "IT Management"]
-  },
-  {
-    id: 21,
-    role: "Country Manager",
-    company: "Init",
-    period: "2012 – 2014",
-    logo: "https://i.postimg.cc/4xTTVS9C/image.png",
-    impact: [
-      "Secured AED50M+ public sector deals (Abu Dhabi + Bahrain).",
-      "eGov/eBusiness & full sales cycle leadership.",
-      "Business Analysis & Smart Cities."
-    ],
-    skills: ["International Business Development", "Business Analysis", "Smart Cities", "Software Project Management", "Board Development"]
-  },
-  {
-    id: 22,
-    role: "Managing Director",
-    company: "AL TAQNYAH Business Solutions Dubai",
-    period: "2006 – 2011",
-    logo: "https://i.postimg.cc/2Sw86DXx/image.png",
-    impact: [
-      "Scaled startup to multi-million revenue.",
-      "Led major public sector projects & IT innovation.",
-      "Client Relations & Enterprise Software."
-    ],
-    skills: ["Customer Relations", "Team Management", "Enterprise Software", "Consulting", "Business Management", "IT Strategy", "Executive Management"]
-  },
-  {
-    id: 23,
     role: "Director of Information Technology",
     company: "Ajman Government",
-    period: "2004 – 2006",
+    period: "Aug 2004 – Aug 2006",
+    location: "Ajman, UAE",
     logo: "https://i.postimg.cc/Qxgj4Ds8/image.png",
     impact: [
-      "Chaired IT steering; ERP/GIS/DMS deployments.",
-      "Saved AED90M; 5-year eGov roadmap.",
-      "Business Analysis & Smart Cities."
+      "Pioneered e-Government initiatives for the Emirate of Ajman as Chair of the IT Steering Committee.",
+      "Led infrastructure and data-centre set-up and the deployment of ERP, GIS and DMS systems.",
+      "Saved AED 90 million through strategic programme management and created a five-year e-Government roadmap."
     ],
-    skills: ["Business Analysis", "ERP", "Smart Cities", "Project Planning", "Management Consulting", "IT Governance", "Operations Management", "Change Management"]
+    skills: ["Business Analysis", "ERP", "IT Governance", "e-Government", "Programme Management"]
   }
 ];
 
@@ -332,11 +259,18 @@ const RoleCard: React.FC<{ data: typeof WORK_EXPERIENCE[0]; isDark: boolean }> =
                   ${isDark ? 'bg-white/5 border-white/10' : 'bg-[#124442]/5 border-[#124442]/10'}
                 `}
               >
-                <img 
-                  src={data.logo || "https://placehold.co/100x100/e2e8f0/124442?text=Logo"} 
-                  alt={`${data.company} Logo`}
-                  className="w-full h-full object-contain opacity-90"
-                />
+                {data.logo ? (
+                  <img 
+                    src={data.logo} 
+                    alt={`${data.company} logo`}
+                    className="w-full h-full object-contain opacity-90"
+                    loading="lazy"
+                  />
+                ) : (
+                  <span className={`text-sm font-bold tracking-wide ${isDark ? 'text-[#C8F16B]' : 'text-[#124442]'}`}>
+                    {data.initials ?? data.company.replace(/[^A-Za-z ]/g, '').split(' ').filter(Boolean).slice(0, 2).map(w => w[0]).join('').toUpperCase()}
+                  </span>
+                )}
               </div>
               
               <div className="flex-grow">
@@ -346,7 +280,7 @@ const RoleCard: React.FC<{ data: typeof WORK_EXPERIENCE[0]; isDark: boolean }> =
                             {data.role}
                         </h3>
                         <p className={`text-sm font-medium mt-1 ${isDark ? 'text-white/60' : 'text-[#124442]/60'}`}>
-                            {data.company}
+                            {data.company}{data.location ? <span className="opacity-70"> · {data.location}</span> : null}
                         </p>
                     </div>
                     
@@ -535,15 +469,15 @@ const About: React.FC = () => {
                  </div>
                  <h2 className="text-4xl md:text-5xl font-semibold text-[#124442] tracking-tight">Global Work Experience</h2>
                  <p className="text-[#124442]/60 mt-4 text-lg font-light max-w-2xl">
-                    20+ years across academia, industry, smart cities, and market expansion.
+                    25+ years across government, industry, academia, smart cities and market expansion.
                  </p>
               </div>
               
               {/* Logo Strip Placeholder */}
               <div className="flex items-center gap-3 opacity-60 grayscale hidden lg:flex">
                  <div className="px-4 py-1.5 rounded-full border border-[#124442]/20 text-xs font-bold text-[#124442]">WBH</div>
-                 <div className="px-4 py-1.5 rounded-full border border-[#124442]/20 text-xs font-bold text-[#124442]">SRIVEN</div>
-                 <div className="px-4 py-1.5 rounded-full border border-[#124442]/20 text-xs font-bold text-[#124442]">BIZMONI</div>
+                 <div className="px-4 py-1.5 rounded-full border border-[#124442]/20 text-xs font-bold text-[#124442]">MERIDIAN</div>
+                 <div className="px-4 py-1.5 rounded-full border border-[#124442]/20 text-xs font-bold text-[#124442]">HAISAOI</div>
                  <div className="px-4 py-1.5 rounded-full border border-[#124442]/20 text-xs font-bold text-[#124442]">X0PA</div>
               </div>
            </div>
@@ -551,10 +485,10 @@ const About: React.FC = () => {
            {/* B) QUICK STATS ROW */}
            <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-8">
               {[
-                 { val: "430", label: "Conference Speaking Engagements" },
-                 { val: "350", label: "Global Companies" },
-                 { val: "350", label: "Satisfied Clients Globally" },
-                 { val: "350", label: "Smart Government Engagements" }
+                 { val: "US$200M+", label: "Programme Portfolio Delivered" },
+                 { val: "90+", label: "Organisations Advised" },
+                 { val: "20+", label: "Countries" },
+                 { val: "100+", label: "Keynotes & Panels" }
               ].map((stat, i) => (
                  <div key={i} className="bg-white rounded-2xl p-6 border border-[#124442]/5 shadow-sm text-center">
                     <p className="text-3xl font-bold text-[#124442] mb-1">{stat.val}</p>
@@ -572,7 +506,7 @@ const About: React.FC = () => {
                  <div className="lg:col-span-2 space-y-6">
                     <h3 className="text-2xl font-semibold text-[#C8F16B]">Executive Summary</h3>
                     <p className="text-[#F3F6F4]/80 text-lg leading-relaxed font-light">
-                       Dr. Usman Zafar is a forward-thinking leader with over 20 years of expertise in academia, industry, and innovation. As Executive Chairman of World Business Hub and a PhD holder, he excels in building strategic partnerships and optimizing organizational efficiency. He has driven over 100 tech projects, secured multi-million-dollar investments, and accelerated growth in Smart Cities, PPP, and BOT initiatives across MENA, APAC, and Africa.
+                       Dr. Usman Zafar is a Dubai-based board advisor, non-executive director and CEO of World Business Hub, with more than 25 years across government, industry and academia. A former Director of IT for the Ajman Government, he has delivered a US$200M+ portfolio of government and enterprise technology programmes in 20+ countries, secured more than AED 50 million in GCC public-sector contracts with ]init[ AG, and advised 90+ organisations on market entry, smart cities, PPP/BOT and AI. Since October 2026 he has served as Board Advisor in Meridian Ventures' Public Sector CIO Practice.
                     </p>
                     <div className="flex flex-wrap gap-3 pt-2">
                        {["Smart Cities Strategy", "Capital Fundraising", "Digital Transformation"].map((tag, i) => (
