@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { ArrowRight } from 'lucide-react';
-import { useNavigate } from 'react-router-dom';
+import { Link } from 'react-router-dom';
 
 const SERVICES = [
   {
@@ -42,7 +42,6 @@ const SERVICES = [
 
 const ServicesInteractive: React.FC = () => {
   const [activeId, setActiveId] = useState(1);
-  const navigate = useNavigate();
 
   return (
     <section className="relative w-full pt-24 px-6 md:px-12 bg-transparent z-10">
@@ -79,12 +78,12 @@ const ServicesInteractive: React.FC = () => {
                            <p className="text-[#F6F5EF]/60 text-sm leading-relaxed max-w-xs">
                               {s.description}
                            </p>
-                           <button 
-                             onClick={() => navigate(s.path)}
+                           <Link 
+                             to={s.path}
                              className="mt-4 text-[#C8F16B] text-xs font-bold uppercase tracking-widest border-b border-[#C8F16B]/20 hover:border-[#C8F16B] pb-1 transition-colors"
                            >
                              Learn More
-                           </button>
+                           </Link>
                         </div>
                      </div>
                   </div>
@@ -125,12 +124,12 @@ const ServicesInteractive: React.FC = () => {
           <div className="lg:col-span-4 pl-0 lg:pl-8 flex flex-col justify-center h-full">
              <div className="flex flex-col gap-3">
                 {SERVICES.map((s) => (
-                   <div 
+                   <Link 
                       key={s.id}
                       onMouseEnter={() => setActiveId(s.id)}
-                      onClick={() => navigate(s.path)}
+                      to={s.path}
                       className={`
-                        group relative flex items-center justify-between p-6 rounded-[20px] cursor-pointer
+                        group relative flex items-center justify-between p-6 rounded-[20px]
                         transition-all duration-500 border backdrop-blur-sm
                         ${activeId === s.id 
                            ? 'bg-[#C8F16B]/[0.05] border-[#C8F16B]/40 shadow-[0_10px_40px_-10px_rgba(200,241,107,0.15)] scale-[1.02] -translate-y-1' 
@@ -152,7 +151,7 @@ const ServicesInteractive: React.FC = () => {
                       `}>
                          <ArrowRight size={18} />
                       </div>
-                   </div>
+                   </Link>
                 ))}
              </div>
           </div>

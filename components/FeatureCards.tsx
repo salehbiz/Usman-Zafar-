@@ -1,9 +1,8 @@
 import React from 'react';
 import { ArrowRight, ArrowUpRight } from 'lucide-react';
-import { useNavigate } from 'react-router-dom';
+import { Link } from 'react-router-dom';
 
 const FeatureCards: React.FC = () => {
-  const navigate = useNavigate();
 
   return (
     <section className="py-24 px-6 md:px-12 -mt-[24px] md:-mt-[40px] lg:-mt-[60px] relative z-10">
@@ -44,13 +43,13 @@ const FeatureCards: React.FC = () => {
            </p>
 
            <div className="flex flex-wrap gap-4">
-              <button 
-                onClick={() => navigate('/services/market-acceleration')}
+              <Link 
+                to={'/pages/board-advisory-market-acceleration'}
                 className="px-8 py-4 bg-brand text-white rounded-full font-medium hover:shadow-lg hover:shadow-brand/20 transition-all flex items-center gap-2"
               >
                 View Portfolio
                 <ArrowRight size={18} />
-              </button>
+              </Link>
            </div>
         </div>
 

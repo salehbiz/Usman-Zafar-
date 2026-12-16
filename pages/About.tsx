@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { Link } from 'react-router-dom';
 import { 
   ArrowRight, Globe, ShieldCheck, Cpu, Building2, 
   Briefcase, Award, Mic, CheckCircle2, ChevronDown, ChevronUp, Linkedin, LayoutGrid,
@@ -416,7 +416,6 @@ const RoleCard: React.FC<{ data: typeof WORK_EXPERIENCE[0]; isDark: boolean }> =
 };
 
 const About: React.FC = () => {
-  const navigate = useNavigate();
 
   useEffect(() => {
     window.scrollTo(0, 0);
@@ -448,7 +447,7 @@ const About: React.FC = () => {
 
               <div className="absolute inset-0 p-8 md:p-12 lg:p-20 flex flex-col justify-center items-start z-10">
                   <div className="flex items-center gap-3 text-xs md:text-sm font-bold mb-8 uppercase tracking-widest">
-                      <span className="text-white/60 cursor-pointer hover:text-[#C8F16B] transition-colors" onClick={() => navigate('/')}>Home</span>
+                      <Link className="text-white/60 hover:text-[#C8F16B] transition-colors" to={'/'}>Home</Link>
                       <span className="text-[#C8F16B]">/</span>
                       <span className="text-white">About</span>
                   </div>
@@ -655,12 +654,12 @@ const About: React.FC = () => {
                        Dr. Usman Zafar is a senior academic advisor and educator with PhDs in Information Technology and International Trade and Business. He has taught and advised across leading universities in the UAE, Asia, and Europe, contributing to curriculum development, accreditation, and industry-aligned education.
                     </p>
                  </div>
-                 <button 
-                    onClick={() => navigate('/academic-experience')}
+                 <Link 
+                    to={'/academic-experience'}
                     className="flex items-center gap-2 text-[#124442] font-semibold text-sm hover:text-[#1A5A59] transition-colors mt-auto"
                  >
                     View Academic Experience <ArrowRight size={16} />
-                 </button>
+                 </Link>
               </div>
 
               {/* Card 2: Keynotes & Conferences */}
@@ -675,12 +674,12 @@ const About: React.FC = () => {
                        Global keynote speaker and panelist across smart cities, AI, digital policy, governance, and emerging technologies, with hundreds of engagements worldwide.
                     </p>
                  </div>
-                 <button 
-                    onClick={() => navigate('/keynotes')}
+                 <Link 
+                    to={'/keynotes'}
                     className="flex items-center gap-2 text-[#C8F16B] font-semibold text-sm hover:text-white transition-colors mt-auto relative z-10"
                  >
                     View Keynotes <ArrowRight size={16} />
-                 </button>
+                 </Link>
               </div>
 
               {/* Card 3: Advisory */}
@@ -694,12 +693,12 @@ const About: React.FC = () => {
                        Bridging academia and industry through advisory roles, curriculum alignment, accreditation support, and executive guidance for institutions and innovation ecosystems.
                     </p>
                  </div>
-                 <button 
-                    onClick={() => navigate('/academic-experience')}
+                 <Link 
+                    to={'/academic-experience'}
                     className="flex items-center gap-2 text-[#124442] font-semibold text-sm hover:text-[#1A5A59] transition-colors mt-auto"
                  >
                     Learn More <ArrowRight size={16} />
-                 </button>
+                 </Link>
               </div>
 
            </div>
@@ -721,12 +720,12 @@ const About: React.FC = () => {
                     Partner with an advisor who bridges the gap between high-level policy and on-the-ground execution.
                  </p>
                  
-                 <button 
-                    onClick={() => navigate('/contact')}
-                    className="px-10 py-5 bg-gradient-to-r from-[#C8F16B] to-[#B5DC5A] text-[#0B1F1C] rounded-full font-bold text-lg hover:shadow-[0_0_30px_rgba(200,241,107,0.4)] hover:scale-105 transition-all duration-300 transform"
+                 <Link 
+                    to={'/contact'}
+                    className="inline-block px-10 py-5 bg-gradient-to-r from-[#C8F16B] to-[#B5DC5A] text-[#0B1F1C] rounded-full font-bold text-lg hover:shadow-[0_0_30px_rgba(200,241,107,0.4)] hover:scale-105 transition-all duration-300 transform"
                  >
                     Book a Strategic Call
-                 </button>
+                 </Link>
                </div>
            </div>
         </section>

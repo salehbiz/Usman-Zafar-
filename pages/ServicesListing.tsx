@@ -1,11 +1,10 @@
 import React, { useEffect } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { Link } from 'react-router-dom';
 import { ArrowRight, Check, ShieldCheck, Globe, Layers, Zap, ArrowUpRight } from 'lucide-react';
 import AdvisoryPackagesGrid from '../components/AdvisoryPackagesGrid';
 import TestimonialsGrid from '../components/TestimonialsGrid';
 
 const ServicesListing: React.FC = () => {
-  const navigate = useNavigate();
 
   useEffect(() => {
     window.scrollTo(0, 0);
@@ -109,7 +108,7 @@ const ServicesListing: React.FC = () => {
         <div className="relative z-20 text-center px-6 md:px-12 max-w-[1000px] mt-16 animate-fade-in">
             {/* Breadcrumb */}
             <div className="inline-flex items-center gap-3 bg-white/5 backdrop-blur-md border border-white/10 px-6 py-2 rounded-full mb-10 shadow-lg">
-                <span className="text-white/70 text-sm font-medium cursor-pointer hover:text-white transition-colors" onClick={() => navigate('/')}>Home</span>
+                <Link className="text-white/70 text-sm font-medium hover:text-white transition-colors" to={'/'}>Home</Link>
                 <ArrowRight size={14} className="text-[#C8F16B]" />
                 <span className="text-[#C8F16B] text-sm font-medium">Services</span>
             </div>
@@ -221,10 +220,10 @@ const ServicesListing: React.FC = () => {
             {/* GRID LAYOUT: Desktop 4 columns (flows 4 then 3 for 7 items), Tablet 2, Mobile 1 */}
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
                {SERVICES_GRID.map((service, idx) => (
-                  <div 
+                  <Link 
                      key={idx}
-                     onClick={() => navigate(service.path)}
-                     className="group flex flex-col bg-white rounded-[24px] overflow-hidden border border-[#124442]/5 shadow-sm hover:shadow-[0_20px_40px_-10px_rgba(18,68,66,0.1)] hover:-translate-y-2 hover:border-[#C8F16B]/30 transition-all duration-300 cursor-pointer h-full"
+                     to={service.path}
+                     className="group flex flex-col bg-white rounded-[24px] overflow-hidden border border-[#124442]/5 shadow-sm hover:shadow-[0_20px_40px_-10px_rgba(18,68,66,0.1)] hover:-translate-y-2 hover:border-[#C8F16B]/30 transition-all duration-300 h-full"
                   >
                      {/* Card Image */}
                      <div className="relative h-48 overflow-hidden">
@@ -255,7 +254,7 @@ const ServicesListing: React.FC = () => {
                            </div>
                         </div>
                      </div>
-                  </div>
+                  </Link>
                ))}
             </div>
          </div>
@@ -286,8 +285,8 @@ const ServicesListing: React.FC = () => {
                   Policy. AI. Markets. Execution — delivered with global credibility.
                </p>
                
-               <button 
-                  onClick={() => navigate('/contact')}
+               <Link 
+                  to={'/contact'}
                   className="relative group/btn px-10 py-5 bg-[#C8F16B] text-[#0B1F1C] rounded-full font-bold text-lg hover:bg-white transition-all duration-300 transform hover:scale-105 hover:shadow-[0_0_40px_rgba(200,241,107,0.3)] flex items-center gap-3 overflow-hidden"
                >
                   <span className="relative z-10 flex items-center gap-3">
@@ -295,7 +294,7 @@ const ServicesListing: React.FC = () => {
                   </span>
                   {/* Sheen Effect */}
                   <div className="absolute top-0 -left-full w-full h-full bg-gradient-to-r from-transparent via-white/40 to-transparent skew-x-12 group-hover/btn:animate-[shimmer_1s_infinite]"></div>
-               </button>
+               </Link>
             </div>
          </div>
       </section>

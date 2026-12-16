@@ -1,10 +1,9 @@
 import React, { useRef } from 'react';
 import { ArrowRight, ChevronRight, ChevronLeft } from 'lucide-react';
-import { useNavigate } from 'react-router-dom';
+import { Link } from 'react-router-dom';
 import { SERVICES } from '../constants';
 
 const ServicesSlider: React.FC = () => {
-  const navigate = useNavigate();
   const scrollRef = useRef<HTMLDivElement>(null);
 
   const scroll = (direction: 'left' | 'right') => {
@@ -52,21 +51,19 @@ const ServicesSlider: React.FC = () => {
           className="flex gap-5 overflow-x-auto snap-x snap-mandatory pb-16 no-scrollbar px-1 -mx-1"
         >
           {SERVICES.map((service, index) => (
-            <div 
+            <Link 
               key={index} 
-              onClick={() => navigate(service.path)}
-              className="
-                snap-start flex-shrink-0 w-[270px] md:w-[300px] h-[240px]
+              to={service.path}
+              className="snap-start flex-shrink-0 w-[270px] md:w-[300px] h-[240px]
                 rounded-[24px] p-6
                 flex flex-col justify-between
-                relative overflow-hidden group cursor-pointer
+                relative overflow-hidden group
                 transition-all duration-500 ease-[cubic-bezier(0.25,0.8,0.25,1)]
                 border border-[#C8F16B]/15
                 bg-[linear-gradient(135deg,#1C4B45_0%,#0F2F2C_55%,#0A2321_100%)]
                 shadow-[0_18px_40px_rgba(0,0,0,0.35)]
                 hover:-translate-y-1 hover:shadow-[0_25px_50px_rgba(0,0,0,0.4)]
-                hover:border-[#C8F16B]/40
-              "
+                hover:border-[#C8F16B]/40"
             >
                {/* Hover Brightening Overlay */}
                <div className="absolute inset-0 bg-white/0 group-hover:bg-white/[0.03] transition-colors duration-500 pointer-events-none"></div>
@@ -103,7 +100,7 @@ const ServicesSlider: React.FC = () => {
                     <ArrowRight size={14} strokeWidth={2.5} />
                   </div>
                </div>
-            </div>
+            </Link>
           ))}
           {/* Right Padding Spacer */}
           <div className="w-4 flex-shrink-0" />

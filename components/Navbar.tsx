@@ -1,12 +1,11 @@
 import React, { useState, useEffect } from 'react';
-import { NavLink, useNavigate, useLocation } from 'react-router-dom';
+import { Link, NavLink, useLocation } from 'react-router-dom';
 import { Menu, X } from 'lucide-react';
 import { NAV_ITEMS } from '../constants';
 
 const Navbar: React.FC = () => {
   const [isOpen, setIsOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
-  const navigate = useNavigate();
   const location = useLocation();
   const isHomePage = location.pathname === '/';
 
@@ -113,9 +112,9 @@ const Navbar: React.FC = () => {
               {item.label}
             </NavLink>
           ))}
-          <button onClick={() => { navigate('/contact'); setIsOpen(false); }} className="w-full py-3 bg-[#C8F16B] text-[#134443] font-bold rounded-xl mt-2">
+          <Link to="/contact" onClick={() => setIsOpen(false)} className="block text-center w-full py-3 bg-[#C8F16B] text-[#134443] font-bold rounded-xl mt-2">
             Book a Call
-          </button>
+          </Link>
         </div>
       )}
     </nav>

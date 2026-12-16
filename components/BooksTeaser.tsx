@@ -1,6 +1,6 @@
 import React from 'react';
 import { ArrowRight } from 'lucide-react';
-import { useNavigate } from 'react-router-dom';
+import { Link } from 'react-router-dom';
 
 const BOOKS = [
   {
@@ -21,24 +21,23 @@ const BOOKS = [
 ];
 
 const BooksTeaser: React.FC = () => {
-  const navigate = useNavigate();
 
   return (
     <section className="py-24 px-6 md:px-12 bg-[#F6F5EF] border-t border-[#124442]/5">
       <div className="max-w-[1400px] mx-auto">
          <div className="flex justify-between items-end mb-12">
             <h2 className="text-3xl font-semibold text-[#124442] tracking-tight">Latest Publications</h2>
-            <button onClick={() => navigate('/books')} className="hidden md:flex items-center gap-2 text-[#124442] font-medium border-b border-[#124442]/20 pb-1 hover:border-[#124442] transition-all">
+            <Link to={'/books'} className="hidden md:flex items-center gap-2 text-[#124442] font-medium border-b border-[#124442]/20 pb-1 hover:border-[#124442] transition-all">
                 View Library <ArrowRight size={16} />
-            </button>
+            </Link>
          </div>
 
          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {BOOKS.map((book, i) => (
-               <div 
+               <Link 
                  key={i} 
-                 onClick={() => navigate('/books')}
-                 className="group cursor-pointer"
+                 to={'/books'}
+                 className="block group"
                >
                   <div className={`relative h-[420px] rounded-[24px] overflow-hidden shadow-lg group-hover:shadow-2xl transition-all duration-500 ${book.coverColor} flex items-center justify-center p-8 border border-white/10`}>
                      {/* Editorial Mockup Styling */}
@@ -60,14 +59,14 @@ const BooksTeaser: React.FC = () => {
                         <ArrowRight size={18} />
                      </span>
                   </div>
-               </div>
+               </Link>
             ))}
          </div>
          
          <div className="mt-8 text-center md:hidden">
-            <button onClick={() => navigate('/books')} className="inline-flex items-center gap-2 text-[#124442] font-medium border-b border-[#124442]/20 pb-1">
+            <Link to={'/books'} className="inline-flex items-center gap-2 text-[#124442] font-medium border-b border-[#124442]/20 pb-1">
                 View Library <ArrowRight size={16} />
-            </button>
+            </Link>
          </div>
       </div>
     </section>

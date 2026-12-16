@@ -111,15 +111,15 @@ const App: React.FC = () => {
 
             {/* Books Routes */}
             <Route path="/books" element={<BooksListing />} />
-            <Route path="/books/:slug" element={<BookDetail />} />
+            <Route path="/books/:slug" element={<BookDetail NotFound={NotFound} />} />
 
             {/* Blogs Routes */}
             <Route path="/blogs" element={<BlogsListing />} />
-            <Route path="/blogs/:slug" element={<BlogDetail />} />
+            <Route path="/blogs/:slug" element={<BlogDetail NotFound={NotFound} />} />
             
             {/* Insights Aliases for Backward Compatibility */}
             <Route path="/insights" element={<BlogsListing />} />
-            <Route path="/insights/:slug" element={<BlogDetail />} />
+            <Route path="/insights/:slug" element={<BlogDetail NotFound={NotFound} />} />
 
             {/* Media Route */}
             <Route path="/media" element={<MediaListing />} />

@@ -1,10 +1,9 @@
 import React from 'react';
 import { ArrowRight } from 'lucide-react';
-import { useNavigate } from 'react-router-dom';
+import { Link } from 'react-router-dom';
 import { SERVICE_CONTENT } from '../constants';
 
 const ThoughtLeadership: React.FC = () => {
-  const navigate = useNavigate();
   // Updated key to match constants.tsx and fixed property access
   const content = SERVICE_CONTENT['keynotes-public-speaking'];
 
@@ -26,15 +25,15 @@ const ThoughtLeadership: React.FC = () => {
             {content.sections[0]?.content}
           </p>
           
-          <button 
-             onClick={() => navigate('/pages/keynotes-public-speaking')}
+          <Link 
+             to={'/pages/keynotes-public-speaking'}
              className="group flex items-center gap-3 text-white font-medium text-lg"
           >
              <span className="border-b border-white/30 pb-1 group-hover:border-[#C8F16B] group-hover:text-[#C8F16B] transition-all">
                 View Keynotes
              </span>
              <ArrowRight size={20} className="text-[#C8F16B] group-hover:translate-x-1 transition-transform" />
-          </button>
+          </Link>
         </div>
 
         {/* Right: Cinematic Visual */}

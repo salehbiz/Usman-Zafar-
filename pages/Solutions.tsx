@@ -1,4 +1,5 @@
 import React, { useEffect } from 'react';
+import { Link } from 'react-router-dom';
 import AdvisoryPackages from '../components/AdvisoryPackages';
 
 const Solutions: React.FC = () => {
@@ -93,12 +94,12 @@ const Solutions: React.FC = () => {
          <div className="absolute inset-0 bg-gradient-to-t from-brand/50 to-transparent opacity-50"></div>
          <div className="relative z-10 max-w-4xl mx-auto px-6 text-center">
             <h2 className="text-4xl md:text-6xl font-semibold text-white tracking-tighter mb-8 italic">Ready to scale across the MENA region?</h2>
-            <button 
-              onClick={() => { window.location.href = '/contact'; }}
-              className="px-12 py-5 bg-accent text-brand font-bold rounded-full hover:bg-white transition-all transform hover:scale-105 shadow-xl"
+            <Link to="/contact" 
+              
+              className="inline-block px-12 py-5 bg-accent text-brand font-bold rounded-full hover:bg-white transition-all transform hover:scale-105 shadow-xl"
             >
                Book a Consultation
-            </button>
+            </Link>
          </div>
       </section>
     </div>

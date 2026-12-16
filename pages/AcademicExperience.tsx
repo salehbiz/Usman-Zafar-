@@ -1,5 +1,5 @@
 import React, { useEffect } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { Link } from 'react-router-dom';
 import { ArrowLeft, GraduationCap } from 'lucide-react';
 import FinalCTA from '../components/FinalCTA';
 
@@ -55,7 +55,6 @@ const ACADEMIC_ROLES = [
 ];
 
 const AcademicExperience: React.FC = () => {
-  const navigate = useNavigate();
 
   useEffect(() => {
     window.scrollTo(0, 0);
@@ -65,12 +64,12 @@ const AcademicExperience: React.FC = () => {
     <div className="bg-[#F6F5EF] min-h-screen pt-24 font-sans text-[#124442]">
       
       <div className="px-6 md:px-12 max-w-[1400px] mx-auto mb-8">
-          <button 
-             onClick={() => navigate('/about')}
+          <Link 
+             to={'/about'}
              className="flex items-center gap-2 text-[#124442]/60 hover:text-[#124442] font-medium transition-colors"
           >
              <ArrowLeft size={18} /> Back to About
-          </button>
+          </Link>
        </div>
 
       <div className="px-6 md:px-12 max-w-[1400px] mx-auto mb-16 lg:mb-20">

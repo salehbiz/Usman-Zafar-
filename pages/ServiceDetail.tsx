@@ -1,6 +1,6 @@
 import React, { useEffect } from 'react';
 import { ArrowRight, Check, ArrowUpRight } from 'lucide-react';
-import { useNavigate } from 'react-router-dom';
+import { Link } from 'react-router-dom';
 import { ServicePageContent } from '../types';
 import { SERVICES } from '../constants';
 
@@ -22,7 +22,6 @@ interface ServiceDetailProps {
 }
 
 const ServiceDetail: React.FC<ServiceDetailProps> = ({ content }) => {
-  const navigate = useNavigate();
   const relatedServices = SERVICES.filter(s => !s.path.includes(content.id)).slice(0, 4);
   const heroImageUrl = HERO_IMAGES[content.id] || DEFAULT_HERO_IMAGE;
 
@@ -38,9 +37,9 @@ const ServiceDetail: React.FC<ServiceDetailProps> = ({ content }) => {
          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-24 items-center">
             
             <div className="animate-slide-up-fade">
-               <button onClick={() => navigate('/services')} className="text-sm font-semibold uppercase tracking-widest text-brand/50 mb-8 hover:text-brand transition-colors">
+               <Link to={'/services'} className="inline-block text-sm font-semibold uppercase tracking-widest text-brand/50 mb-8 hover:text-brand transition-colors">
                   ← Services
-               </button>
+               </Link>
                <h1 className="text-5xl lg:text-7xl font-semibold text-[#124442] tracking-tighter leading-[1.05] mb-6">
                   {content.title}
                </h1>
@@ -127,9 +126,9 @@ const ServiceDetail: React.FC<ServiceDetailProps> = ({ content }) => {
                         <div className="relative z-10">
                            <h3 className="text-2xl font-semibold mb-2">Ready to scale?</h3>
                            <p className="text-[#F3F6F4]/70 text-sm mb-6">Schedule a strategic consultation to discuss your specific requirements.</p>
-                           <button onClick={() => navigate('/contact')} className="w-full py-4 bg-[#C8F16B] text-[#0B1F1C] rounded-xl font-bold hover:bg-white transition-colors">
+                           <Link to={'/contact'} className="inline-block w-full py-4 bg-[#C8F16B] text-[#0B1F1C] rounded-xl font-bold hover:bg-white transition-colors">
                               Book a Call
-                           </button>
+                           </Link>
                         </div>
                      </div>
 
@@ -139,10 +138,10 @@ const ServiceDetail: React.FC<ServiceDetailProps> = ({ content }) => {
                         <ul className="space-y-4">
                            {relatedServices.map((s, i) => (
                               <li key={i}>
-                                 <button onClick={() => navigate(s.path)} className="flex items-center justify-between w-full text-left group">
+                                 <Link to={s.path} className="flex items-center justify-between w-full text-left group">
                                     <span className="text-[#124442]/80 font-medium group-hover:text-[#124442] transition-colors">{s.title}</span>
                                     <ArrowUpRight size={16} className="text-[#124442]/30 group-hover:text-[#C8F16B] transition-colors" />
-                                 </button>
+                                 </Link>
                               </li>
                            ))}
                         </ul>
@@ -162,9 +161,9 @@ const ServiceDetail: React.FC<ServiceDetailProps> = ({ content }) => {
                <h2 className="text-4xl lg:text-6xl font-semibold text-white mb-8 tracking-tight">
                   Let's build clarity.
                </h2>
-               <button onClick={() => navigate('/contact')} className="px-10 py-5 bg-white text-[#0B2625] rounded-full font-bold text-lg hover:bg-[#C8F16B] transition-colors">
+               <Link to={'/contact'} className="inline-block px-10 py-5 bg-white text-[#0B2625] rounded-full font-bold text-lg hover:bg-[#C8F16B] transition-colors">
                   Start Conversation
-               </button>
+               </Link>
             </div>
          </div>
       </section>

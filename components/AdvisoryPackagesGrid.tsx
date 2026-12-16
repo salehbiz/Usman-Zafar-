@@ -1,6 +1,6 @@
 import React from 'react';
 import { ArrowUpRight } from 'lucide-react';
-import { useNavigate } from 'react-router-dom';
+import { Link } from 'react-router-dom';
 
 const ADVISORY_PACKAGES = [
   {
@@ -30,7 +30,6 @@ const ADVISORY_PACKAGES = [
 ];
 
 const AdvisoryPackagesGrid: React.FC = () => {
-  const navigate = useNavigate();
 
   return (
     <section className="py-24 px-6 md:px-12 bg-[#0B1F1C] border-t border-white/5 relative overflow-hidden">
@@ -52,10 +51,10 @@ const AdvisoryPackagesGrid: React.FC = () => {
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
           {ADVISORY_PACKAGES.map((pkg, idx) => (
-            <div
+            <Link
               key={idx}
-              onClick={() => navigate(pkg.path)}
-              className="group flex flex-col bg-[#124442]/35 backdrop-blur-[16px] rounded-[24px] overflow-hidden border border-white/10 shadow-lg hover:shadow-[0_20px_40px_-10px_rgba(0,0,0,0.5)] hover:-translate-y-2 hover:border-[#C8F16B]/30 transition-all duration-300 cursor-pointer h-full"
+              to={pkg.path}
+              className="group flex flex-col bg-[#124442]/35 backdrop-blur-[16px] rounded-[24px] overflow-hidden border border-white/10 shadow-lg hover:shadow-[0_20px_40px_-10px_rgba(0,0,0,0.5)] hover:-translate-y-2 hover:border-[#C8F16B]/30 transition-all duration-300 h-full"
             >
               <div className="relative h-56 xl:h-48 overflow-hidden shrink-0">
                 <img
@@ -84,7 +83,7 @@ const AdvisoryPackagesGrid: React.FC = () => {
                   </div>
                 </div>
               </div>
-            </div>
+            </Link>
           ))}
         </div>
       </div>

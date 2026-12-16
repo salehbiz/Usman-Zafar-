@@ -1,5 +1,5 @@
 import React, { useEffect } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { Link } from 'react-router-dom';
 import { 
   Lightbulb, 
   Target, 
@@ -21,7 +21,6 @@ import {
 } from 'lucide-react';
 
 const Aria: React.FC = () => {
-  const navigate = useNavigate();
 
   useEffect(() => {
     window.scrollTo(0, 0);
@@ -285,13 +284,13 @@ const Aria: React.FC = () => {
                  <p className="text-white/60 text-sm">A powerful combination that represents your brand and drives real results.</p>
                </div>
             </div>
-            <button 
-              onClick={() => navigate('/contact')}
+            <Link 
+              to={'/contact'}
               className="flex items-center gap-3 bg-[#C8F16B] text-[#0B2625] rounded-full px-8 py-3.5 font-bold hover:bg-white transition-colors whitespace-nowrap flex-shrink-0"
             >
                <span>Explore how it works</span>
                <ArrowUpRight size={18} className="mt-0.5" />
-            </button>
+            </Link>
           </div>
         </div>
       </section>
