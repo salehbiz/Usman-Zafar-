@@ -121,7 +121,7 @@ const LandingPage: React.FC<{ page: LandingPageData }> = ({ page }) => {
           {PACKAGES.map(p => (
             <Link key={p.path} to={p.path} className="bg-[#0B2625] text-white rounded-3xl p-8 hover:bg-[#124442] transition-colors">
               <h3 className="text-lg font-semibold mb-3">{p.name}</h3>
-              <p className="text-3xl font-semibold text-[#C8F16B]">{p.price}<span className="text-base text-white/60 font-normal"> / month</span></p>
+              <p className="text-base font-semibold text-[#C8F16B]">{p.price}</p>
               <p className="text-sm text-white/60 mt-3">{p.note}</p>
             </Link>
           ))}

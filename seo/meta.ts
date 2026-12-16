@@ -19,14 +19,14 @@ export interface Seo {
 type Entry = { title: string; description: string; canonical?: string };
 
 const STATIC: Record<string, Entry> = {
-  '/': { title: 'Dr. Usman Zafar | Board Advisor & MENA Market Acceleration, Dubai', description: 'Board advisor and non-executive director helping technology companies, investors and governments enter and scale across the GCC and MENA. Transparent advisory packages from $2,500/month.' },
+  '/': { title: 'Dr. Usman Zafar | Board Advisor & MENA Market Acceleration, Dubai', description: 'Board advisor and non-executive director helping technology companies, investors and governments enter and scale across the GCC and MENA. Tailored board advisory packages for every stage.' },
   '/about': { title: 'About Dr. Usman Zafar | Board Advisor, Former UAE Public Sector CIO', description: '20+ years leading market expansion, AI and digital transformation across MENA, Europe and APAC. CEO of World Business Hub, author of three books, Top 51 Global Smart Cities Leader.' },
   '/services': { title: 'Board Advisory, AI & Smart City Services | Dr. Usman Zafar', description: 'Board advisory and market acceleration, AI advisory, smart cities strategy, fundraising and keynote speaking for companies and governments across the GCC and MENA.' },
   '/solutions': { title: 'Market Acceleration Solutions for GCC & MENA | Dr. Usman Zafar', description: 'Execution-led solutions that give you C-level access, market entry plans and investor introductions in the GCC without building a local sales team.' },
-  '/essential-market-entry': { title: 'Essential Market Entry – $2,500/month | MENA Market Entry Advisory', description: 'Light-touch MENA market entry support: 12-month entry plan, 5 key account introductions per month, investor mapping and monthly progress reporting.' },
-  '/growth-acceleration': { title: 'Growth Acceleration – $5,000/month | GCC Expansion Advisory', description: 'Structured GCC scaling: 12-month plan with KPIs, 8–10 qualified introductions per month, active funding facilitation and bi-monthly board reports.' },
-  '/premium-strategic': { title: 'Premium Strategic Advisory – $7,000/month | C-Level Access in MENA', description: 'High-impact C-level penetration: quarterly strategic reviews, 12–15 introductions per month, PPP/BOT advisory support and bi-weekly reporting.' },
-  '/enterprise-advisory': { title: 'Enterprise Board Advisory – $10,000/month | GCC & MENA', description: 'Full-spectrum MENA acceleration: 12-month strategic plan, 5–7 meetings per week, end-to-end funding and project execution, executive and board reporting.' },
+  '/essential-market-entry': { title: 'Essential Market Entry | MENA Market Entry Advisory', description: 'Light-touch MENA market entry support: 12-month entry plan, 5 key account introductions per month, investor mapping and monthly progress reporting.' },
+  '/growth-acceleration': { title: 'Growth Acceleration | GCC Expansion Advisory', description: 'Structured GCC scaling: 12-month plan with KPIs, 8–10 qualified introductions per month, active funding facilitation and bi-monthly board reports.' },
+  '/premium-strategic': { title: 'Premium Strategic Advisory | C-Level Access in MENA', description: 'High-impact C-level penetration: quarterly strategic reviews, 12–15 introductions per month, PPP/BOT advisory support and bi-weekly reporting.' },
+  '/enterprise-advisory': { title: 'Enterprise Board Advisory | GCC & MENA', description: 'Full-spectrum MENA acceleration: 12-month strategic plan, 5–7 meetings per week, end-to-end funding and project execution, executive and board reporting.' },
   '/keynotes': { title: 'AI, Smart Cities & Leadership Keynote Speaker in Dubai | Dr. Usman Zafar', description: 'Book Dr. Usman Zafar for keynotes on AI, digital sovereignty, smart cities and future economies. 100+ international keynotes, including UN and Smart Cities Council forums.' },
   '/books': { title: 'Books by Dr. Usman Zafar | AI for SMEs, Digital Sovereignty, Sentient Cities', description: 'Three books on AI adoption for SME leaders, the global data wars and digital sovereignty, and how digital twins are transforming the cities of the future.' },
   '/blogs': { title: 'Insights on Board Advisory, AI & MENA Growth | Dr. Usman Zafar', description: 'Articles on GCC market entry, board governance, AI strategy, smart cities and digital sovereignty by Dr. Usman Zafar.' },
@@ -40,10 +40,10 @@ const STATIC: Record<string, Entry> = {
   // duplicates -> canonical
   '/insights': { title: 'Insights on Board Advisory, AI & MENA Growth | Dr. Usman Zafar', description: 'Articles on GCC market entry, board governance, AI strategy and smart cities.', canonical: '/blogs' },
   '/videos': { title: 'Videos, Keynotes & Interviews | Dr. Usman Zafar', description: 'Keynotes, interviews and panel talks by Dr. Usman Zafar.', canonical: '/youtube' },
-  '/services/essential-market-entry': { title: 'Essential Market Entry – $2,500/month', description: 'MENA market entry package.', canonical: '/essential-market-entry' },
-  '/services/growth-acceleration': { title: 'Growth Acceleration – $5,000/month', description: 'GCC expansion package.', canonical: '/growth-acceleration' },
-  '/services/premium-strategic-advisory': { title: 'Premium Strategic Advisory – $7,000/month', description: 'C-level access package.', canonical: '/premium-strategic' },
-  '/services/enterprise-advisory': { title: 'Enterprise Board Advisory – $10,000/month', description: 'Enterprise board advisory package.', canonical: '/enterprise-advisory' },
+  '/services/essential-market-entry': { title: 'Essential Market Entry', description: 'MENA market entry package.', canonical: '/essential-market-entry' },
+  '/services/growth-acceleration': { title: 'Growth Acceleration', description: 'GCC expansion package.', canonical: '/growth-acceleration' },
+  '/services/premium-strategic-advisory': { title: 'Premium Strategic Advisory', description: 'C-level access package.', canonical: '/premium-strategic' },
+  '/services/enterprise-advisory': { title: 'Enterprise Board Advisory', description: 'Enterprise board advisory package.', canonical: '/enterprise-advisory' },
 };
 
 const SERVICE_SEO: Record<string, Entry> = {
@@ -81,7 +81,6 @@ export function getSeo(rawPath: string): Seo | null {
     const ld: object[] = [schema, crumbs(trail), {
       '@context': 'https://schema.org', '@type': 'Service', name: lp.h1, serviceType: lp.serviceType, description: lp.seoDescription, url: SITE + path,
       provider: { '@id': `${SITE}/#person` }, areaServed: lp.areaServed,
-      offers: { '@type': 'AggregateOffer', priceCurrency: 'USD', lowPrice: '2500', highPrice: '10000', offerCount: 4 },
     }];
     if (lp.faqs.length) ld.push({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: lp.faqs.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) });
     return { ...base, title: lp.seoTitle, description: lp.seoDescription, canonical: SITE + path, jsonLd: ld };

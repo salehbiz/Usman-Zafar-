@@ -28,15 +28,14 @@
       "founder": {"@id": "https://www.usmanzafar.com/#person"},
       "address": {"@type": "PostalAddress","streetAddress": "Office 1409, 14th Floor, Churchill Tower, Business Bay","addressLocality": "Dubai","addressCountry": "AE"},
       "areaServed": ["AE","SA","QA","BH","KW","OM","Middle East","North Africa"],
-      "priceRange": "$2,500 - $10,000 per month",
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
         "name": "Market Acceleration & Board Advisory Packages",
         "itemListElement": [
-          {"@type":"Offer","name":"Essential Market Entry","price":"2500","priceCurrency":"USD","url":"https://www.usmanzafar.com/essential-market-entry","itemOffered":{"@type":"Service","name":"Essential Market Entry","description":"12-month market entry plan, 5 key account introductions per month, investor mapping, monthly report."}},
-          {"@type":"Offer","name":"Growth Acceleration","price":"5000","priceCurrency":"USD","url":"https://www.usmanzafar.com/growth-acceleration","itemOffered":{"@type":"Service","name":"Growth Acceleration","description":"12-month plan with KPIs, 8-10 introductions per month, funding facilitation, bi-monthly board reports."}},
-          {"@type":"Offer","name":"Premium Strategic Advisory","price":"7000","priceCurrency":"USD","url":"https://www.usmanzafar.com/premium-strategic","itemOffered":{"@type":"Service","name":"Premium Strategic Advisory","description":"Quarterly strategic reviews, 12-15 introductions per month, PPP/BOT advisory, bi-weekly reporting."}},
-          {"@type":"Offer","name":"Enterprise Board Advisory","price":"10000","priceCurrency":"USD","url":"https://www.usmanzafar.com/enterprise-advisory","itemOffered":{"@type":"Service","name":"Enterprise Board Advisory","description":"Full 12-month strategic plan, 5-7 meetings per week, end-to-end funding and project execution, executive and board reporting."}}
+          {"@type":"Offer","name":"Essential Market Entry","url":"https://www.usmanzafar.com/essential-market-entry","itemOffered":{"@type":"Service","name":"Essential Market Entry","description":"12-month market entry plan, 5 key account introductions per month, investor mapping, monthly report."}},
+          {"@type":"Offer","name":"Growth Acceleration","url":"https://www.usmanzafar.com/growth-acceleration","itemOffered":{"@type":"Service","name":"Growth Acceleration","description":"12-month plan with KPIs, 8-10 introductions per month, funding facilitation, bi-monthly board reports."}},
+          {"@type":"Offer","name":"Premium Strategic Advisory","url":"https://www.usmanzafar.com/premium-strategic","itemOffered":{"@type":"Service","name":"Premium Strategic Advisory","description":"Quarterly strategic reviews, 12-15 introductions per month, PPP/BOT advisory, bi-weekly reporting."}},
+          {"@type":"Offer","name":"Enterprise Board Advisory","url":"https://www.usmanzafar.com/enterprise-advisory","itemOffered":{"@type":"Service","name":"Enterprise Board Advisory","description":"Full 12-month strategic plan, 5-7 meetings per week, end-to-end funding and project execution, executive and board reporting."}}
         ]
       }
     },

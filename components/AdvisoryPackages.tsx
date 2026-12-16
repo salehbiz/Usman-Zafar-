@@ -13,7 +13,7 @@ interface Package {
 const ADVISORY_PACKAGES: Package[] = [
   {
     title: "Essential Market Entry",
-    price: "$2,500 / month",
+    price: "Fee on request",
     description: "Light-touch support for new MENA entrants",
     bullets: [
       "12-month basic market entry plan",
@@ -25,7 +25,7 @@ const ADVISORY_PACKAGES: Package[] = [
   },
   {
     title: "Growth Acceleration",
-    price: "$5,000 / month",
+    price: "Fee on request",
     description: "Structured scaling with deeper network access",
     bullets: [
       "Full 12-month plan with KPIs",
@@ -37,7 +37,7 @@ const ADVISORY_PACKAGES: Package[] = [
   },
   {
     title: "Premium Strategic Advisory",
-    price: "$7,000 / month",
+    price: "Fee on request",
     description: "High-impact C-level penetration & project oversight",
     bullets: [
       "Quarterly strategic reviews",
@@ -49,7 +49,7 @@ const ADVISORY_PACKAGES: Package[] = [
   },
   {
     title: "Enterprise Board Advisory",
-    price: "$10,000 / month",
+    price: "Fee on request",
     description: "Full-spectrum MENA acceleration & ecosystem building",
     bullets: [
       "Full 12-month strategic plan",
@@ -146,7 +146,7 @@ const AdvisoryPackages: React.FC = () => {
 
               <div className="relative z-10 h-full flex flex-col">
                 <h3 className="text-xl font-semibold text-white mb-2 group-hover:text-[#C8F16B] transition-colors">{pkg.title}</h3>
-                <div className="text-2xl lg:text-3xl font-bold text-[#E6ECEA] mb-4">
+                <div className="text-lg font-semibold text-[#C8F16B] mb-4">
                   {pkg.price}
                 </div>
                 <p className="text-[#8DA399] text-sm mb-6 min-h-[40px]">
