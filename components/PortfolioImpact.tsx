@@ -1,9 +1,8 @@
 import React from 'react';
 import { ArrowRight } from 'lucide-react';
-import { useNavigate } from 'react-router-dom';
+import { Link } from 'react-router-dom';
 
 const PortfolioImpact: React.FC = () => {
-  const navigate = useNavigate();
 
   return (
     <section className="py-24 px-6 md:px-12 bg-[#F6F5EF] overflow-hidden">
@@ -19,12 +18,12 @@ const PortfolioImpact: React.FC = () => {
              From advising government ministries on policy reform to guiding multinational boards through digital transformation, our footprint is global and enduring.
            </p>
            
-           <button 
-              onClick={() => navigate('/services/market-acceleration')}
+           <Link 
+              to={'/pages/board-advisory-market-acceleration'}
               className="group inline-flex items-center gap-3 text-[#124442] font-medium text-lg border-b border-[#124442]/20 pb-1 hover:border-[#124442] transition-all"
            >
               Explore Case Studies <ArrowRight size={20} className="group-hover:translate-x-1 transition-transform" />
-           </button>
+           </Link>
         </div>
 
         {/* Right Image Grid */}

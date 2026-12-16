@@ -1,9 +1,8 @@
 import React from 'react';
 import { ArrowRight } from 'lucide-react';
-import { useNavigate } from 'react-router-dom';
+import { Link } from 'react-router-dom';
 
 const CoreValue: React.FC = () => {
-  const navigate = useNavigate();
 
   return (
     <section className="py-24 px-6 md:px-12 relative overflow-hidden">
@@ -32,13 +31,13 @@ const CoreValue: React.FC = () => {
             Organizations today face unprecedented complexity. We provide the structural clarity needed to navigate volatility, ensuring that high-level strategy translates into on-the-ground execution.
           </p>
           
-          <button 
-            onClick={() => navigate('/services')}
+          <Link 
+            to={'/services'}
             className="group flex items-center gap-3 text-brand font-semibold text-lg border-b border-brand/20 pb-1 hover:border-brand transition-all"
           >
             Explore Services
             <ArrowRight size={20} className="group-hover:translate-x-1 transition-transform" />
-          </button>
+          </Link>
         </div>
 
       </div>

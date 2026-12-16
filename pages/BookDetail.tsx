@@ -1,11 +1,10 @@
 import React, { useEffect } from 'react';
-import { useParams, useNavigate } from 'react-router-dom';
+import { useParams, Link } from 'react-router-dom';
 import { ArrowLeft, Check, ShoppingBag, BookOpen, Star } from 'lucide-react';
 import { BOOKS_CONTENT } from '../constants';
 
-const BookDetail: React.FC = () => {
+const BookDetail: React.FC<{ NotFound?: React.FC }> = ({ NotFound }) => {
   const { slug } = useParams<{ slug: string }>();
-  const navigate = useNavigate();
   const book = BOOKS_CONTENT[slug || ''];
 
   useEffect(() => {
@@ -13,11 +12,13 @@ const BookDetail: React.FC = () => {
   }, [slug]);
 
   if (!book) {
+    // Match the prerendered 404 page so hydration stays consistent
+    if (NotFound) return <NotFound />;
     return (
       <div className="min-h-screen flex items-center justify-center bg-[#F6F5EF] text-[#124442]">
         <div className="text-center">
             <h2 className="text-4xl font-bold mb-4">Book Not Found</h2>
-            <button onClick={() => navigate('/books')} className="text-sm underline hover:text-[#C8F16B]">Back to Books</button>
+            <Link to={'/books'} className="text-sm underline hover:text-[#C8F16B]">Back to Books</Link>
         </div>
       </div>
     );
@@ -29,15 +30,15 @@ const BookDetail: React.FC = () => {
       {/* 1. Breadcrumbs */}
       <div className="px-6 md:px-12 max-w-[1400px] mx-auto mb-8">
          <div className="flex items-center gap-2 text-sm text-[#124442]/40 font-medium">
-            <span className="cursor-pointer hover:text-[#124442]" onClick={() => navigate('/')}>Home</span>
+            <Link className="hover:text-[#124442]" to={'/'}>Home</Link>
             <span>/</span>
-            <span className="cursor-pointer hover:text-[#124442]" onClick={() => navigate('/books')}>Books</span>
+            <Link className="hover:text-[#124442]" to={'/books'}>Books</Link>
             <span>/</span>
             <span className="text-[#124442]">{book.title}</span>
          </div>
-         <button onClick={() => navigate('/books')} className="flex items-center gap-2 text-[#124442] font-semibold mt-4 hover:-translate-x-1 transition-transform">
+         <Link to={'/books'} className="flex items-center gap-2 text-[#124442] font-semibold mt-4 hover:-translate-x-1 transition-transform">
             <ArrowLeft size={16} /> Back to Books
-         </button>
+         </Link>
       </div>
 
       <div className="px-6 md:px-12 max-w-[1400px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-24">

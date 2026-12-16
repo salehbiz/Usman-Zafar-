@@ -1,12 +1,11 @@
 import React, { useEffect } from 'react';
-import { useParams, useNavigate } from 'react-router-dom';
+import { useParams, Link } from 'react-router-dom';
 import { ArrowLeft, CheckCircle2 } from 'lucide-react';
 import { PORTFOLIO_ITEMS } from '../constants';
 import FinalCTA from '../components/FinalCTA';
 
 const PortfolioDetail: React.FC = () => {
   const { slug } = useParams<{ slug: string }>();
-  const navigate = useNavigate();
   const work = PORTFOLIO_ITEMS.find((item) => item.slug === slug);
 
   useEffect(() => {
@@ -18,7 +17,7 @@ const PortfolioDetail: React.FC = () => {
       <div className="min-h-screen flex items-center justify-center bg-[#F6F5EF] text-[#124442]">
         <div className="text-center">
             <h2 className="text-4xl font-bold mb-4">Case Study Not Found</h2>
-            <button onClick={() => navigate('/portfolio')} className="text-sm underline hover:text-[#C8F16B]">Back to Portfolio</button>
+            <Link to={'/portfolio'} className="text-sm underline hover:text-[#C8F16B]">Back to Portfolio</Link>
         </div>
       </div>
     );
@@ -29,12 +28,12 @@ const PortfolioDetail: React.FC = () => {
        
        {/* Breadcrumb / Back */}
        <div className="px-6 md:px-12 max-w-[1400px] mx-auto mb-8">
-          <button 
-             onClick={() => navigate('/portfolio')}
+          <Link 
+             to={'/portfolio'}
              className="flex items-center gap-2 text-[#124442]/60 hover:text-[#124442] font-medium transition-colors"
           >
              <ArrowLeft size={18} /> Back to Portfolio
-          </button>
+          </Link>
        </div>
 
        {/* Hero Section */}

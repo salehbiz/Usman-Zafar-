@@ -1,9 +1,8 @@
 import React from 'react';
 import { ArrowRight } from 'lucide-react';
-import { useNavigate } from 'react-router-dom';
+import { Link } from 'react-router-dom';
 
 const AboutProfile: React.FC = () => {
-  const navigate = useNavigate();
 
   return (
     <section className="py-24 px-6 md:px-12 relative">
@@ -45,17 +44,17 @@ const AboutProfile: React.FC = () => {
                </div>
 
                <div className="flex items-center gap-6">
-                 <button 
-                    onClick={() => navigate('/about')}
-                    className="group relative pb-1 text-white font-medium text-lg overflow-hidden"
+                 <Link 
+                    to={'/about'}
+                    className="block group relative pb-1 text-white font-medium text-lg overflow-hidden"
                  >
                     <span className="relative z-10">Explore Full Profile</span>
                     <span className="absolute bottom-0 left-0 w-full h-[1px] bg-[#C8F16B] transform origin-left scale-x-0 group-hover:scale-x-100 transition-transform duration-300"></span>
-                 </button>
+                 </Link>
                  
-                 <div className="w-12 h-12 rounded-full border border-white/10 flex items-center justify-center text-[#C8F16B] group-hover:bg-[#C8F16B] group-hover:text-[#0B1F1C] transition-colors cursor-pointer" onClick={() => navigate('/about')}>
+                 <Link className="w-12 h-12 rounded-full border border-white/10 flex items-center justify-center text-[#C8F16B] group-hover:bg-[#C8F16B] group-hover:text-[#0B1F1C] transition-colors" to={'/about'}>
                     <ArrowRight size={20} />
-                 </div>
+                 </Link>
                </div>
             </div>
 
