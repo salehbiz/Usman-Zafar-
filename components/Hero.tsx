@@ -88,11 +88,12 @@ const Hero: React.FC = () => {
           <h1 className="text-[36px] sm:text-4xl md:text-5xl lg:text-[64px] font-medium tracking-[-0.02em] text-white mb-4 sm:mb-6 leading-[1.08] sm:leading-[1.1] drop-shadow-sm">
             Hi, I am <br />
             Dr. Usman Zafar
+            <span className="sr-only">, Board Advisor and MENA Market Acceleration Strategist in Dubai</span>
           </h1>
 
           {/* Subtitle */}
           <p className="text-white/80 font-normal text-[11px] sm:text-[13px] uppercase tracking-[0.04em] sm:tracking-[0.08em] mb-8 sm:mb-10 max-w-xl flex flex-wrap items-center gap-2 sm:gap-3 drop-shadow-sm leading-relaxed">
-            STRATEGIST <span className="text-white/60">•</span> MARKET ACCELERATOR <span className="text-white/60">•</span> ADVISOR
+            BOARD ADVISOR <span className="text-white/60">•</span> MENA MARKET ACCELERATOR <span className="text-white/60">•</span> STRATEGIST
           </p>
 
           {/* Buttons */}

@@ -1,5 +1,6 @@
 import React, { Suspense, lazy, useEffect } from 'react';
-import { HashRouter as Router, Routes, Route, useLocation } from 'react-router-dom';
+import { Routes, Route, useLocation, useNavigate } from 'react-router-dom';
+import SeoHead from './seo/SeoHead';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import Home from './pages/Home';
@@ -26,6 +27,24 @@ const EnterpriseAdvisory = lazy(() => import('./pages/EnterpriseAdvisory'));
 const Solutions = lazy(() => import('./pages/Solutions'));
 const Aria = lazy(() => import('./pages/Aria'));
 
+// Old links used hash URLs (e.g. /#/about). Send them to the real path.
+const HashRedirect = () => {
+  const navigate = useNavigate();
+  useEffect(() => {
+    const h = window.location.hash;
+    if (h.startsWith('#/')) navigate(h.slice(1), { replace: true });
+  }, [navigate]);
+  return null;
+};
+
+const NotFound: React.FC = () => (
+  <section className="min-h-[60vh] flex flex-col items-center justify-center text-center px-6 py-32">
+    <h1 className="text-4xl md:text-5xl font-bold mb-4">Page not found</h1>
+    <p className="opacity-70 mb-8">The page you are looking for has moved or no longer exists.</p>
+    <a href="/" className="px-6 py-3 rounded-full bg-brand text-white">Back to home</a>
+  </section>
+);
+
 // Scroll to top on route change
 const ScrollToTop = () => {
   const { pathname } = useLocation();
@@ -37,7 +56,9 @@ const ScrollToTop = () => {
 
 const App: React.FC = () => {
   return (
-    <Router>
+    <>
+      <HashRedirect />
+      <SeoHead />
       <ScrollToTop />
       <div className="font-sans text-brand bg-cream min-h-screen flex flex-col selection:bg-accent selection:text-brand-dark">
         <Navbar />
@@ -124,13 +145,14 @@ const App: React.FC = () => {
 
             <Route path="/contact" element={<Contact />} />
             <Route path="/aria" element={<Aria />} />
+            <Route path="*" element={<NotFound />} />
 
           </Routes>
           </Suspense>
         </main>
         <Footer />
       </div>
-    </Router>
+    </>
   );
 };
 

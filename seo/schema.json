@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://www.usmanzafar.com/#person",
+      "name": "Dr. Usman Zafar",
+      "url": "https://www.usmanzafar.com/",
+      "image": "https://www.usmanzafar.com/images/hero/hero-main.webp",
+      "email": "mailto:advisor@usmanzafar.com",
+      "jobTitle": "Board Advisor & CEO, World Business Hub",
+      "description": "Dubai-based board advisor, non-executive director and former UAE public sector CIO helping technology companies, investors and governments enter and scale across the GCC and MENA.",
+      "worksFor": {"@id": "https://www.usmanzafar.com/#org"},
+      "award": "Top 51 Global Influential Smart Cities Leaders (2019)",
+      "knowsAbout": ["Board Advisory","Non-Executive Director","GCC Market Entry","MENA Market Acceleration","Artificial Intelligence Strategy","Smart Cities","Digital Sovereignty","Public-Private Partnerships","Build-Operate-Transfer","Fundraising","Digital Transformation"],
+      "sameAs": [
+        "https://www.linkedin.com/in/drusmanzafar",
+        "https://www.slideshare.net/usmanzafar54966",
+        "https://www.linkedin.com/company/dr-usman-zafar"
+      ]
+    },
+    {
+      "@type": ["Organization","ProfessionalService"],
+      "@id": "https://www.usmanzafar.com/#org",
+      "name": "World Business Hub FZE (WBH)",
+      "url": "https://www.usmanzafar.com/",
+      "email": "advisor@usmanzafar.com",
+      "founder": {"@id": "https://www.usmanzafar.com/#person"},
+      "address": {"@type": "PostalAddress","streetAddress": "Office 1409, 14th Floor, Churchill Tower, Business Bay","addressLocality": "Dubai","addressCountry": "AE"},
+      "areaServed": ["AE","SA","QA","BH","KW","OM","Middle East","North Africa"],
+      "priceRange": "$2,500 - $10,000 per month",
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Market Acceleration & Board Advisory Packages",
+        "itemListElement": [
+          {"@type":"Offer","name":"Essential Market Entry","price":"2500","priceCurrency":"USD","url":"https://www.usmanzafar.com/essential-market-entry","itemOffered":{"@type":"Service","name":"Essential Market Entry","description":"12-month market entry plan, 5 key account introductions per month, investor mapping, monthly report."}},
+          {"@type":"Offer","name":"Growth Acceleration","price":"5000","priceCurrency":"USD","url":"https://www.usmanzafar.com/growth-acceleration","itemOffered":{"@type":"Service","name":"Growth Acceleration","description":"12-month plan with KPIs, 8-10 introductions per month, funding facilitation, bi-monthly board reports."}},
+          {"@type":"Offer","name":"Premium Strategic Advisory","price":"7000","priceCurrency":"USD","url":"https://www.usmanzafar.com/premium-strategic","itemOffered":{"@type":"Service","name":"Premium Strategic Advisory","description":"Quarterly strategic reviews, 12-15 introductions per month, PPP/BOT advisory, bi-weekly reporting."}},
+          {"@type":"Offer","name":"Enterprise Board Advisory","price":"10000","priceCurrency":"USD","url":"https://www.usmanzafar.com/enterprise-advisory","itemOffered":{"@type":"Service","name":"Enterprise Board Advisory","description":"Full 12-month strategic plan, 5-7 meetings per week, end-to-end funding and project execution, executive and board reporting."}}
+        ]
+      }
+    },
+    {"@type":"WebSite","@id":"https://www.usmanzafar.com/#website","url":"https://www.usmanzafar.com/","name":"Dr. Usman Zafar","publisher":{"@id":"https://www.usmanzafar.com/#person"},"inLanguage":"en"},
+    {"@type":"Book","name":"Artificial Intelligence for SME Leaders","author":{"@id":"https://www.usmanzafar.com/#person"},"bookFormat":"https://schema.org/EBook","url":"https://www.amazon.com/SME-Leaders-Artificial-Intelligence-Customers-ebook/dp/B0FV1LXS1Z"},
+    {"@type":"Book","name":"Digital Sovereignty","author":{"@id":"https://www.usmanzafar.com/#person"},"bookFormat":"https://schema.org/EBook","url":"https://www.amazon.com/Digital-Sovereignty-Silent-Control-Borderless-ebook/dp/B0G168HTCZ"},
+    {"@type":"Book","name":"Sentient Cities: The Digital Twin Revolution","author":{"@id":"https://www.usmanzafar.com/#person"},"url":"https://www.amazon.com/dp/B0H8F8RG4B"}
+  ]
+}

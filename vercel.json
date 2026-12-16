@@ -1,27 +1,40 @@
 {
     "framework": "vite",
+    "cleanUrls": true,
+    "trailingSlash": false,
+    "redirects": [
+        { "source": "/pages/about-me", "destination": "/about", "permanent": true },
+        { "source": "/pages/contact", "destination": "/contact", "permanent": true },
+        { "source": "/blog", "destination": "/blogs", "permanent": true },
+        { "source": "/blog/:slug", "destination": "/blogs/:slug", "permanent": true },
+        { "source": "/insights/:slug", "destination": "/blogs/:slug", "permanent": true },
+        { "source": "/board-advisory", "destination": "/pages/board-advisory-market-acceleration", "permanent": true },
+        { "source": "/services/board-advisory", "destination": "/pages/board-advisory-market-acceleration", "permanent": true },
+        { "source": "/services/market-acceleration", "destination": "/pages/board-advisory-market-acceleration", "permanent": true },
+        { "source": "/services/smart-cities", "destination": "/pages/smart-cities-strategic-advisory", "permanent": true },
+        { "source": "/services/ai-advisory", "destination": "/pages/artificial-intelligence-advisory", "permanent": true },
+        { "source": "/services/global-keynotes", "destination": "/pages/keynotes-public-speaking", "permanent": true },
+        { "source": "/services/fundraising", "destination": "/pages/fund-raising-services", "permanent": true },
+        { "source": "/services/government-enterprise", "destination": "/services", "permanent": true },
+        { "source": "/services/digital-transformation", "destination": "/pages/artificial-intelligence-advisory", "permanent": true },
+        { "source": "/services/essential-market-entry", "destination": "/essential-market-entry", "permanent": true },
+        { "source": "/services/growth-acceleration", "destination": "/growth-acceleration", "permanent": true },
+        { "source": "/services/premium-strategic-advisory", "destination": "/premium-strategic", "permanent": true },
+        { "source": "/services/enterprise-advisory", "destination": "/enterprise-advisory", "permanent": true }
+    ],
     "headers": [
         {
-            "source": "/images/(.*)",
-            "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
-        },
-        {
-            "source": "/blogs/(.*)",
-            "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
-        },
-        {
-            "source": "/logo-new.webp",
-            "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
-        },
-        {
-            "source": "/assets/(.*)",
-            "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
-        }
-    ],
-    "rewrites": [
-        {
             "source": "/(.*)",
-            "destination": "/index.html"
-        }
+            "headers": [
+                { "key": "X-Content-Type-Options", "value": "nosniff" },
+                { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
+                { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
+                { "key": "Permissions-Policy", "value": "camera=(), geolocation=()" }
+            ]
+        },
+        { "source": "/images/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }] },
+        { "source": "/blogs/(.*)\\.(webp|jpg|png)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }] },
+        { "source": "/logo-new.webp", "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }] },
+        { "source": "/assets/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }] }
     ]
 }
