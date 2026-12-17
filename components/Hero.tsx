@@ -46,7 +46,7 @@ const Hero: React.FC = () => {
       <div className="absolute inset-0 z-0">
         {/* Mobile Image */}
         <img
-          src="/images/hero/hero-mobile.webp"
+          src="/images/hero/hero-studio-mobile.webp"
           alt="Dr. Usman Zafar"
           fetchPriority="high"
           decoding="async"
@@ -54,7 +54,7 @@ const Hero: React.FC = () => {
         />
         {/* Desktop/Tablet Image */}
         <img
-          src="/images/hero/hero-main.webp"
+          src="/images/hero/hero-studio-main.webp"
           alt="Dr. Usman Zafar"
           fetchPriority="high"
           decoding="async"
