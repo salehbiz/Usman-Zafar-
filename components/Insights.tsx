@@ -1,39 +1,13 @@
 import React from 'react';
 import { ArrowRight, Calendar, Clock, Tag } from 'lucide-react';
 import { Link } from 'react-router-dom';
+import { BLOGS_DATA } from '../constants';
 
-const STATIC_ARTICLES = [
-  {
-    id: 1,
-    category: "Digital Sovereignty",
-    date: "October 2, 2025",
-    readTime: "6 min read",
-    title: "The Silent Battle for Data Control in a Borderless World",
-    excerpt: "In an interconnected world where data flows freely across borders, a quiet yet fierce struggle is unfolding.",
-    image: "https://i.postimg.cc/1zWNT6GD/image.png",
-    link: "https://www.linkedin.com/pulse/digital-sovereignty-silent-battle-data-control-borderless-zafar-agzdf/?trackingId=CnEqnwETQniW4mqwiaqXDA%3D%3D"
-  },
-  {
-    id: 2,
-    category: "Artificial Intelligence",
-    date: "September 4, 2025",
-    readTime: "8 min read",
-    title: "The Jobs Poised to Disappear by 2030",
-    excerpt: "As we stand on the brink of a transformative era in technology, artificial intelligence (AI) is reshaping the global workforce at an unprecedented pace.",
-    image: "https://i.postimg.cc/vZhzY47H/image.png",
-    link: "https://www.linkedin.com/pulse/jobs-poised-disappear-2030-navigating-ai-revolution-dr-usman-zafar-xtijc/?trackingId=CnEqnwETQniW4mqwiaqXDA%3D%3D"
-  },
-  {
-    id: 3,
-    category: "Strategic Growth",
-    date: "April 23, 2026",
-    readTime: "3 min read",
-    title: "The 2026 Global Growth Playbook: Scaling Smarter in a Fragmented World",
-    excerpt: "In 2026, global expansion is no longer just a \"nice-to-have\" growth lever: it has become an essential requirement for business survival.",
-    image: "/blogs/blog-1.webp",
-    link: "/blogs/the-2026-global-growth-playbook-scaling-smarter-in-a-fragmented-world"
-  }
-];
+// Latest three articles, newest first.
+const STATIC_ARTICLES = BLOGS_DATA.slice(0, 3).map(b => ({
+  id: b.id, category: b.category, date: b.date, readTime: b.readTime,
+  title: b.title, excerpt: b.excerpt, image: b.image, link: `/blogs/${b.slug}`,
+}));
 
 const Insights: React.FC = () => {
 

@@ -7,7 +7,7 @@ const Footer: React.FC = () => {
   const year = new Date().getFullYear();
   const { pathname } = useLocation();
   // Pages that already show their own sign-up box
-  const hasOwnSignup = /^\/(execution-brief|newsletter|books\/|blogs\/|insights\/)/.test(pathname);
+  const hasOwnSignup = /^\/(execution-brief|newsletter|books\/|blogs($|\/)|insights($|\/))/.test(pathname);
 
   return (
     <footer className="px-6 pb-6 bg-[#0E2A25]">

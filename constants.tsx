@@ -2,6 +2,7 @@ import { NavItem, ServiceItem, FAQItem, ArticleItem, ServicePageContent, BookCon
 import { Layers, TrendingUp, Building2, Globe, Cpu, RefreshCw, Mic, LineChart } from 'lucide-react';
 import React from 'react';
 import { BOARD_ADVISOR_FEES_ARTICLE } from './content/board-advisor-fees-dubai-gcc';
+import { LINKEDIN_ARTICLES } from './content/linkedin-articles';
 
 export const NAV_ITEMS: NavItem[] = [
   { label: 'Home', path: '/' },
@@ -443,6 +444,7 @@ export const FAQS: FAQItem[] = [
 ];
 
 export const BLOGS_DATA: ArticleItem[] = [
+  ...LINKEDIN_ARTICLES,
   BOARD_ADVISOR_FEES_ARTICLE,
   {
     id: '1',
