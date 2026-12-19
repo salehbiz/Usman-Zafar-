@@ -95,5 +95,6 @@ export interface YouTubeVideo {
   description: string;
   category: string;
   publishDate: string;
+  duration?: string;
   isFeatured?: boolean;
 }

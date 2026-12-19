@@ -1,16 +1,8 @@
 import React, { useState, useEffect } from 'react';
 import { YOUTUBE_VIDEOS_DATA } from '../constants';
+import { YOUTUBE_CATEGORIES as CATEGORIES } from '../content/youtube-videos';
 import { YouTubeVideo } from '../types';
 import { Search, Play, Calendar, ExternalLink, X, ArrowRight } from 'lucide-react';
-
-const CATEGORIES = [
-  "All",
-  "Innovation & Future Trends",
-  "Smart Cities",
-  "Technology & Digital Transformation",
-  "AI & Emerging Technologies",
-  "Leadership, Education & Insights"
-];
 
 const YoutubeVideos: React.FC = () => {
   const [searchQuery, setSearchQuery] = useState('');

@@ -3,6 +3,7 @@ import { Layers, TrendingUp, Building2, Globe, Cpu, RefreshCw, Mic, LineChart } 
 import React from 'react';
 import { BOARD_ADVISOR_FEES_ARTICLE } from './content/board-advisor-fees-dubai-gcc';
 import { LINKEDIN_ARTICLES } from './content/linkedin-articles';
+import { YOUTUBE_VIDEOS } from './content/youtube-videos';
 
 export const NAV_ITEMS: NavItem[] = [
   { label: 'Home', path: '/' },
@@ -887,68 +888,4 @@ Opportunities: Sovereign cloud solutions, data localization for trust, investmen
 export const INSIGHTS_DATA = BLOGS_DATA;
 export const ARTICLES = BLOGS_DATA;
 
-const VIDEO_IDS = ["Icl-feRnpFo", "BqjHvAlhaO8", "lzPhQGcIeBU", "gUlEvNKHy9E", "Va8Z5oZwsjU", "K3Nu_dgC6EY"];
-
-const TOPICS = [
-  { title: "Cognitive Cities & 3D Infrastructure Planning", category: "Smart Cities", desc: "How future cities are transitioning to cognitive models, utilizing 3D infrastructure data, and deploying smart microgrids." },
-  { title: "The Sovereign Ledger: Why GovTech Needs Blockchain", category: "AI & Emerging Technologies", desc: "Exploring the critical integration of decentralized ledgers and automated execution layers in national GovTech infrastructure." },
-  { title: "Digital Sovereignty in the Age of Splinternets", category: "Technology & Digital Transformation", desc: "How modern nations protect their citizen data, establish data residency, and maintain trade connectivity in a fragmented web." },
-  { title: "Navigating the 2026 Automation Wave & Skills Crisis", category: "Innovation & Future Trends", desc: "A practical guide for corporate executives and municipal planners to prepare the workforce for generative AI automation." },
-  { title: "AI-Powered Microgrids & Smart Energy Governance", category: "Smart Cities", desc: "Optimizing municipal energy distribution, safety grids, and resource resilience using edge compute neural networks." },
-  { title: "The Death of Westphalian Diplomacy & Machine Bargaining", category: "Leadership, Education & Insights", desc: "How multi-agent AI networks simulate legal trade-offs and negotiate digital trade accords at machine speed." },
-  { title: "Alibaba's City Brain: Architecting Urban Neural Hubs", category: "Smart Cities", desc: "An inside look at urban computing engine architectures, edge computing nodes, and municipal decision-intelligence platforms." },
-  { title: "Machine-to-Machine Payments in Autonomous Supply Chains", category: "AI & Emerging Technologies", desc: "Securing financial handshakes, logistics routing, and automated clearance between competing AI nodes via smart contracts." },
-  { title: "Regulatory Sandboxes: Tech Policy for Small Nations", category: "Innovation & Future Trends", desc: "How smaller economies and microstates leverage agile policies, sandboxes, and venture networks to outpace legacy giants." },
-  { title: "Building a Multi-Pillar National AI Framework", category: "AI & Emerging Technologies", desc: "Key strategies for digital ministries focusing on talent pipelines, ethics boards, and high-speed data compute centers." },
-  { title: "Sovereign Digital Identity & Passport-Free Borders", category: "Technology & Digital Transformation", desc: "Transitioning physical immigration and customs processes to biometrically-linked decentralized credential frameworks." }
-];
-
-const PREFIXES = ["Masterclass:", "Deep Dive:", "The Future of", "Understanding", "Navigating", "Insights on"];
-
-// Pre-fill the array programmatically
-const generateVideos = (): YouTubeVideo[] => {
-  const list: YouTubeVideo[] = [];
-  
-  // Create exactly 66 videos
-  for (let i = 0; i < 66; i++) {
-    const topic = TOPICS[i % TOPICS.length];
-    const prefix = PREFIXES[Math.floor(i / TOPICS.length) % PREFIXES.length];
-    const youtubeId = VIDEO_IDS[i % VIDEO_IDS.length];
-    
-    // Ensure the first item matches the exact title/description of the featured video
-    let title = `${prefix} ${topic.title}`;
-    let description = `${topic.desc} Discover the system-level strategy and implementation blueprints.`;
-    let category = topic.category;
-    let isFeatured = false;
-
-    if (i === 0) {
-      title = "How Agentic AI is Rewriting the Rules of Global Trade";
-      description = "An in-depth exploration of Cognitive Diplomacy and how autonomous AI agents are beginning to negotiate international digital trade accords at machine speed.";
-      category = "AI & Emerging Technologies";
-      isFeatured = true;
-    } else if (i === 1) {
-      title = "The Sisingeni Blueprint: Designing Cognitive Smart Cities";
-      description = "A comprehensive breakdown of Eswatini's cognitive city planning, smart microgrids, and masterclass of urban digital infrastructures.";
-      category = "Smart Cities";
-    }
-
-    // Set dates spanning backwards
-    const date = new Date();
-    date.setDate(date.getDate() - (i * 3)); // 3 days spacing
-    const dateString = date.toLocaleDateString('en-US', { month: 'short', day: '2-digit', year: 'numeric' });
-
-    list.push({
-      id: `v-${i + 1}`,
-      youtubeId,
-      title,
-      description,
-      category,
-      publishDate: dateString,
-      isFeatured
-    });
-  }
-  
-  return list;
-};
-
-export const YOUTUBE_VIDEOS_DATA = generateVideos();
+export const YOUTUBE_VIDEOS_DATA = YOUTUBE_VIDEOS;
