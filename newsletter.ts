@@ -1,7 +1,6 @@
 // The Execution Brief: Dr. Usman Zafar's weekly newsletter.
-// To switch email sign-ups to Kit, paste the numeric form ID from Kit
-// (Grow > Landing Pages & Forms > your form > Embed) into KIT_FORM_ID.
-// Until then, the email form opens a pre-filled email to SENDER_EMAIL.
+// Email sign-ups go to the Kit form named in KIT_FORM_ID (Kit > Landing pages & forms > Forms).
+// If KIT_FORM_ID is emptied, the form falls back to opening a pre-filled email to senderEmail.
 
 export const NEWSLETTER = {
   name: 'The Execution Brief',
@@ -11,7 +10,7 @@ export const NEWSLETTER = {
   subscribers: '2,600+',
   linkedinUrl: 'https://www.linkedin.com/newsletters/7537156468182118400/',
   senderEmail: 'advisor@usmanzafar.com',
-  KIT_FORM_ID: '',
+  KIT_FORM_ID: '10357810', // Kit form "The Execution Brief"
 };
 
 export interface Edition {

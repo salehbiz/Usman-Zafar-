@@ -29,7 +29,7 @@ npm run preview  # serve the production build
 ## The Execution Brief
 
 - After each edition goes out on LinkedIn, add it to the top of `EDITIONS` in `newsletter.ts`.
-- Email sign-ups currently open a pre-filled email to advisor@usmanzafar.com. To collect them in Kit instead, paste the Kit form ID into `KIT_FORM_ID` in `newsletter.ts`.
+- Email sign-ups go straight into Kit (form "The Execution Brief", ID in `KIT_FORM_ID` in `newsletter.ts`). New subscribers get Kit's confirmation email first.
 
 ## Removing a page
 
