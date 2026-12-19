@@ -1,12 +1,21 @@
 import React from 'react';
 import { Linkedin, Youtube, ArrowUpRight } from 'lucide-react';
-import { Link } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
+import NewsletterSignup from './NewsletterSignup';
 
 const Footer: React.FC = () => {
   const year = new Date().getFullYear();
+  const { pathname } = useLocation();
+  // Pages that already show their own sign-up box
+  const hasOwnSignup = /^\/(execution-brief|newsletter|books\/|blogs\/|insights\/)/.test(pathname);
 
   return (
     <footer className="px-6 pb-6 bg-[#0E2A25]">
+      {!hasOwnSignup && (
+        <div className="max-w-[1560px] mx-auto pt-6 mb-6">
+          <NewsletterSignup />
+        </div>
+      )}
       <div className="bg-[#0B1F1C] border border-white/5 rounded-[40px] px-8 py-20 lg:px-20 lg:py-24 relative overflow-hidden">
         
         {/* Subtle texture */}
@@ -52,6 +61,7 @@ const Footer: React.FC = () => {
               <li><Link to="/pages/fund-raising-services" className="hover:text-white transition-colors">Fundraising</Link></li>
               <li><Link to="/keynotes" className="hover:text-white transition-colors">Keynotes</Link></li>
               <li><Link to="/blogs" className="hover:text-white transition-colors">Insights</Link></li>
+              <li><Link to="/execution-brief" className="hover:text-white transition-colors">The Execution Brief</Link></li>
               <li><Link to="/books" className="hover:text-white transition-colors">Books</Link></li>
               <li><Link to="/media" className="hover:text-white transition-colors">Media &amp; Press</Link></li>
               <li><Link to="/youtube" className="hover:text-white transition-colors">Videos</Link></li>

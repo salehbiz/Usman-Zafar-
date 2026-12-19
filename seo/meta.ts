@@ -37,7 +37,9 @@ const STATIC: Record<string, Entry> = {
   '/education': { title: 'Education & Qualifications | Dr. Usman Zafar', description: 'Doctoral research, executive certifications and continuous learning of Dr. Usman Zafar, board advisor and AI and smart cities strategist.' },
   '/contact': { title: 'Contact Dr. Usman Zafar | Book a Board Advisory Consultation', description: 'Discuss board advisory, GCC market entry, AI strategy or a keynote. Offices in Business Bay, Dubai and London. advisor@usmanzafar.com' },
   '/aria': { title: 'Aria – AI Strategy Assistant | Dr. Usman Zafar', description: "Talk to Aria, Dr. Usman Zafar's AI voice assistant, to clarify your strategy, positioning and next growth step." },
+  '/execution-brief': { title: 'The Execution Brief: Weekly Newsletter on AI, Smart Cities & Digital Sovereignty | Dr. Usman Zafar', description: 'A weekly briefing for boards and leaders: one idea, three board questions and the execution gaps in AI, smart cities and digital sovereignty. Join 2,600+ subscribers.' },
   // duplicates -> canonical
+  '/newsletter': { title: 'The Execution Brief | Dr. Usman Zafar', description: 'Weekly newsletter by Dr. Usman Zafar.', canonical: '/execution-brief' },
   '/insights': { title: 'Insights on Board Advisory, AI & MENA Growth | Dr. Usman Zafar', description: 'Articles on GCC market entry, board governance, AI strategy and smart cities.', canonical: '/blogs' },
   '/videos': { title: 'Videos, Keynotes & Interviews | Dr. Usman Zafar', description: 'Keynotes, interviews and panel talks by Dr. Usman Zafar.', canonical: '/youtube' },
   '/services/essential-market-entry': { title: 'Essential Market Entry', description: 'MENA market entry package.', canonical: '/essential-market-entry' },

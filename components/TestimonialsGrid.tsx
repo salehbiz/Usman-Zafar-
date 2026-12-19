@@ -6,7 +6,7 @@ interface Testimonial {
   name: string;
   role: string;
   company?: string;
-  image: string;
+  image?: string;
   linkedinUrl?: string;
 }
 
@@ -15,7 +15,6 @@ const TESTIMONIALS: Testimonial[] = [
     text: "As the organizer of Crush the Chaos (Blu Pitt, Inc. monthly event), I genuinely enjoyed having Dr. Usman Zafar, as one of our featured speakers. What I appreciated most about Dr. Zafar wasn’t just his impressive background—it was the clarity and authenticity he brought to the conversation. His session, AI for Professional Services, wasn’t theoretical or abstract. It was grounded, strategic, and highly relevant. His perspective on the Middle East’s growth opportunities—and the importance of having a precise strategy to truly capitalize on them—really resonated with us. You could feel the impact of his presentation. We weren’t just listening, we were reflecting. I personally walked away with valuable insights. Dr. Zafar has a way of simplifying complex digital transformation and AI strategies into practical direction that leaders can actually act on. We’re truly grateful he shared his expertise with our community, and I would highly recommend him to any organization looking for strategic clarity in today’s fast-moving, AI-driven landscape.",
     name: "Phillip Brown",
     role: "Clarity PPM Expert | Founder of Blu Pitt",
-    image: "https://media.licdn.com/dms/image/v2/C4E03AQHwkMr9oxRuMA/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1583767843444?e=1773273600&v=beta&t=cZKgvzmc4bH16BLbwehFRO56ZoaIXkA7vqOnBJUX4H4",
     linkedinUrl: "https://www.linkedin.com/in/phillipjbrown/"
   },
   {
@@ -23,7 +22,6 @@ const TESTIMONIALS: Testimonial[] = [
     name: "Martin Moser",
     role: "Executive Leader & Board Advisor",
     company: "Bizmoni",
-    image: "https://media.licdn.com/dms/image/v2/D4E03AQEwrgJmPqrETw/profile-displayphoto-scale_400_400/B4EZfkTk11GcAg-/0/1751882026926?e=1773273600&v=beta&t=-C0pmp_rmMp5Y4FVWNl6xcEpQ5Jq4ev9jaBSd8ugLEY",
     linkedinUrl: "https://www.linkedin.com/in/moserma/"
   },
   {
@@ -31,14 +29,12 @@ const TESTIMONIALS: Testimonial[] = [
     name: "Jose Graca",
     role: "CEO, Chairman, Founder",
     company: "Bizmoni",
-    image: "https://media.licdn.com/dms/image/v2/D4E35AQGy53qLlMkGsA/profile-framedphoto-shrink_400_400/B4EZx8bjHVKcAc-/0/1771614123019?e=1772229600&v=beta&t=4BQwwIStUc2X1pYEO8Tt1Mzgci3ibYo2XC3HjELaxtY",
     linkedinUrl: "https://www.linkedin.com/in/josegraca/"
   },
   {
     text: "Usman is a trailblazer in the technology market and a prominent speaker in such tech conferences. @bizmoni I'm proud to be in the same team as an advisory board member.",
     name: "Frando Sarmiento",
     role: "Executive Director",
-    image: "https://media.licdn.com/dms/image/v2/C4E03AQGUirpKF9S-Zg/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1615719237004?e=1773273600&v=beta&t=tfq7j0AL7lNGOmsGhyEG_YkF8BmzDIZC1NE4L9VrwcM",
     linkedinUrl: "https://www.linkedin.com/in/frando-sarmiento-69916a7/"
   },
   {
@@ -46,42 +42,35 @@ const TESTIMONIALS: Testimonial[] = [
     name: "Rodrigo Rivera Vidal",
     role: "C-Level Executive | Industry Scientist",
     company: "Bizmoni",
-    image: "https://media.licdn.com/dms/image/v2/D4D03AQHq3cjRhpXvoA/profile-displayphoto-scale_400_400/B4DZxAHMffI4Ag-/0/1770602158258?e=1773273600&v=beta&t=ay7c5JyM1QLu5rUvkvH501mmQc-6v3xYSg4tFLScamQ",
     linkedinUrl: "https://www.linkedin.com/in/rodrigoriveravidal/"
   },
   {
     text: "I highly recommend Dr. Usman for his exceptional guidance and support. As I am in the process of settling in Dubai, Dr. Usman provided invaluable advice that made the transition smooth and stress-free. His deep knowledge of the city and its intricacies, combined with his willingness to help, truly set him apart. Whether you're new to Dubai or looking to expand your network, Dr. Usman is a fantastic resource and an excellent mentor.",
     name: "Faisal H. Nathoka",
     role: "Real Estate Consultant | Board Member PAK-UK Business Council",
-    image: "https://media.licdn.com/dms/image/v2/D4E03AQHwK9wVMF3vjA/profile-displayphoto-shrink_800_800/B4EZbKSrbLHoAc-/0/1747150617900?e=1773273600&v=beta&t=Bb5ysRYKuSmpbB_5meEZzrYivJ8KKVJ4HR4bEou7BvE",
     linkedinUrl: "https://www.linkedin.com/in/faisalnathoka/"
   },
   {
     text: "I'm delighted to recommend Dr. Usman Zafar, a distinguished figure in the field of technology and global infrastructure development. It has been my pleasure working with Dr. Zafar on various projects. Dr. Zafar's leadership as an entrepreneur, international speaker and C-level business leader has consistently driven transformative projects forward. His visionary approach and unwavering dedication make him an invaluable asset in any professional setting. We are still working on mega projects around PPP and BOT at WBH and I am certain that Dr. Zafar will uphold the standard of delivery like he already has for the past two decades.",
     name: "Owais Iqbal",
     role: "Real Estate, Tech & Business Value Creation",
-    image: "https://media.licdn.com/dms/image/v2/D4D03AQHuwlxruOdWzA/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1728340789893?e=1773273600&v=beta&t=GfaFSRncbl3dhBAlq6fciOmywPJiQM_ykGkyauVTbgA",
     linkedinUrl: "https://www.linkedin.com/in/owaisiqball/"
   },
   {
     text: "Dr Usman has been our advisor screening potential business partners in UAE region and facilitating relevant links to other clients throughout Europe via the DUC network and associates. Dr Usman has been very professional in all aspects and he has contributed several key connections from which we have benefited. Above all Dr Usman is friendly and competent which ensures the best atmosphere for business discussions and negotiations.",
     name: "Thomas Cort Hansen",
     role: "E-commerce & Logistics AI Specialist",
-    image: "https://media.licdn.com/dms/image/v2/D4D03AQG4FwxjAKaHbQ/profile-displayphoto-shrink_400_400/B4DZQEgI__GgAg-/0/1735242322679?e=1773273600&v=beta&t=1BPXty7IW6tI_VM7Etf6h9w96FMV69rK7E9vvnQqbGA",
     linkedinUrl: "https://www.linkedin.com/in/thomascorthansen/"
   },
   {
     text: "It is a pleasure to work with Dr Usman, a world class professional in ecommerce. I have been working with him just for a few months and already we are meeting with C level officers in large Corporates and Governments and enjoying commercial contracts in Governments and commercial discussions in other countries which Dr Usman has instigated.",
     name: "Jonny Holden",
-    role: "Vice President - Strategic Partnerships",
-    image: "https://media.licdn.com/dms/image/v2/D4D03AQG4FwxjAKaHbQ/profile-displayphoto-shrink_400_400/B4DZQEgI__GgAg-/0/1735242322679?e=1773273600&v=beta&t=1BPXty7IW6tI_VM7Etf6h9w96FMV69rK7E9vvnQqbGA",
-    linkedinUrl: "https://www.linkedin.com/in/thomascorthansen/"
+    role: "Vice President - Strategic Partnerships"
   },
   {
-    text: "I have known Dr. Usman for more than 2 years now and one of the ways to describe him would be very talented, practical and smart person who has lots of connections globally. Dr. Usman will never stop to surprise me with his ability to take complex project and problems and come up with easy and cost effective solutions. He is defiantly someone complex would like to know and become friends with. Very proud and fortunate that I met had the chance to work with him.",
+    text: "I have known Dr. Usman for more than 2 years now and one of the ways to describe him would be very talented, practical and smart person who has lots of connections globally. Dr. Usman will never stop to surprise me with his ability to take complex project and problems and come up with easy and cost effective solutions. He is definitely someone everyone would like to know and become friends with. Very proud and fortunate that I had the chance to work with him.",
     name: "Jaber AL Lamki",
     role: "Senior Strategic Communication Advisor",
-    image: "https://media.licdn.com/dms/image/v2/D4D03AQEmnzhzXnXpnw/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1683828673231?e=1773273600&v=beta&t=n5BFNhI3qSNrDrz68co08JXncGjZBlnW97OxAxn1Iqw",
     linkedinUrl: "https://www.linkedin.com/in/jaber-al-lamki-40196622/"
   }
 ];
@@ -204,7 +193,13 @@ const TestimonialsGrid: React.FC = () => {
 
                 <div className="flex items-center gap-4 pt-5 border-t border-white/5 mt-auto">
                   <div className="w-10 h-10 rounded-full overflow-hidden border border-white/10 group-hover:border-[#C8F16B]/50 transition-colors shrink-0">
-                    <img src={t.image} alt={t.name} className="w-full h-full object-cover" />
+                    {t.image ? (
+                      <img src={t.image} alt={t.name} loading="lazy" className="w-full h-full object-cover" />
+                    ) : (
+                      <span aria-hidden="true" className="w-full h-full flex items-center justify-center bg-[#124442] text-[#C8F16B] text-xs font-semibold">
+                        {t.name.split(' ').filter(Boolean).map(w => w[0]).slice(0, 2).join('').toUpperCase()}
+                      </span>
+                    )}
                   </div>
 
                   <div className="flex-grow min-w-0">

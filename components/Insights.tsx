@@ -19,19 +19,19 @@ const STATIC_ARTICLES = [
     date: "September 4, 2025",
     readTime: "8 min read",
     title: "The Jobs Poised to Disappear by 2030",
-    excerpt: "AAs we stand on the brink of a transformative era in technology, artificial intelligence (AI) is reshaping the global workforce at an unprecedented pace.",
+    excerpt: "As we stand on the brink of a transformative era in technology, artificial intelligence (AI) is reshaping the global workforce at an unprecedented pace.",
     image: "https://i.postimg.cc/vZhzY47H/image.png",
     link: "https://www.linkedin.com/pulse/jobs-poised-disappear-2030-navigating-ai-revolution-dr-usman-zafar-xtijc/?trackingId=CnEqnwETQniW4mqwiaqXDA%3D%3D"
   },
   {
     id: 3,
-    category: "Artificial Intelligence",
-    date: "February 1, 2024",
-    readTime: "5 min read",
-    title: " Unveiling the Potential of Generative AI with Coursera's Specialization",
-    excerpt: "Generative AI, the technology behind text-generating chatbots, artistic masterpieces conjured from words, and even realistic deepfakes, is rapidly transforming our world. ",
-    image: "https://i.postimg.cc/jqhCkyR8/image.png",
-    link: "https://www.linkedin.com/pulse/demystifying-magic-unveiling-potential-generative-ai-courseras-zafar-5pezf/?trackingId=CnEqnwETQniW4mqwiaqXDA%3D%3D"
+    category: "Strategic Growth",
+    date: "April 23, 2026",
+    readTime: "3 min read",
+    title: "The 2026 Global Growth Playbook: Scaling Smarter in a Fragmented World",
+    excerpt: "In 2026, global expansion is no longer just a \"nice-to-have\" growth lever: it has become an essential requirement for business survival.",
+    image: "/blogs/blog-1.webp",
+    link: "/blogs/the-2026-global-growth-playbook-scaling-smarter-in-a-fragmented-world"
   }
 ];
 
@@ -75,8 +75,7 @@ const Insights: React.FC = () => {
             <a
               key={article.id}
               href={article.link}
-              target="_blank"
-              rel="noopener noreferrer"
+              {...(article.link.startsWith('http') ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
               className="
                 group flex flex-col h-full cursor-pointer
                 bg-white/[0.03] backdrop-blur-xl border border-white/10 rounded-[24px] overflow-hidden

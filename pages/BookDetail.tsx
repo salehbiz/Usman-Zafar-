@@ -2,6 +2,7 @@ import React, { useEffect } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { ArrowLeft, Check, ShoppingBag, BookOpen, Star } from 'lucide-react';
 import { BOOKS_CONTENT } from '../constants';
+import NewsletterSignup from '../components/NewsletterSignup';
 
 const BookDetail: React.FC<{ NotFound?: React.FC }> = ({ NotFound }) => {
   const { slug } = useParams<{ slug: string }>();
@@ -131,43 +132,22 @@ const BookDetail: React.FC<{ NotFound?: React.FC }> = ({ NotFound }) => {
                   </div>
 
                   <div className="p-8 relative z-10">
-                     <div className="flex justify-between items-start mb-6">
-                        <div>
-                           <p className="text-[#C8F16B] text-xs font-bold uppercase tracking-widest mb-1">Standard Edition</p>
-                           <h2 className="text-3xl font-bold text-white">{book.price}</h2>
-                        </div>
-                        <div className="flex gap-1">
-                           {[...Array(5)].map((_, i) => (
-                              <Star key={i} size={14} className="fill-[#C8F16B] text-[#C8F16B]" />
-                           ))}
-                        </div>
-                     </div>
+                     <p className="text-[#C8F16B] text-xs font-bold uppercase tracking-widest mb-1">Available on Amazon</p>
+                     <h2 className="text-2xl font-bold text-white mb-6">{book.type}</h2>
 
-                     <div className="space-y-4 mb-8">
-                        <div className="flex items-center gap-3 text-white/80 text-sm">
-                           <Check size={16} className="text-[#C8F16B]" /> Instant Digital Download
-                        </div>
-                        <div className="flex items-center gap-3 text-white/80 text-sm">
-                           <Check size={16} className="text-[#C8F16B]" /> Full PDF + ePub Formats
-                        </div>
-                        <div className="flex items-center gap-3 text-white/80 text-sm">
-                           <Check size={16} className="text-[#C8F16B]" /> Bonus Strategy Worksheet
-                        </div>
-                     </div>
-
-                     <button className="w-full py-4 bg-[#C8F16B] text-[#0B1F1C] rounded-xl font-bold text-lg hover:bg-white transition-all shadow-lg shadow-[#C8F16B]/20 flex items-center justify-center gap-2 group/btn">
+                     <a href={book.amazonUrl} target="_blank" rel="noopener noreferrer" className="w-full py-4 bg-[#C8F16B] text-[#0B1F1C] rounded-xl font-bold text-lg hover:bg-white transition-all shadow-lg shadow-[#C8F16B]/20 flex items-center justify-center gap-2 group/btn">
                         <ShoppingBag size={20} />
-                        Buy Now
-                     </button>
-                     
-                     <p className="text-center text-white/40 text-xs mt-4">Secure payment via Stripe. 30-day guarantee.</p>
+                        Buy on Amazon
+                     </a>
+
+                     <p className="text-center text-white/40 text-xs mt-4">Opens the book's Amazon page in a new tab.</p>
                   </div>
                </div>
 
                {/* Author Blurb Mini */}
                <div className="mt-8 p-6 rounded-[24px] bg-white border border-[#124442]/5 flex items-center gap-4">
                   <div className="w-12 h-12 rounded-full bg-[#124442] overflow-hidden">
-                     <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=1287&auto=format&fit=crop" alt="Author" className="w-full h-full object-cover" />
+                     <span aria-hidden="true" className="w-full h-full flex items-center justify-center text-[#C8F16B] font-semibold">UZ</span>
                   </div>
                   <div>
                      <p className="text-xs text-[#124442]/50 uppercase tracking-widest font-bold">Written By</p>
@@ -178,6 +158,9 @@ const BookDetail: React.FC<{ NotFound?: React.FC }> = ({ NotFound }) => {
             </div>
          </div>
 
+      </div>
+      <div className="max-w-[1400px] mx-auto px-6 md:px-12 mt-20">
+        <NewsletterSignup variant="light" heading="Get the ideas behind the books, weekly" />
       </div>
     </div>
   );

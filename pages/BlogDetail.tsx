@@ -1,3 +1,4 @@
+import NewsletterSignup from '../components/NewsletterSignup';
 import React, { useEffect } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { ArrowLeft, Calendar, Clock, Share2, Tag, Linkedin, Twitter, ExternalLink } from 'lucide-react';
@@ -128,6 +129,9 @@ const BlogDetail: React.FC<{ NotFound?: React.FC }> = ({ NotFound }) => {
                    <Tag size={12} /> {tag}
                 </span>
              ))}
+          </div>
+         <div className="mt-16 not-prose">
+            <NewsletterSignup variant="light" />
           </div>
        </article>
 

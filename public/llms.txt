@@ -42,5 +42,6 @@
 ## More
 - [About](https://www.usmanzafar.com/about)
 - [Books](https://www.usmanzafar.com/books)
+- [The Execution Brief newsletter](https://www.usmanzafar.com/execution-brief)
 - [Contact](https://www.usmanzafar.com/contact)
 - [LinkedIn](https://www.linkedin.com/in/drusmanzafar)

@@ -66,6 +66,7 @@ export interface BookContent {
   description: string;
   image: string;
   price: string;
+  amazonUrl: string;
   type: string;
   highlights: string[];
   audience: string[];

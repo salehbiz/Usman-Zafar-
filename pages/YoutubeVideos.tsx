@@ -51,7 +51,7 @@ const YoutubeVideos: React.FC = () => {
       {/* 1. HERO SECTION */}
       <section className="relative w-full h-[60vh] min-h-[500px] flex items-end justify-start overflow-hidden bg-[#0B1F1C]">
         {/* Background Image with blur effect */}
-        <div className="absolute inset-0 z-0 bg-[url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=2670&auto=format&fit=crop')] bg-cover bg-center opacity-25 blur-[2px] scale-105"></div>
+        <div className="absolute inset-0 z-0 bg-[url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=75&w=1600&auto=format&fit=crop')] bg-cover bg-center opacity-25 blur-[2px] scale-105"></div>
         
         {/* Gradient and overlay */}
         <div className="absolute inset-0 z-10 bg-gradient-to-t from-[#0B1F1C] via-[#0B1F1C]/80 to-transparent"></div>

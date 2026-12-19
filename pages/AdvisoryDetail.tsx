@@ -7,7 +7,7 @@ interface AdvisoryDetailProps {
   content: ServicePageContent;
 }
 
-const DEFAULT_HERO_IMAGE = "https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=2940&auto=format&fit=crop";
+const DEFAULT_HERO_IMAGE = "https://images.unsplash.com/photo-1552664730-d307ca884978?q=75&w=1600&auto=format&fit=crop";
 
 const AdvisoryDetail: React.FC<AdvisoryDetailProps> = ({ content }) => {
 

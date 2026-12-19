@@ -40,7 +40,7 @@ const ThoughtLeadership: React.FC = () => {
         <div className="relative order-1 lg:order-2 group">
           <div className="relative rounded-[24px] overflow-hidden aspect-[4/3] shadow-2xl border border-white/5">
              <img 
-               src="https://images.unsplash.com/photo-1544531586-fde5298cdd40?q=80&w=2670&auto=format&fit=crop" 
+               src="https://images.unsplash.com/photo-1544531586-fde5298cdd40?q=75&w=1600&auto=format&fit=crop" 
                alt="Keynote Speaking"
                className="w-full h-full object-cover opacity-80 transition-transform duration-[20s] ease-linear group-hover:scale-110"
              />
