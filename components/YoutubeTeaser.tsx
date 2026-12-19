@@ -1,13 +1,13 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { YOUTUBE_VIDEOS_DATA } from '../constants';
+import { useLatestVideos } from '../hooks/useLatestVideos';
 import { Play, Calendar, ArrowRight, X } from 'lucide-react';
 
 const YoutubeTeaser: React.FC = () => {
   const [activeVideoId, setActiveVideoId] = useState<string | null>(null);
 
   // Take the latest 3 videos (excluding the main featured one or just the first 3)
-  const teaserVideos = YOUTUBE_VIDEOS_DATA.slice(0, 3);
+  const teaserVideos = useLatestVideos().slice(0, 3);
 
   return (
     <section className="px-6 md:px-12 py-24 bg-white border-t border-[#124442]/5 relative overflow-hidden">

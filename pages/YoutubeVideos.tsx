@@ -1,12 +1,13 @@
 import React, { useState, useEffect } from 'react';
-import { YOUTUBE_VIDEOS_DATA } from '../constants';
-import { YOUTUBE_CATEGORIES as CATEGORIES } from '../content/youtube-videos';
+import { useLatestVideos } from '../hooks/useLatestVideos';
 import { YouTubeVideo } from '../types';
 import { Search, Play, Calendar, ExternalLink, X, ArrowRight } from 'lucide-react';
 
 const YoutubeVideos: React.FC = () => {
   const [searchQuery, setSearchQuery] = useState('');
   const [selectedCategory, setSelectedCategory] = useState('All');
+  const YOUTUBE_VIDEOS_DATA = useLatestVideos();
+  const CATEGORIES = ['All', ...Array.from(new Set(YOUTUBE_VIDEOS_DATA.map(v => v.category)))];
   const [activeVideoId, setActiveVideoId] = useState<string | null>(null);
 
   // SEO Update
