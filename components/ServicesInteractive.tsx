@@ -35,7 +35,7 @@ const SERVICES = [
     id: 5,
     title: "Fund Raising Services",
     description: "Strategic fundraising support and investor relations for growth-stage companies.",
-    image: "https://images.unsplash.com/photo-1553729459-efe14ef6055d?q=80&w=2670&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1553729459-efe14ef6055d?q=75&w=1600&auto=format&fit=crop",
     path: "/pages/fund-raising-services"
   }
 ];

@@ -2,6 +2,8 @@ import { NavItem, ServiceItem, FAQItem, ArticleItem, ServicePageContent, BookCon
 import { Layers, TrendingUp, Building2, Globe, Cpu, RefreshCw, Mic, LineChart } from 'lucide-react';
 import React from 'react';
 import { BOARD_ADVISOR_FEES_ARTICLE } from './content/board-advisor-fees-dubai-gcc';
+import { LINKEDIN_ARTICLES } from './content/linkedin-articles';
+import { YOUTUBE_VIDEOS } from './content/youtube-videos';
 
 export const NAV_ITEMS: NavItem[] = [
   { label: 'Home', path: '/' },
@@ -15,6 +17,7 @@ export const NAV_ITEMS: NavItem[] = [
   { label: 'YouTube', path: '/youtube' },
   { label: 'Aria', path: '/aria' },
   { label: 'Insights', path: '/blogs' },
+  { label: 'Newsletter', path: '/execution-brief' },
   { label: 'Media', path: '/media' },
   { label: 'Awards', path: '/awards' },
   { label: 'Contact', path: '/contact' },
@@ -27,7 +30,7 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     title: 'National AI Strategy Framework',
     category: 'Government Advisory',
     summary: 'Developing a comprehensive 5-year AI roadmap for a leading MENA nation.',
-    image: 'https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=2070&auto=format&fit=crop',
+    image: 'https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=75&w=1600&auto=format&fit=crop',
     clientType: 'Ministry of Digital Economy',
     location: 'MENA Region',
     year: '2022 - 2023',
@@ -45,7 +48,7 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     title: 'Smart City Digital Twin Implementation',
     category: 'Smart Cities',
     summary: 'Designing the data governance model for a greenfield smart city project.',
-    image: 'https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?q=80&w=2669&auto=format&fit=crop',
+    image: 'https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?q=75&w=1600&auto=format&fit=crop',
     clientType: 'Urban Development Authority',
     location: 'Saudi Arabia',
     year: '2023',
@@ -81,7 +84,7 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     title: 'Energy Sector Digital Transformation',
     category: 'Enterprise Transformation',
     summary: 'Overhauling legacy systems for a state-owned oil & gas conglomerate.',
-    image: 'https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?q=80&w=2670&auto=format&fit=crop',
+    image: 'https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?q=75&w=1600&auto=format&fit=crop',
     clientType: 'State-Owned Enterprise',
     location: 'GCC',
     year: '2020 - 2021',
@@ -340,7 +343,8 @@ export const BOOKS_CONTENT: Record<string, BookContent> = {
     description: "In a world dominated by tech giants, how do Small and Medium Enterprises compete? This book provides a pragmatic roadmap for SME leaders to leverage AI not just for efficiency, but for exponential growth. Move beyond the hype and implement systems that drive real revenue. Dr. Usman Zafar breaks down complex algorithms into actionable business strategies, ensuring that your organization doesn't just survive the AI revolution, but thrives in it.",
     image: "/images/ai-sme-leaders.webp",
     price: "$29.99",
-    type: "Ebook / Digital Download",
+    amazonUrl: "https://www.amazon.com/SME-Leaders-Artificial-Intelligence-Customers-ebook/dp/B0FV1LXS1Z",
+    type: "Kindle eBook",
     highlights: [
       "Assessing your organization's AI readiness",
       "Low-code/No-code tools for immediate impact",
@@ -367,7 +371,8 @@ export const BOOKS_CONTENT: Record<string, BookContent> = {
     description: "Data is the new oil, but who owns the pipeline? 'Digital Sovereignty' explores the critical intersection of technology, national security, and individual privacy. A must-read for policymakers and corporate strategists navigating the splinter internet. This book dissects the geopolitical struggle for control over digital infrastructure and offers a manifesto for how nations and enterprises can secure their digital future without isolationism.",
     image: "/images/digital-sovereignty.webp",
     price: "$34.99",
-    type: "Hardcover & Ebook",
+    amazonUrl: "https://www.amazon.com/Digital-Sovereignty-Silent-Control-Borderless-ebook/dp/B0G168HTCZ",
+    type: "Kindle eBook",
     highlights: [
       "The rise of the Splinternet and data localization",
       "GDPR, CCPA, and the global compliance mesh",
@@ -394,7 +399,8 @@ export const BOOKS_CONTENT: Record<string, BookContent> = {
     description: "Your city is about to start thinking. The only question is whether you'll understand what it's saying.\n\nMore than 500 cities worldwide are already run, in part, by AI-powered digital twins — living virtual replicas fed by millions of sensors that predict traffic four minutes before it jams, detect a water-main fracture years before it bursts, and simulate ten thousand versions of a neighborhood before a single brick is laid. The market behind this revolution is projected to grow from $13.6 billion to over $600 billion by 2035.\n\nSentient Cities is the definitive field guide to that transformation — written by one of the world's most recognized smart-city leaders, and refined over three editions into the book city leaders, engineers, investors, and technologists reach for first.",
     image: "/images/sentient-cities.webp",
     price: "$9.99",
-    type: "Kindle / Paperback",
+    amazonUrl: "https://www.amazon.com/dp/B0H8F8RG4B",
+    type: "Kindle eBook",
     highlights: [
       "The Urban Brain — the 5-layer operating system that lets a city sense, think, and act",
       "The end of the traffic jam — how Hangzhou, Seoul, and Singapore cut congestion by up to 22%",
@@ -439,6 +445,7 @@ export const FAQS: FAQItem[] = [
 ];
 
 export const BLOGS_DATA: ArticleItem[] = [
+  ...LINKEDIN_ARTICLES,
   BOARD_ADVISOR_FEES_ARTICLE,
   {
     id: '1',
@@ -543,36 +550,6 @@ Opportunities: Sovereign cloud solutions, data localization for trust, investmen
 <p>Looking Ahead: With 170 million new jobs potentially emerging in AI ethics, data science, and sustainable tech, reskilling is essential. Governments, educators, and businesses must collaborate to bridge skill gaps.</p>`
   },
   {
-    id: '4',
-    slug: 'demystifying-the-magic-unveiling-the-potential-of-generative-ai-with-coursera-s-specialization',
-    title: "Demystifying the Magic: Unveiling the Potential of Generative AI with Coursera's Specialization",
-    category: "Artificial Intelligence",
-    date: "February 1, 2024",
-    readTime: "3 min read",
-    image: "/blogs/blog-4.webp",
-    excerpt: "Generative AI is rapidly transforming our world.",
-    author: "Dr. Usman Zafar",
-    tags: ["Artificial Intelligence", "LinkedIn", "Usman Zafar"],
-    link: "https://www.linkedin.com/pulse/demystifying-magic-unveiling-potential-generative-ai-courseras-zafar-5pezf/",
-    content: `<p class="lead">Generative AI is rapidly transforming our world. The Coursera Generative AI Fundamentals Specialization (offered by IBM) is a comprehensive 5-course program designed to equip learners with knowledge to navigate this frontier.</p>
-
-<h3>Course Breakdown:
-- Course 1: Introduction to Generative AI — core concepts, applications, types of generative models (VAEs, GANs)
-- Course 2: Text Generation with Generative AI — language models like GPT-3, creative content, code generation, translation
-- Course 3: Image Generation with Generative AI — Stable Diffusion, DALL-E, prompt-based image creation
-- Course 4: Prompt Engineering: The Art of Guiding Generative AI — crafting effective prompts, techniques to steer model outputs
-- Course 5: The Future of Generative AI — ethical considerations, societal impact, future possibilities</h3>
-
-<h3>What Makes This Specialization Unique:
-- Accessibility: Open to everyone, no prior AI knowledge required
-- Practical focus: Hands-on exercises and projects
-- Industry relevance: IBM experts, real-world applications
-- Flexibility: Self-paced learning
-- Completion certificate: Showcase acquired skills</h3>
-
-<p>Coursera partners with 200+ leading universities (Duke, Stanford, Yale) and top companies (Facebook, Google, IBM) serving 80+ million individuals worldwide.</p>`
-  },
-  {
     id: '5',
     slug: 'gcc-public-sector-ai-initiatives',
     title: "GCC Public Sector AI Initiatives",
@@ -608,38 +585,6 @@ Opportunities: Sovereign cloud solutions, data localization for trust, investmen
 <h3>Deep Dive — Abu Dhabi Government Services Platform:
 - Unified digital gateway for all Abu Dhabi government services.
 - AI-powered personalized recommendations and automated task processing for permits and licenses.</h3>`
-  },
-  {
-    id: '6',
-    slug: 'the-new-iphone-15-everything-you-need-to-know',
-    title: "The New iPhone 15: Everything You Need to Know",
-    category: "Technology",
-    date: "September 19, 2023",
-    readTime: "3 min read",
-    image: "/blogs/blog-6.webp",
-    excerpt: "The iPhone 15, released September 22, 2023, is a significant upgrade over the previous model..",
-    author: "Dr. Usman Zafar",
-    tags: ["Technology", "LinkedIn", "Usman Zafar"],
-    link: "https://www.linkedin.com/pulse/new-iphone-15-everything-you-need-know-dr-usman-zafar/",
-    content: `<p class="lead">The iPhone 15, released September 22, 2023, is a significant upgrade over the previous model.</p>
-
-<p>Design: New flat-edge frame similar to the iPad Pro; available in pink, yellow, green, blue, and black.</p>
-
-<p>Display: Super Retina XDR display with ProMotion (up to 120Hz refresh rate); brighter and more energy-efficient than previous models.</p>
-
-<p>Camera: New 48MP main camera sensor (up from 12MP); higher resolution photos and videos; improved low-light performance.</p>
-
-<p>Performance: Powered by the A16 Bionic chip — faster than the A15, improved performance for gaming, video editing, and augmented reality.</p>
-
-<p>Battery: Larger battery than previous model; supports faster charging.</p>
-
-<h3>Other Key Features:
-- New USB-C charging port
-- Satellite connectivity for emergency situations
-- Dynamic Island cutout housing front-facing camera and Face ID
-- Always-on display showing time, date, and key information when locked</h3>
-
-<p>Verdict: The iPhone 15 is the best iPhone Apple has ever made. Ideal for those wanting the latest features; current iPhone users on a budget may not need to upgrade.</p>`
   },
   {
     id: '7',
@@ -717,29 +662,6 @@ Opportunities: Sovereign cloud solutions, data localization for trust, investmen
 - GDPR implementation and compliance
 - Heavy investment in privacy and security themes
 - User education resources on data privacy</h3>`
-  },
-  {
-    id: '9',
-    slug: '12-remote-work-best-practices-for-managers',
-    title: "12 Remote Work Best Practices for Managers",
-    category: "Future of Work",
-    date: "September 14, 2023",
-    readTime: "3 min read",
-    image: "/blogs/blog-9.webp",
-    excerpt: "Remote work offers flexibility and cost savings but requires deliberate management.",
-    author: "Dr. Usman Zafar",
-    tags: ["Future of Work", "LinkedIn", "Usman Zafar"],
-    link: "https://www.linkedin.com/pulse/12-remote-work-best-practices-managers-dr-usman-zafar/",
-    content: `<p class="lead">Remote work offers flexibility and cost savings but requires deliberate management. Here are 12 best practices:</p>
-
-<ul><li>Set clear expectations — Define work hours, communication standards, and performance goals.</li><li>Invest in the right tools — Video conferencing, project management software, file sharing tools, proper hardware.</li><li>Communicate regularly — Individual and group check-ins to stay connected and build trust.</li><li>Build trust and rapport — Essential for productivity and engagement in remote settings.</li><li>Give autonomy — Let team members work when and where they're most productive.</li><li>Provide regular feedback — Critical for remote employees to stay on track.</li><li>Support mental and physical health — Provide resources and encourage self-care.</li><li>Promote collaboration — Virtual meetings, team-building activities, shared workspaces.</li><li>Celebrate successes — Recognize accomplishments to boost morale and motivation.</li><li>Be flexible — Adapt schedules, tools, and management style as needed.</li><li>Lead by example — Be responsive, organized, and model healthy work habits.</li><li>Be available — Ensure team members feel they can reach you when needed.</li></ul>
-
-<h3>Additional Professional Tips:
-- Respect team members' time and boundaries
-- Be inclusive and avoid favoritism
-- Be transparent and honest in all communication
-- Be supportive and encouraging
-- Be willing to learn and grow as a remote leader</h3>`
   },
   {
     id: '10',
@@ -898,82 +820,6 @@ Opportunities: Sovereign cloud solutions, data localization for trust, investmen
 <p>Cisco estimates smart city technology can save close to 30% of energy. IoT is the future of smart cities — already emerging in infrastructure, logistics, transportation, and information sensors.</p>`
   },
   {
-    id: '15',
-    slug: 'driverless-mini-police-cars-to-patrol-dubai',
-    title: "Driverless Mini Police Cars to Patrol Dubai",
-    category: "Artificial Intelligence",
-    date: "June 27, 2017",
-    readTime: "3 min read",
-    image: "/blogs/blog-15.webp",
-    excerpt: "Dubai Police unveiled autonomous, self-driving miniature police cars — believed to be a world first — set to hit streets by year-end 2017, as part of the Smart Dubai initiative..",
-    author: "Dr. Usman Zafar",
-    tags: ["Artificial Intelligence", "LinkedIn", "Usman Zafar"],
-    link: "https://www.linkedin.com/pulse/driverless-mini-police-cars-patrol-dubai-dr-usman-zafar/",
-    content: `<p class="lead">Dubai Police unveiled autonomous, self-driving miniature police cars — believed to be a world first — set to hit streets by year-end 2017, as part of the Smart Dubai initiative.</p>
-
-<p>Technology: The O-R3 by Singapore-based OTSAW Digital features:<br/>- Biometric software to scan for wanted criminals and persons of interest<br/>- 360-degree surveillance<br/>- Built-in drone launched from rear sleeve<br/>- Self-charging capability for 24/7 patrol<br/>- Fingerprint access for police officers<br/>- Linked to Dubai Police command room</p>
-
-<p>Agreement: Dubai Police signed an MoU with OTSAW Digital, with the deal signed by Major-General Abdullah Khalifa Al Merri and OTSAW CEO Ling Bing.</p>
-
-<p>Deployment: Expected at tourist destinations in Dubai initially; a team was sent to Singapore to supervise final construction stages.</p>
-
-<p>Quote (Maj-Gen Al Merri): "We always search for the best technology to serve our police work for a safer and smarter city. We seek to augment operations with the help of technology such as robots."</p>
-
-<p>Context: This announcement followed Dubai's earlier reveal of flying taxis and came ahead of plans for the world's first operational VToL (flying taxi) trial in 2020 in partnership with Uber for Expo 2020.</p>`
-  },
-  {
-    id: '16',
-    slug: 'uae-is-among-top-destinations-for-direct-foreign-investments-fdi',
-    title: "UAE is Among Top Destinations for Direct Foreign Investments (FDI)",
-    category: "Strategic Growth",
-    date: "June 12, 2017",
-    readTime: "3 min read",
-    image: "/blogs/blog-16.webp",
-    excerpt: "The UAE remains the top destination for global capital, with FDI inflows growing 2.2% in 2016 to reach $9 billion..",
-    author: "Dr. Usman Zafar",
-    tags: ["Strategic Growth", "LinkedIn", "Usman Zafar"],
-    link: "https://www.linkedin.com/pulse/uae-among-top-destinations-direct-foreign-investments-dr-usman-zafar/",
-    content: `<p class="lead">The UAE remains the top destination for global capital, with FDI inflows growing 2.2% in 2016 to reach $9 billion.</p>
-
-<p>Key Statistics from UNCTAD World Investment Report 2017:<br/>- UAE ranked 12th globally as top FDI recipient<br/>- UAE outperformed many major economies<br/>- Global FDI flows dropped 2% to $1.75 trillion overall; developing countries saw a 14% decline<br/>- UAE cumulative FDI reached $117.9 billion by end of 2016 (up from $109B in 2015 — 8.2% growth)<br/>- UAE accounted for 16.9% of total FDI to Western Asian nations<br/>- UAE claimed 26.5% of total FDI to GCC<br/>- Within West Asia: UAE was second top FDI recipient, accounting for 32.3% of total FDIs ($27.8B)<br/>- Within GCC: UAE topped the list, claiming 50.2% of total GCC FDI ($17.9B)</p>
-
-<p>Growth Drivers (per UAE Minister of Economy Sultan bin Saeed Al Mansouri):<br/>- Renewable energy sector investments<br/>- Retail industry expansion<br/>- Mega projects in transformational and heavy industries (aluminum, petrochemicals)<br/>- Tourism and aviation sector growth</p>
-
-<p>Outlook: UAE expected to attract more FDI over coming 5 years driven by UAE Vision 2021 alignment across all federal and local sectors.</p>`
-  },
-  {
-    id: '17',
-    slug: 'dubai-s-ruler-launches-new-cyber-security-strategy',
-    title: "Dubai's Ruler Launches New Cyber Security Strategy",
-    category: "Artificial Intelligence",
-    date: "June 1, 2017",
-    readTime: "3 min read",
-    image: "/blogs/blog-17.webp",
-    excerpt: "UAE Vice President and Prime Minister Sheikh Mohammed bin Rashid Al Maktoum launched a new Dubai Cyber Security Strategy at the opening of the Dubai Electronic Security Centre..",
-    author: "Dr. Usman Zafar",
-    tags: ["Artificial Intelligence", "LinkedIn", "Usman Zafar"],
-    link: "https://www.linkedin.com/pulse/dubais-ruler-launches-new-cyber-security-strategy-dr-usman-zafar/",
-    content: `<p class="lead">UAE Vice President and Prime Minister Sheikh Mohammed bin Rashid Al Maktoum launched a new Dubai Cyber Security Strategy at the opening of the Dubai Electronic Security Centre.</p>
-
-<p>Strategy Goal: Make Dubai "the safest city in the world — digitally."</p>
-
-<h3>Five Main Domains of the Dubai Cyber Security Strategy:</h3>
-
-<ul><li>Cyber Smart Nation — Raise public awareness on cybersecurity; develop skills in government, private sector, and among individuals.</li></ul>
-
-<ul><li>Innovation — Scientific research in electronic security; establish a free, fair, and secure cyberspace.</li></ul>
-
-<ul><li>Cyber Security — Establish controls to protect confidentiality, credibility, availability, and privacy of data.</li></ul>
-
-<ul><li>Cyber Resilience — Maintain flexibility of cyberspace; ensure IT system continuity during cyberattacks; platform for information sharing and incident management.</li></ul>
-
-<ul><li>National and International Collaboration — Build local and global partnerships to confront threats across public and private sectors.</li></ul>
-
-<p>Context: GCC cyber security market estimated to expand to $10.41 billion by end of 2022. Cyber security has become a major strategic focus across the GCC region.</p>
-
-<p>Quote (Sheikh Mohammed): "With the launch of the Dubai Cyber Security Strategy, we are adding a new achievement to the list of the government's many accomplishments. We want to harness technology to create a new reality in Dubai and a different life, a new model of development."</p>`
-  },
-  {
     id: '18',
     slug: 'integrated-digital-healthcare-systems-ltd-uk-partners-with-duc-international-consulting-to-expand-market-reach-to-the-mena-region',
     title: "Integrated Digital Healthcare Systems LTD UK Partners with DUC International Consulting to Expand Market Reach to the MENA Region",
@@ -1037,106 +883,9 @@ Opportunities: Sovereign cloud solutions, data localization for trust, investmen
 
 <p>Contact: Dr. Usman Zafar, Founder & CEO, DUC International Consulting — usman@duconsulting.com</p>`
   },
-  {
-    id: '20',
-    slug: 'uae-government-places-weight-behind-mobile-payments',
-    title: "UAE Government Places Weight Behind Mobile Payments",
-    category: "Business Strategy",
-    date: "September 3, 2016",
-    readTime: "3 min read",
-    image: "/blogs/blog-20.webp",
-    excerpt: "The UAE government signed an MoU with 16 of the largest banks in the UAE to collaborate on developing a unified mobile wallet platform (mWallet)..",
-    author: "Dr. Usman Zafar",
-    tags: ["Business Strategy", "LinkedIn", "Usman Zafar"],
-    link: "https://www.linkedin.com/pulse/uae-government-places-weight-behind-mobile-payments-dr-usman-zafar/",
-    content: `<p class="lead">The UAE government signed an MoU with 16 of the largest banks in the UAE to collaborate on developing a unified mobile wallet platform (mWallet).</p>
-
-<h3>Key Facts:
-- MoU announced by the UAE Banks Federation (UBF)
-- mWallet initiative first announced in 2014
-- Goal: Replace cash payments without compromising security
-- Platform usable by locals and tourists; no mandatory account with participating banks</h3>
-
-<p>Quote (UBF Chairman Abdul Aziz Al Ghurair): "An important milestone" for mobile payments; "a vital patch towards a future cashless payments and cash-free environment in the UAE."</p>
-
-<h3>Role in Smart Government: The mWallet is an "essential and integral building block of the Smart Government initiative."</h3>
-
-<h3>Market Context:
-- 76%+ of UAE transactions in 2015 were made in cash (Euromonitor International)
-- Cash transactions expected to decline 1.6% in 2016
-- Card payments forecast to increase 14% in 2016
-- Cash transactions projected to decline at -3% CAGR from 2016–2021
-- etisalat also launched its own mobile wallet ("etisalat wallet") for utility bills and purchases</h3>
-
-<p>Analyst Forecast (Euromonitor's Rabia Yasmeen): "Considering the latest MoU signed between 16 banks and UAE Banks Federation, this rate [cash decline] could decline even further."</p>`
-  },
 ];
 
 export const INSIGHTS_DATA = BLOGS_DATA;
 export const ARTICLES = BLOGS_DATA;
 
-const VIDEO_IDS = ["Icl-feRnpFo", "BqjHvAlhaO8", "lzPhQGcIeBU", "gUlEvNKHy9E", "Va8Z5oZwsjU", "K3Nu_dgC6EY"];
-
-const TOPICS = [
-  { title: "Cognitive Cities & 3D Infrastructure Planning", category: "Smart Cities", desc: "How future cities are transitioning to cognitive models, utilizing 3D infrastructure data, and deploying smart microgrids." },
-  { title: "The Sovereign Ledger: Why GovTech Needs Blockchain", category: "AI & Emerging Technologies", desc: "Exploring the critical integration of decentralized ledgers and automated execution layers in national GovTech infrastructure." },
-  { title: "Digital Sovereignty in the Age of Splinternets", category: "Technology & Digital Transformation", desc: "How modern nations protect their citizen data, establish data residency, and maintain trade connectivity in a fragmented web." },
-  { title: "Navigating the 2026 Automation Wave & Skills Crisis", category: "Innovation & Future Trends", desc: "A practical guide for corporate executives and municipal planners to prepare the workforce for generative AI automation." },
-  { title: "AI-Powered Microgrids & Smart Energy Governance", category: "Smart Cities", desc: "Optimizing municipal energy distribution, safety grids, and resource resilience using edge compute neural networks." },
-  { title: "The Death of Westphalian Diplomacy & Machine Bargaining", category: "Leadership, Education & Insights", desc: "How multi-agent AI networks simulate legal trade-offs and negotiate digital trade accords at machine speed." },
-  { title: "Alibaba's City Brain: Architecting Urban Neural Hubs", category: "Smart Cities", desc: "An inside look at urban computing engine architectures, edge computing nodes, and municipal decision-intelligence platforms." },
-  { title: "Machine-to-Machine Payments in Autonomous Supply Chains", category: "AI & Emerging Technologies", desc: "Securing financial handshakes, logistics routing, and automated clearance between competing AI nodes via smart contracts." },
-  { title: "Regulatory Sandboxes: Tech Policy for Small Nations", category: "Innovation & Future Trends", desc: "How smaller economies and microstates leverage agile policies, sandboxes, and venture networks to outpace legacy giants." },
-  { title: "Building a Multi-Pillar National AI Framework", category: "AI & Emerging Technologies", desc: "Key strategies for digital ministries focusing on talent pipelines, ethics boards, and high-speed data compute centers." },
-  { title: "Sovereign Digital Identity & Passport-Free Borders", category: "Technology & Digital Transformation", desc: "Transitioning physical immigration and customs processes to biometrically-linked decentralized credential frameworks." }
-];
-
-const PREFIXES = ["Masterclass:", "Deep Dive:", "The Future of", "Understanding", "Navigating", "Insights on"];
-
-// Pre-fill the array programmatically
-const generateVideos = (): YouTubeVideo[] => {
-  const list: YouTubeVideo[] = [];
-  
-  // Create exactly 66 videos
-  for (let i = 0; i < 66; i++) {
-    const topic = TOPICS[i % TOPICS.length];
-    const prefix = PREFIXES[Math.floor(i / TOPICS.length) % PREFIXES.length];
-    const youtubeId = VIDEO_IDS[i % VIDEO_IDS.length];
-    
-    // Ensure the first item matches the exact title/description of the featured video
-    let title = `${prefix} ${topic.title}`;
-    let description = `${topic.desc} Discover the system-level strategy and implementation blueprints.`;
-    let category = topic.category;
-    let isFeatured = false;
-
-    if (i === 0) {
-      title = "How Agentic AI is Rewriting the Rules of Global Trade";
-      description = "An in-depth exploration of Cognitive Diplomacy and how autonomous AI agents are beginning to negotiate international digital trade accords at machine speed.";
-      category = "AI & Emerging Technologies";
-      isFeatured = true;
-    } else if (i === 1) {
-      title = "The Sisingeni Blueprint: Designing Cognitive Smart Cities";
-      description = "A comprehensive breakdown of Eswatini's cognitive city planning, smart microgrids, and masterclass of urban digital infrastructures.";
-      category = "Smart Cities";
-    }
-
-    // Set dates spanning backwards
-    const date = new Date();
-    date.setDate(date.getDate() - (i * 3)); // 3 days spacing
-    const dateString = date.toLocaleDateString('en-US', { month: 'short', day: '2-digit', year: 'numeric' });
-
-    list.push({
-      id: `v-${i + 1}`,
-      youtubeId,
-      title,
-      description,
-      category,
-      publishDate: dateString,
-      isFeatured
-    });
-  }
-  
-  return list;
-};
-
-export const YOUTUBE_VIDEOS_DATA = generateVideos();
+export const YOUTUBE_VIDEOS_DATA = YOUTUBE_VIDEOS;

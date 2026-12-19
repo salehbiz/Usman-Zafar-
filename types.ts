@@ -66,6 +66,7 @@ export interface BookContent {
   description: string;
   image: string;
   price: string;
+  amazonUrl: string;
   type: string;
   highlights: string[];
   audience: string[];
@@ -94,5 +95,6 @@ export interface YouTubeVideo {
   description: string;
   category: string;
   publishDate: string;
+  duration?: string;
   isFeatured?: boolean;
 }

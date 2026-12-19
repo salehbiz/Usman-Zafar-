@@ -10,21 +10,21 @@ const PublicationsSection: React.FC = () => {
       title: "Artificial Intelligence for SME Leaders",
       teaser: "A step-by-step guide for founders and managers to adopt AI and drive growth.",
       amazonLink: "https://www.amazon.com/SME-Leaders-Artificial-Intelligence-Customers-ebook/dp/B0FV1LXS1Z",
-      image: "/images/ai-sme-leaders.jpg",
+      image: "/images/ai-sme-leaders.webp",
       tag: "Ebook"
     },
     {
       title: "Digital Sovereignty",
       teaser: "A strategic guide to the global data wars and reclaiming control in an AI-driven world.",
       amazonLink: "https://www.amazon.com/Digital-Sovereignty-Silent-Control-Borderless-ebook/dp/B0G168HTCZ",
-      image: "/images/digital-sovereignty.jpg",
+      image: "/images/digital-sovereignty.webp",
       tag: "Featured"
     },
     {
       title: "Sentient Cities",
       teaser: "The Digital Twin Revolution: How virtual replicas are transforming urban planning, infrastructure, and the future of human settlement.",
       amazonLink: "https://www.amazon.com/dp/B0H8F8RG4B",
-      image: "/images/sentient-cities.jpg",
+      image: "/images/sentient-cities.webp",
       tag: "New Release"
     }
   ];

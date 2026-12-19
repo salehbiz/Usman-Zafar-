@@ -81,6 +81,7 @@ const Navbar: React.FC = () => {
           <NavLink to="/books" className={getNavLinkClass}>Books</NavLink>
           <NavLink to="/aria" className={getNavLinkClass}>Aria</NavLink>
           <NavLink to="/blogs" className={getNavLinkClass}>Insights</NavLink>
+          <NavLink to="/execution-brief" className={getNavLinkClass}>Newsletter</NavLink>
           <NavLink to="/media" className={getNavLinkClass}>Media</NavLink>
           
           <NavLink 

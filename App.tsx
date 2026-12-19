@@ -30,6 +30,7 @@ const Aria = lazy(() => import('./pages/Aria'));
 const LandingPage = lazy(() => import('./pages/LandingPage'));
 const EngagementsListing = lazy(() => import('./pages/EngagementsListing'));
 const EngagementDetail = lazy(() => import('./pages/EngagementDetail'));
+const ExecutionBrief = lazy(() => import('./pages/ExecutionBrief'));
 
 // Old links used hash URLs (e.g. /#/about). Send them to the real path.
 const HashRedirect = () => {
@@ -143,12 +144,14 @@ const App: React.FC = () => {
               <GenericPage 
                 title="Education & Qualifications" 
                 subtitle="Doctoral research, executive certifications, and continuous learning."
-                image="https://images.unsplash.com/photo-1523240795612-9a054b0db644?q=80&w=2670&auto=format&fit=crop"
+                image="https://images.unsplash.com/photo-1523240795612-9a054b0db644?q=75&w=1600&auto=format&fit=crop"
               />
             } />
 
             <Route path="/contact" element={<Contact />} />
             <Route path="/aria" element={<Aria />} />
+            <Route path="/execution-brief" element={<ExecutionBrief />} />
+            <Route path="/newsletter" element={<ExecutionBrief />} />
             {/* SEO landing pages: Board Advisory hub, markets and roles */}
             {LANDING_PAGES.map(p => (
               <React.Fragment key={p.path}><Route path={p.path} element={<LandingPage page={p} />} /></React.Fragment>
