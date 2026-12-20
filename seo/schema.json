@@ -9,10 +9,10 @@
       "image": "https://www.usmanzafar.com/images/hero/hero-studio-main.webp",
       "email": "mailto:advisor@usmanzafar.com",
       "jobTitle": "Board Advisor & CEO, World Business Hub",
-      "description": "Dubai-based board advisor, non-executive director and former UAE public sector CIO helping technology companies, investors and governments enter and scale across the GCC and MENA.",
+      "description": "Board advisor, non-executive director and former public sector CIO helping technology companies, investors and governments enter new markets and scale worldwide.",
       "worksFor": {"@id": "https://www.usmanzafar.com/#org"},
       "award": "Top 51 Global Influential Smart Cities Leaders (2019)",
-      "knowsAbout": ["Board Advisory","Non-Executive Director","GCC Market Entry","MENA Market Acceleration","Artificial Intelligence Strategy","Smart Cities","Digital Sovereignty","Public-Private Partnerships","Build-Operate-Transfer","Fundraising","Digital Transformation"],
+      "knowsAbout": ["Board Advisory","Non-Executive Director","International Market Entry","Global Market Acceleration","Artificial Intelligence Strategy","Smart Cities","Digital Sovereignty","Public-Private Partnerships","Build-Operate-Transfer","Fundraising","Digital Transformation"],
       "sameAs": [
         "https://www.linkedin.com/in/drusmanzafar",
         "https://www.slideshare.net/usmanzafar54966",
@@ -27,7 +27,7 @@
       "email": "advisor@usmanzafar.com",
       "founder": {"@id": "https://www.usmanzafar.com/#person"},
       "address": {"@type": "PostalAddress","streetAddress": "Office 1409, 14th Floor, Churchill Tower, Business Bay","addressLocality": "Dubai","addressCountry": "AE"},
-      "areaServed": ["AE","SA","QA","BH","KW","OM","Middle East","North Africa"],
+      "areaServed": "Worldwide",
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
         "name": "Market Acceleration & Board Advisory Packages",
