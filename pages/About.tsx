@@ -419,7 +419,7 @@ const About: React.FC = () => {
                  <div className="absolute top-10 right-10 -z-10 w-full h-full bg-[#124442]/5 rounded-[32px] transform rotate-3"></div>
               </div>
               <div className="lg:col-span-7 lg:order-1 space-y-8 text-lg text-[#124442]/80 leading-[1.8] font-light">
-                 <p className="first-letter:text-5xl first-letter:font-semibold first-letter:text-[#124442] first-letter:mr-3 first-letter:float-left">
+                 <p>
                     Dr. Usman Zafar advises governments, boards, and high-growth enterprises on navigating policy, capital, and technology at scale. He operates at the intersection of regulatory frameworks and market reality, providing the strategic architecture for sustainable expansion.
                  </p>
                  <p>
