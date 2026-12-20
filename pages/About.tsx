@@ -508,7 +508,7 @@ const About: React.FC = () => {
                  <div className="lg:col-span-2 space-y-6">
                     <h3 className="text-2xl font-semibold text-[#C8F16B]">Executive Summary</h3>
                     <p className="text-[#F3F6F4]/80 text-lg leading-relaxed font-light">
-                       Dr. Usman Zafar is a Dubai-based board advisor, non-executive director and CEO of World Business Hub, with more than 25 years across government, industry and academia. A former Director of IT for the Ajman Government, he has delivered a US$200M+ portfolio of government and enterprise technology programmes in 20+ countries, secured more than AED 50 million in GCC public-sector contracts with ]init[ AG, and advised 90+ organisations on market entry, smart cities, PPP/BOT and AI. Since October 2026 he has served as Board Advisor in Meridian Ventures' Public Sector CIO Practice.
+                       Dr. Usman Zafar is a board advisor, non-executive director and CEO of World Business Hub who helps companies expand into new markets through C-Level Market Acceleration: direct access to government and enterprise decision-makers, an entry plan built for execution, and the partners and funding to scale without first building a local sales team. A former public sector CIO with more than 25 years across government, industry and academia, he has delivered a US$200M+ portfolio of government and enterprise technology programmes in 20+ countries, secured more than US$13 million in public-sector contracts with ]init[ AG, and advised 90+ organisations on market entry, smart cities, PPP/BOT and AI. Since October 2026 he has served as Board Advisor in Meridian Ventures' Public Sector CIO Practice.
                     </p>
                     <div className="flex flex-wrap gap-3 pt-2">
                        {["Smart Cities Strategy", "Capital Fundraising", "Digital Transformation"].map((tag, i) => (
@@ -558,7 +558,7 @@ const About: React.FC = () => {
                 </div>
                 
                 <p className="text-white/90 text-xl italic font-light leading-relaxed mb-8">
-                   "Dr.Usman Zafar is an oustanding person and expert. I have the privilige to work with him under my leadership. He never stops surprising me in every positive way with his knowledge and drive. He is a must to have in every team."
+                   "Dr. Usman Zafar is an outstanding person and expert. I have the privilege to work with him under my leadership. He never stops surprising me in every positive way with his knowledge and drive. He is a must to have in every team."
                 </p>
                 
                 <div className="flex flex-col items-center">
