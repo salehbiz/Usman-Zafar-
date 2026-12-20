@@ -33,7 +33,7 @@ export const LANDING_PAGES: LandingPageData[] = [
     path: '/board-advisory',
     eyebrow: 'Board Advisory Platform · GCC & MENA',
     h1: 'Board Advisory for Companies Scaling into the GCC & MENA',
-    intro: 'Dr. Usman Zafar sits on and advises the boards of technology companies, investment groups and government-linked organisations entering the Middle East. Through World Business Hub (WBH) in Dubai, he gives your board direct access to C-level decision makers, a market-entry plan your team can execute, and a senior representative on the ground — without building a regional sales team first.',
+    intro: 'Dr. Usman Zafar sits on and advises the boards of technology companies, investment groups and government-linked organisations expanding into new markets. He leads every engagement personally, giving your board direct access to C-level decision makers, a market-entry plan your team can execute, and a senior representative on the ground, without building a local sales team first.',
     seoTitle: 'Board Advisory Platform for GCC & MENA | Dr. Usman Zafar, Dubai',
     seoDescription: 'Board advisory, non-executive director and C-level market acceleration for companies entering the UAE, Saudi Arabia and the wider GCC. Four advisory packages, tailored to scope.',
     breadcrumb: 'Board Advisory',

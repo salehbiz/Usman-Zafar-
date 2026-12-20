@@ -61,7 +61,7 @@ const ServicesInteractive: React.FC = () => {
             </h2>
             
             <p className="text-[#F6F5EF]/70 text-base leading-relaxed font-light mb-12 max-w-sm">
-              Dr. Usman Zafar and his team at World Business Hub (WBH) provide premier Board Advisory and Market Acceleration Services, eliminating the need to recruit sales, marketing, or business development teams.
+              Dr. Usman Zafar personally leads every Board Advisory and Market Acceleration engagement, so you work with him directly, without recruiting sales, marketing or business development teams.
             </p>
 
             {/* Dynamic Description Box */}

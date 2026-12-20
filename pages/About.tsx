@@ -1,3 +1,4 @@
+import EngagementModel from '../components/EngagementModel';
 import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { 
@@ -459,6 +460,10 @@ const About: React.FC = () => {
            </div>
         </section>
 
+        <div className="px-6 md:px-12 max-w-[1400px] mx-auto mb-20 lg:mb-28">
+           <EngagementModel />
+        </div>
+
         {/* 4. GLOBAL WORK EXPERIENCE SECTION */}
         <section className="px-6 md:px-12 max-w-[1400px] mx-auto mb-24 lg:mb-32">
            
@@ -508,7 +513,7 @@ const About: React.FC = () => {
                  <div className="lg:col-span-2 space-y-6">
                     <h3 className="text-2xl font-semibold text-[#C8F16B]">Executive Summary</h3>
                     <p className="text-[#F3F6F4]/80 text-lg leading-relaxed font-light">
-                       <strong className="font-semibold">Dr. Usman Zafar</strong> is a board advisor, non-executive director and CEO of World Business Hub who helps companies expand into new markets through C-Level Market Acceleration: direct access to government and enterprise decision-makers, an entry plan built for execution, and the partners and funding to scale without first building a local sales team. A former public sector CIO with more than 25 years across government, industry and academia, he has delivered a US$200M+ portfolio of government and enterprise technology programmes in 20+ countries, secured more than US$13 million in public-sector contracts with ]init[ AG, and advised 90+ organisations on market entry, smart cities, PPP/BOT and AI. Since October 2026 he has served as Board Advisor in Meridian Ventures' Public Sector CIO Practice.
+                       <strong className="font-semibold">Dr. Usman Zafar</strong> is a board advisor, non-executive director and former public sector CIO who personally helps companies expand into new markets through C-Level Market Acceleration: direct access to government and enterprise decision-makers, an entry plan built for execution, and the partners and funding to scale without first building a local sales team. With more than 25 years across government, industry and academia, he has delivered a US$200M+ portfolio of government and enterprise technology programmes in 20+ countries, secured more than US$13 million in public-sector contracts with ]init[ AG, and advised 90+ organisations on market entry, smart cities, PPP/BOT and AI. Since October 2026 he has served as Board Advisor in Meridian Ventures' Public Sector CIO Practice. He is also CEO of World Business Hub (WBH), which delivers economic development programmes in smart cities, healthcare, infrastructure, green energy and youth development.
                     </p>
                     <div className="flex flex-wrap gap-3 pt-2">
                        {["Smart Cities Strategy", "Capital Fundraising", "Digital Transformation"].map((tag, i) => (

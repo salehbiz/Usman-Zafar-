@@ -151,7 +151,7 @@ export const SERVICE_CONTENT: Record<string, ServicePageContent> = {
     subtitle: 'Strategic guidance for board decisions and accelerated market entry.',
     sections: [
       {
-        content: "Dr. Usman Zafar and his team at World Business Hub (WBH) provide premier Board Advisory and Market Acceleration Services, eliminating the need to recruit sales, marketing, or business development teams. Leveraging over two decades of global leadership, Dr. Usman Zafar drives transformative growth for organizations in the MENA, Asia Pacific, and African markets. With a proven track record of securing over 90 global partnerships and leading more than 100 projects, we offer rapid market access by securing key strategic projects in both public and private sectors through strong C-level decision makers connections."
+        content: "Dr. Usman Zafar personally leads every Board Advisory and Market Acceleration engagement, eliminating the need to recruit sales, marketing, or business development teams. Drawing on over two decades of global leadership, he drives growth for organizations expanding into new markets worldwide. With a track record of securing over 90 global partnerships and leading more than 100 projects, he offers rapid market access by securing key strategic projects in both public and private sectors through direct connections with C-level decision makers."
       },
       {
         title: "Market Acceleration Services",
@@ -162,7 +162,7 @@ export const SERVICE_CONTENT: Record<string, ServicePageContent> = {
           "Smart City and Urban Development Expertise: Dr. Usman, as a Senior Advisor for multiple Smart Cities and a board member for numerous international companies, possesses unparalleled expertise in accelerating company market expansion across diverse global markets.",
           "Brand Positioning and Global Reach: Enhancing visibility through international conferences, awards, and media, as demonstrated by Dr. Zafar’s roles as a keynote speaker and Guest of Honor at events like the International Prime Awards and Smart Cities Summit.",
           "Key Performance Indicators (KPIs): For market acceleration services, Dr. Usman’s team delivers a detailed yearly business plan to the board, outlining quarterly revenue targets to ensure strategic alignment and measurable growth. Progress is tracked through bi-weekly sales reports, providing real-time insights into performance metrics. Regular board meetings further facilitate oversight, enabling data-driven decisions to optimize market entry and expansion outcomes.",
-          "Cost-Saving Market Expansion Solution: Dr. Usman Zafar and his expert team at World Business Hub enable low-cost market expansion in MENA, Asia Pacific, and Africa. By leveraging regional expertise and pre-built networks, they eliminate the need for in-house sales or marketing teams. This accelerates entry by up to 90% and cuts costs by 60%, ideal for SMEs and startups."
+          "Cost-Saving Market Expansion Solution: Dr. Usman Zafar enables low-cost expansion into new markets. Using his established networks of C-level decision makers, partners and investors, he eliminates the need for in-house sales or marketing teams. This accelerates entry by up to 90% and cuts costs by 60%, ideal for SMEs and startups."
         ]
       },
       {
