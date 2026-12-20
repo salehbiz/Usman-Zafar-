@@ -4,7 +4,7 @@ import { UserCheck, Building2 } from 'lucide-react';
 /** Explains who delivers what: personal board advisory vs. World Business Hub programmes. */
 const EngagementModel: React.FC<{ className?: string }> = ({ className = '' }) => (
   <section aria-labelledby="engagement-model" className={`rounded-[28px] bg-white/70 border border-[#124442]/10 p-8 md:p-10 ${className}`}>
-    <h2 id="engagement-model" className="text-xs font-bold uppercase tracking-[0.2em] text-[#124442]/60 mb-6">How engagements work</h2>
+    <h2 id="engagement-model" className="text-xs font-bold uppercase tracking-[0.2em] text-[#124442]/60 mb-6">Who you work with</h2>
     <div className="grid md:grid-cols-2 gap-8">
       <div className="flex gap-4">
         <div className="shrink-0 w-12 h-12 rounded-2xl bg-[#124442] text-[#C8F16B] flex items-center justify-center"><UserCheck size={22} /></div>
