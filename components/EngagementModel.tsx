@@ -9,18 +9,18 @@ const EngagementModel: React.FC<{ className?: string }> = ({ className = '' }) =
       <div className="flex gap-4">
         <div className="shrink-0 w-12 h-12 rounded-2xl bg-[#124442] text-[#C8F16B] flex items-center justify-center"><UserCheck size={22} /></div>
         <div>
-          <h3 className="text-lg font-bold text-[#124442]">Board advisory &amp; C-Level Market Acceleration</h3>
+          <h3 className="text-xl font-bold text-[#124442]">Board advisory: you get Dr. Zafar. Directly.</h3>
           <p className="mt-2 text-[#124442]/75 leading-relaxed">
-            Led personally by Dr. Usman Zafar. The strategy, board work and introductions to decision-makers come from him directly. You are never handed off to a team.
+            He leads the strategy, sits with your board and opens the doors himself. No hand-offs. No junior team.
           </p>
         </div>
       </div>
       <div className="flex gap-4">
         <div className="shrink-0 w-12 h-12 rounded-2xl bg-[#124442]/10 text-[#124442] flex items-center justify-center"><Building2 size={22} /></div>
         <div>
-          <h3 className="text-lg font-bold text-[#124442]">Economic development programmes</h3>
+          <h3 className="text-xl font-bold text-[#124442]">Economic development: delivered by WBH.</h3>
           <p className="mt-2 text-[#124442]/75 leading-relaxed">
-            Delivered through World Business Hub (WBH), the firm he leads as CEO, in smart cities, healthcare, infrastructure, green energy and youth development.
+            Smart cities, healthcare, infrastructure, green energy and youth development programmes, run by World Business Hub, the firm he leads as CEO.
           </p>
         </div>
       </div>
