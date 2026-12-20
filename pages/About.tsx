@@ -420,7 +420,7 @@ const About: React.FC = () => {
               </div>
               <div className="lg:col-span-7 lg:order-1 space-y-8 text-lg text-[#124442]/80 leading-[1.8] font-light">
                  <p>
-                    Dr. Usman Zafar advises governments, boards, and high-growth enterprises on navigating policy, capital, and technology at scale. He operates at the intersection of regulatory frameworks and market reality, providing the strategic architecture for sustainable expansion.
+                    <strong className="font-semibold text-[#124442]">Dr. Usman Zafar</strong> advises governments, boards, and high-growth enterprises on navigating policy, capital, and technology at scale. He operates at the intersection of regulatory frameworks and market reality, providing the strategic architecture for sustainable expansion.
                  </p>
                  <p>
                     With a strategic footprint across the Middle East, Asia Pacific, and Africa, his work bridges the critical gap between high-level vision and on-the-ground execution. Whether structuring national AI frameworks, guiding cross-border investment, or advising on digital sovereignty, Dr. Zafar partners with ministries and regulators to ensure that ambition translates into measurable economic impact.
@@ -452,7 +452,7 @@ const About: React.FC = () => {
                        <div className="w-14 h-14 rounded-2xl bg-[#124442]/5 flex items-center justify-center text-[#124442] group-hover/item:bg-[#124442] group-hover/item:text-[#C8F16B] transition-all duration-300 shadow-sm">
                           <item.icon size={26} strokeWidth={1.5} />
                        </div>
-                       <p className="text-[#124442] font-medium leading-snug pr-4 text-[17px]">{item.text}</p>
+                       <p className="text-[#124442] font-bold leading-snug pr-4 text-[17px]">{item.text}</p>
                     </div>
                  ))}
               </div>
@@ -508,7 +508,7 @@ const About: React.FC = () => {
                  <div className="lg:col-span-2 space-y-6">
                     <h3 className="text-2xl font-semibold text-[#C8F16B]">Executive Summary</h3>
                     <p className="text-[#F3F6F4]/80 text-lg leading-relaxed font-light">
-                       Dr. Usman Zafar is a board advisor, non-executive director and CEO of World Business Hub who helps companies expand into new markets through C-Level Market Acceleration: direct access to government and enterprise decision-makers, an entry plan built for execution, and the partners and funding to scale without first building a local sales team. A former public sector CIO with more than 25 years across government, industry and academia, he has delivered a US$200M+ portfolio of government and enterprise technology programmes in 20+ countries, secured more than US$13 million in public-sector contracts with ]init[ AG, and advised 90+ organisations on market entry, smart cities, PPP/BOT and AI. Since October 2026 he has served as Board Advisor in Meridian Ventures' Public Sector CIO Practice.
+                       <strong className="font-semibold">Dr. Usman Zafar</strong> is a board advisor, non-executive director and CEO of World Business Hub who helps companies expand into new markets through C-Level Market Acceleration: direct access to government and enterprise decision-makers, an entry plan built for execution, and the partners and funding to scale without first building a local sales team. A former public sector CIO with more than 25 years across government, industry and academia, he has delivered a US$200M+ portfolio of government and enterprise technology programmes in 20+ countries, secured more than US$13 million in public-sector contracts with ]init[ AG, and advised 90+ organisations on market entry, smart cities, PPP/BOT and AI. Since October 2026 he has served as Board Advisor in Meridian Ventures' Public Sector CIO Practice.
                     </p>
                     <div className="flex flex-wrap gap-3 pt-2">
                        {["Smart Cities Strategy", "Capital Fundraising", "Digital Transformation"].map((tag, i) => (
