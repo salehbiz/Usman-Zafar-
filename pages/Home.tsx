@@ -1,6 +1,7 @@
 import React from 'react';
 import Hero from '../components/Hero';
 import AuthorityBar from '../components/AuthorityBar';
+import LogoBar from '../components/LogoBar';
 import AriaIntro from '../components/AriaIntro';
 import AboutSection from '../components/AboutSection';
 import ServicesInteractive from '../components/ServicesInteractive';
@@ -17,6 +18,7 @@ const Home: React.FC = () => {
     <div className="bg-[#F6F5EF] min-h-screen">
       <Hero />
       <AuthorityBar />
+      <LogoBar />
       <AboutSection />
       
       {/* Shared Dark Background for Services & Aria Intro */}

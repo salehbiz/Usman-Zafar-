@@ -15,7 +15,7 @@ const FEATURES = [
   {
     icon: <Globe />,
     title: "Global Market Access",
-    desc: "Networks spanning MENA, APAC, and the West."
+    desc: "Networks spanning the Middle East, Asia Pacific, Africa, Europe and North America."
   },
   {
     icon: <Zap />,

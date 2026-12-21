@@ -1,5 +1,6 @@
 import React, { useEffect } from 'react';
 import { Clock, Zap, ShieldCheck, ArrowRight, Lock, CheckCircle2 } from 'lucide-react';
+import EnquiryForm from '../components/EnquiryForm';
 
 const Contact: React.FC = () => {
   useEffect(() => {
@@ -28,7 +29,7 @@ const Contact: React.FC = () => {
            Ready to Transform <br/> Your Business?
         </h1>
         <p className="text-xl text-[#124442]/70 max-w-2xl mx-auto mb-16 font-light animate-slide-up-fade" style={{ animationDelay: '0.1s' }}>
-           Schedule a strategy call to discuss how we can help you achieve your goals and unlock your full potential.
+           Book a 30-minute strategic call with Dr. Usman Zafar to discuss your market entry, board or growth plans.
         </p>
 
         {/* Feature Cards - Dark Mode */}
@@ -89,6 +90,7 @@ const Contact: React.FC = () => {
            </div>
         </div>
 
+        <EnquiryForm />
       </div>
     </div>
   );

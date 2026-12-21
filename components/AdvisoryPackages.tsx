@@ -14,7 +14,7 @@ const ADVISORY_PACKAGES: Package[] = [
   {
     title: "Essential Market Entry",
     price: "Fee on request",
-    description: "Light-touch support for new MENA entrants",
+    description: "Light-touch support for companies entering a new market",
     bullets: [
       "12-month basic market entry plan",
       "5 key account introductions/month",
@@ -50,7 +50,7 @@ const ADVISORY_PACKAGES: Package[] = [
   {
     title: "Enterprise Board Advisory",
     price: "Fee on request",
-    description: "Full-spectrum MENA acceleration & ecosystem building",
+    description: "Full-spectrum market acceleration & ecosystem building",
     bullets: [
       "Full 12-month strategic plan",
       "5–7 meetings per week",
@@ -113,10 +113,10 @@ const AdvisoryPackages: React.FC = () => {
               <span className="text-[#C8F16B] font-bold text-xs uppercase tracking-[0.2em] whitespace-nowrap">Advisory Packages</span>
             </div>
             <h2 className="text-3xl md:text-5xl font-semibold text-white tracking-tight leading-[1.1] mb-4">
-              Market Acceleration & Board Advisory in MENA
+              Market Acceleration & Board Advisory
             </h2>
             <p className="text-[#E6ECEA] text-lg font-light tracking-wide max-w-2xl opacity-90">
-              Unlock rapid, high-impact growth across the Middle East & North Africa with structured advisory packages.
+              Unlock rapid, high-impact growth in new markets with structured advisory packages, led personally by Dr. Usman Zafar.
             </p>
           </div>
         </div>

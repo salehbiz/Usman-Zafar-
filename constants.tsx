@@ -627,43 +627,6 @@ Opportunities: Sovereign cloud solutions, data localisation for trust, investmen
 - Give back to the community through educational and social initiatives</h3>`
   },
   {
-    id: '8',
-    slug: 'ai-and-gdpr-a-guide-for-linkedin-users',
-    title: "AI and GDPR: A Guide for LinkedIn Users",
-    category: "Artificial Intelligence",
-    date: "September 14, 2023",
-    readTime: "3 min read",
-    image: "/blogs/blog-8.webp",
-    excerpt: "AI is rapidly transforming LinkedIn through features like job recommendations, personalized news feeds, and automated messaging — but it also raises important privacy concerns.",
-    author: "Dr. Usman Zafar",
-    tags: ["Artificial Intelligence", "LinkedIn", "Usman Zafar"],
-    link: "https://www.linkedin.com/pulse/ai-gdpr-guide-linkedin-users-dr-usman-zafar/",
-    content: `<p class="lead">AI is rapidly transforming LinkedIn through features like job recommendations, personalized news feeds, and automated messaging — but it also raises important privacy concerns.</p>
-
-<p>GDPR Overview: In effect since May 25, 2018, the GDPR applies to any organisation processing personal data of EU residents, regardless of the organisation's location.</p>
-
-<h3>GDPR Requirements Relevant to AI:
-- Obtain consent before collecting or processing personal data
-- Provide individuals access to their data and right to erasure
-- Implement technical and organisational measures to protect data
-- Conduct Data Protection Impact Assessments (DPIAs) for high-risk AI activities</h3>
-
-<h3>Privacy Risks of AI:
-1. Discrimination — Biased training data can lead to discriminatory outcomes (e.g., hiring algorithms)
-2. Transparency — Complex AI systems make it hard to understand decision-making
-3. Surveillance — Mass collection of online activity, location, and social interaction data</h3>
-
-<h3>How LinkedIn Users Can Protect Their Privacy:
-- Review and update privacy settings regularly
-- Avoid sharing sensitive personal information (home address, phone number)
-- Be aware of privacy risks when interacting with AI-powered features</h3>
-
-<h3>What LinkedIn Is Doing:
-- GDPR implementation and compliance
-- Heavy investment in privacy and security themes
-- User education resources on data privacy</h3>`
-  },
-  {
     id: '10',
     slug: 'the-ai-revolution-in-healthcare-a-glimpse-into-the-future',
     title: "The AI Revolution in Healthcare: A Glimpse into the Future",
@@ -698,46 +661,6 @@ Opportunities: Sovereign cloud solutions, data localisation for trust, investmen
 <p>AI and Innovation: IBM Watson + Memorial Sloan Kettering Cancer Center — analysed millions of pages of medical literature to identify personalized cancer treatment options.</p>
 
 <p>Implementation Challenges: Data privacy/security, regulatory hurdles, workforce training. Solution: collaboration across healthcare providers, tech companies, regulators, and patient advocates.</p>`
-  },
-  {
-    id: '11',
-    slug: 'the-future-is-green-top-5-sustainable-cities-of-2023',
-    title: "The Future is Green: Top 5 Sustainable Cities of 2023",
-    category: "Artificial Intelligence",
-    date: "August 8, 2023",
-    readTime: "3 min read",
-    image: "/blogs/blog-11.webp",
-    excerpt: "Sustainable cities prioritise citizen well-being while minimising environmental impact through renewable energy, public transportation, waste management, and green spaces.",
-    author: "Dr. Usman Zafar",
-    tags: ["Artificial Intelligence", "LinkedIn", "Usman Zafar"],
-    link: "https://www.linkedin.com/pulse/future-green-top-5-sustainable-cities-2023-dr-usman-zafar/",
-    content: `<p class="lead">Sustainable cities prioritise citizen well-being while minimising environmental impact through renewable energy, public transportation, waste management, and green spaces.</p>
-
-<h3>Criteria for Sustainable Cities:
-- Renewable energy (solar, wind, hydro)
-- Efficient public transportation systems
-- Effective waste management (recycling, composting)
-- Green spaces (parks, gardens, urban forests)</h3>
-
-<h3>Stockholm, Sweden:
-- Goal: Fossil fuel-free by 2040
-- Investments in wind and solar power
-- Extensive public transit (buses, trains, trams, electric buses)
-- 760+ km of bike paths</h3>
-
-<h3>Copenhagen, Denmark:
-- 62% of residents cycle to work or school daily
-- Goal: Carbon neutral by 2025
-- District heating system using waste heat from power plants
-- 50%+ of all waste recycled</h3>
-
-<h3>Vancouver, Canada:
-- Energy-efficient buildings and electric vehicle promotion
-- Goal: 100% renewable energy by 2050
-- Extensive bike lanes and pedestrian paths
-- One of North America's most efficient public transit systems</h3>
-
-<p>Conclusion: Sustainable cities are models for the future. Stockholm, Copenhagen, and Vancouver demonstrate what's possible. Global cooperation and local action are both essential to expand these models worldwide.</p>`
   },
   {
     id: '12',
@@ -788,36 +711,6 @@ Opportunities: Sovereign cloud solutions, data localisation for trust, investmen
 <p>About Dr. Usman Zafar: UAE-based Business Management and Technology Executive with a successful track record in building and transforming result-oriented organisations. Specialised in Investment and Technology Management; held Executive-level positions in major Blue-Chip and Fortune 500 Technology Corporations. Trusted advisor to governments and private enterprises in UK, Europe, Canada, and the US.</p>
 
 <p>About WEBWORXTECH: Leading web and mobile app development company comprising 50+ tech professionals. Services include web design/development, mobile app development, eCommerce development, and Shopify store development. Vision: to become a one-stop-shop for IT solutions providing excellence in design, delivery, and user experience.</p>`
-  },
-  {
-    id: '14',
-    slug: 'smart-city-anatomy-from-empires-to-century-cities-infographic',
-    title: "Smart City Anatomy from Empires to Century Cities [Infographic]",
-    category: "Smart Cities",
-    date: "March 1, 2018",
-    readTime: "3 min read",
-    image: "/blogs/blog-14.webp",
-    excerpt: "Urbanization is driving the Smart City movement.",
-    author: "Dr. Usman Zafar",
-    tags: ["Smart Cities", "LinkedIn", "Usman Zafar"],
-    link: "https://www.linkedin.com/pulse/smart-city-anatomy-from-empires-century-cities-infogaphic-zafar/",
-    content: `<p class="lead">Urbanization is driving the Smart City movement. Key data points:
-- 1800: Only 3% of world population lived in cities
-- 1950: 29% in urban areas
-- 2008: First time 50% of world population in urban areas
-- 2040 Projection: 65%+ will live in cities</p>
-
-<p>Quote: "The 19th century was the century of empires, the 20th century was a century of nation states and the 21st century will be the century of cities." — Former Denver Mayor W. Webb</p>
-
-<p>Urbanization Facts:<br/>- 1.3 million people move into cities every week globally<br/>- 21 megacities (10M+ population) today; Tokyo leads with 35M+<br/>- By 2025: 29 megacities expected; China alone will have 221 cities with 1M+ population<br/>- 60% of global GDP is produced in top urban areas (growing to 80%)<br/>- 60-80% of annual energy needs are wasted in cities; lighting = 19% of world electricity consumption</p>
-
-<p>Smart City Anatomy is driven by: SENSORS + NETWORKS + ENGAGEMENT = Real-time Urban Informatics</p>
-
-<p>With low power sensors, wireless networks, and web/mobile apps, smart cities aim to achieve:<br/>- Better environment<br/>- More safety<br/>- Smart transportation<br/>- Smarter utilities<br/>- Smarter utilities<br/>- Smarter buildings</p>
-
-<p>Key pioneers mentioned: dontflush.me, Geiger Maps JP, Streetline, IBM, Nest.</p>
-
-<p>Cisco estimates smart city technology can save close to 30% of energy. IoT is the future of smart cities — already emerging in infrastructure, logistics, transportation, and information sensors.</p>`
   },
 ];
 

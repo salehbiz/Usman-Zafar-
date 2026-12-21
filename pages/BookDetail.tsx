@@ -127,7 +127,7 @@ const BookDetail: React.FC<{ NotFound?: React.FC }> = ({ NotFound }) => {
                   
                   {/* Image Cover (Desktop) */}
                   <div className="h-[300px] w-full relative overflow-hidden hidden lg:block">
-                     <img src={book.image} alt={book.title} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
+                     <img src={book.image} alt={book.title} className="w-full h-full object-contain group-hover:scale-105 transition-transform duration-700" />
                      <div className="absolute inset-0 bg-gradient-to-t from-[#124442] to-transparent"></div>
                   </div>
 
