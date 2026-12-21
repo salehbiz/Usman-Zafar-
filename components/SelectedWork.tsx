@@ -33,7 +33,7 @@ const SelectedWork: React.FC = () => {
           {/* Right: Description & CTA */}
           <div className="max-w-md flex flex-col items-start lg:items-end text-left lg:text-right">
              <p className="text-[#124442]/70 text-lg leading-relaxed font-light mb-8">
-                Real-world advisory outcomes across government, enterprise, and emerging technologies. Explore selected engagements, initiatives, and strategic programs.
+                Real-world advisory outcomes across government, enterprise, and emerging technologies. Explore selected engagements, initiatives, and strategic programmes.
              </p>
              <Link 
                 to={'/board-engagements'}

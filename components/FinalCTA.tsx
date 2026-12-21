@@ -57,7 +57,7 @@ const FinalCTA: React.FC = () => {
             <div className="flex flex-wrap justify-center items-center gap-y-4 gap-x-6 md:gap-x-10 mb-14 text-[#F3F6F4]/50 text-xs md:text-sm font-medium uppercase tracking-widest">
                 <div className="flex items-center gap-2">
                     <ShieldCheck size={16} className="text-[#C8F16B]" />
-                    <span>20+ Years Experience</span>
+                    <span>25+ Years Experience</span>
                 </div>
                 <div className="hidden md:block w-1 h-1 bg-[#C8F16B]/30 rounded-full"></div>
                 <div className="flex items-center gap-2">

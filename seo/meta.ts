@@ -19,8 +19,8 @@ export interface Seo {
 type Entry = { title: string; description: string; canonical?: string };
 
 const STATIC: Record<string, Entry> = {
-  '/': { title: 'Dr. Usman Zafar | Board Advisor & Global Market Acceleration', description: 'Board advisor and non-executive director helping technology companies, investors and governments enter new markets and scale. 20+ years, US$200M+ programmes delivered.' },
-  '/about': { title: 'About Dr. Usman Zafar | Board Advisor, Former Public Sector CIO', description: '20+ years leading market expansion, AI and digital transformation across the Middle East, Europe, Africa and Asia-Pacific. CEO of World Business Hub, author of three books, Top 51 Global Smart Cities Leader.' },
+  '/': { title: 'Dr. Usman Zafar | Board Advisor & Global Market Acceleration', description: 'Board advisor and non-executive director helping technology companies, investors and governments enter new markets and scale. 25+ years, US$200M+ programmes delivered.' },
+  '/about': { title: 'About Dr. Usman Zafar | Board Advisor, Former Public Sector CIO', description: '25+ years leading market expansion, AI and digital transformation across the Middle East, Europe, Africa and Asia-Pacific. CEO of World Business Hub, author of three books, Top 51 Global Smart Cities Leader.' },
   '/services': { title: 'Board Advisory, AI & Smart City Services | Dr. Usman Zafar', description: 'Board advisory and market acceleration, AI advisory, smart cities strategy, fundraising and keynote speaking for companies and governments worldwide.' },
   '/solutions': { title: 'Global Market Acceleration Solutions | Dr. Usman Zafar', description: 'Execution-led solutions that give you C-level access, market entry plans and investor introductions in new markets, without building a local sales team first.' },
   '/essential-market-entry': { title: 'Essential Market Entry | MENA Market Entry Advisory', description: 'Light-touch MENA market entry support: 12-month entry plan, 5 key account introductions per month, investor mapping and monthly progress reporting.' },

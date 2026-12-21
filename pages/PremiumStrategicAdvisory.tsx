@@ -16,7 +16,7 @@ const content = {
       title: 'Scope of Services',
       bullets: [
         'Full 12-month plan + quarterly reviews',
-        'Revenue forecasting & localization strategy',
+        'Revenue forecasting & localisation strategy',
         '12–15 key introductions per month',
         'Direct C-level & government networking',
         'Channel partner development',

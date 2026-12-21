@@ -88,7 +88,7 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     clientType: 'State-Owned Enterprise',
     location: 'GCC',
     year: '2020 - 2021',
-    challenge: 'A traditional energy giant needed to digitize its supply chain and predictive maintenance workflows to remain competitive amidst falling oil prices.',
+    challenge: 'A traditional energy giant needed to digitise its supply chain and predictive maintenance workflows to remain competitive amidst falling oil prices.',
     solution: 'We deployed an agile transformation office within the enterprise, selecting and integrating best-in-class predictive maintenance AI tools while upskilling 500+ engineers.',
     impact: [
       '30% reduction in unplanned downtime',
@@ -125,19 +125,19 @@ export const SERVICES: ServiceItem[] = [
   },
   {
     title: 'Academic Advisory & Accreditation',
-    description: 'Educational program development and institutional accreditation support services.',
+    description: 'Educational programme development and institutional accreditation support services.',
     icon: <Building2 className="w-6 h-6" />,
     path: '/pages/academic-advisory-accreditation'
   },
   {
-    title: 'Fund Raising Services',
+    title: 'Fundraising Services',
     description: 'Strategic fundraising support and investor relations for growth-stage companies.',
     icon: <LineChart className="w-6 h-6" />,
     path: '/pages/fund-raising-services'
   },
   {
     title: 'Executive Training & Coaching',
-    description: 'Leadership development and executive coaching programs for senior management teams.',
+    description: 'Leadership development and executive coaching programmes for senior management teams.',
     icon: <TrendingUp className="w-6 h-6" />,
     path: '/pages/executive-training-coaching'
   }
@@ -151,7 +151,7 @@ export const SERVICE_CONTENT: Record<string, ServicePageContent> = {
     subtitle: 'Strategic guidance for board decisions and accelerated market entry.',
     sections: [
       {
-        content: "Dr. Usman Zafar personally leads every Board Advisory and Market Acceleration engagement, eliminating the need to recruit sales, marketing, or business development teams. Drawing on over two decades of global leadership, he drives growth for organizations expanding into new markets worldwide. With a track record of securing over 90 global partnerships and leading more than 100 projects, he offers rapid market access by securing key strategic projects in both public and private sectors through direct connections with C-level decision makers."
+        content: "Dr. Usman Zafar personally leads every Board Advisory and Market Acceleration engagement, eliminating the need to recruit sales, marketing, or business development teams. Drawing on more than 25 years of global leadership, he drives growth for organisations expanding into new markets worldwide. With a track record of securing over 90 global partnerships and leading more than 100 projects, he offers rapid market access by securing key strategic projects in both public and private sectors through direct connections with C-level decision makers."
       },
       {
         title: "Market Acceleration Services",
@@ -160,18 +160,18 @@ export const SERVICE_CONTENT: Record<string, ServicePageContent> = {
           "Market Entry Strategies: Tailored roadmaps for navigating emerging markets, including the Middle East, North Africa, and Asia Pacific, with a focus on regulatory compliance and cultural nuances.",
           "Strategic Alliances and Investments: Securing high-value partnerships and funding through public-private partnerships (PPPs) and build-operate-transfer (BOT) models, as evidenced by Dr. Zafar’s work with World Business Hub.",
           "Smart City and Urban Development Expertise: Dr. Usman, as a Senior Advisor for multiple Smart Cities and a board member for numerous international companies, possesses unparalleled expertise in accelerating company market expansion across diverse global markets.",
-          "Brand Positioning and Global Reach: Enhancing visibility through international conferences, awards, and media, as demonstrated by Dr. Zafar’s roles as a keynote speaker and Guest of Honor at events like the International Prime Awards and Smart Cities Summit.",
-          "Key Performance Indicators (KPIs): For market acceleration services, Dr. Usman’s team delivers a detailed yearly business plan to the board, outlining quarterly revenue targets to ensure strategic alignment and measurable growth. Progress is tracked through bi-weekly sales reports, providing real-time insights into performance metrics. Regular board meetings further facilitate oversight, enabling data-driven decisions to optimize market entry and expansion outcomes.",
+          "Brand Positioning and Global Reach: Enhancing visibility through international conferences, awards, and media, as demonstrated by Dr. Zafar’s roles as a keynote speaker and Guest of Honour at events like the International Prime Awards and Smart Cities Summit.",
+          "Key Performance Indicators (KPIs): For market acceleration services, Dr. Usman’s team delivers a detailed yearly business plan to the board, outlining quarterly revenue targets to ensure strategic alignment and measurable growth. Progress is tracked through bi-weekly sales reports, providing real-time insights into performance metrics. Regular board meetings further facilitate oversight, enabling data-driven decisions to optimise market entry and expansion outcomes.",
           "Cost-Saving Market Expansion Solution: Dr. Usman Zafar enables low-cost expansion into new markets. Using his established networks of C-level decision makers, partners and investors, he eliminates the need for in-house sales or marketing teams. This accelerates entry by up to 90% and cuts costs by 60%, ideal for SMEs and startups."
         ]
       },
       {
         title: "Board Advisory Services",
         bullets: [
-          "Strategic Planning and Governance: Developing robust strategies to align with organizational goals, ensuring operational effectiveness and compliance with regulatory standards.",
+          "Strategic Planning and Governance: Developing robust strategies to align with organisational goals, ensuring operational effectiveness and compliance with regulatory standards.",
           "Industry Engagement and Partnerships: Facilitating strategic alliances with public and private sectors to foster innovation and growth, as demonstrated by Dr. Zafar’s advisory roles with Higher Colleges of Technology, Ajman University, and Al Ain University.",
           "Technology Integration: Advising on the adoption of innovative technologies, such as blockchain and AI, to enhance stakeholder collaboration and drive digital transformation.",
-          "Research and Funding Strategies: Guiding organizations to secure funding from public and private sectors, optimizing research strategies to support long-term objectives.",
+          "Research and Funding Strategies: Guiding organisations to secure funding from public and private sectors, optimising research strategies to support long-term objectives.",
           "Talent Development: Providing insights on faculty and non-faculty recruitment, promotion, and evaluation to build high-performing teams."
         ],
         content: "Contact Dr. Usman Zafar for potential collaboration at advisor@usmanzafar.com."
@@ -194,7 +194,7 @@ export const SERVICE_CONTENT: Record<string, ServicePageContent> = {
             "Digital Twin Implementation: Overseeing the creation of digital replicas for real-time urban management and simulation.",
             "IoT & Infrastructure Architecture: Designing the connectivity layer that powers smart energy, water, and transport systems.",
             "Data Governance & Privacy Frameworks: Ensuring citizen data is handled with sovereignty, security, and ethical compliance.",
-            "Sustainable Urban Mobility: Planning integrated transport networks that prioritize efficiency and reduced carbon footprint.",
+            "Sustainable Urban Mobility: Planning integrated transport networks that prioritise efficiency and reduced carbon footprint.",
             "Public-Private Partnership (PPP) Structuring: Facilitating funding and operational models between government bodies and private tech providers."
           ]
         },
@@ -211,7 +211,7 @@ export const SERVICE_CONTENT: Record<string, ServicePageContent> = {
      sections: [
        {
          title: "Strategic AI Roadmapping",
-         content: "Moving beyond hype to tangible ROI. We help organizations identify high-impact AI use cases, assess readiness, and build a phased roadmap for adoption that aligns with business objectives."
+         content: "Moving beyond hype to tangible ROI. We help organisations identify high-impact AI use cases, assess readiness, and build a phased roadmap for adoption that aligns with business objectives."
        },
        {
          title: "Implementation & Technology",
@@ -225,7 +225,7 @@ export const SERVICE_CONTENT: Record<string, ServicePageContent> = {
        },
        {
          title: "Training & Up-skilling",
-         content: "Preparing your workforce for the AI era. We design training programs that upskill teams, fostering a culture of innovation and AI fluency across the organization. Contact Dr. Usman Zafar for potential collaboration at advisor@usmanzafar.com."
+         content: "Preparing your workforce for the AI era. We design training programmes that upskill teams, fostering a culture of innovation and AI fluency across the organisation. Contact Dr. Usman Zafar for potential collaboration at advisor@usmanzafar.com."
        }
      ]
   },
@@ -244,7 +244,7 @@ export const SERVICE_CONTENT: Record<string, ServicePageContent> = {
          bullets: [
            "The Future of Leadership: Navigating complexity in a digital-first world.",
            "Smart Cities & Urban Innovation: Designing for the human experience.",
-           "AI & The Future Economy: How artificial intelligence will reshape industries and labor markets.",
+           "AI & The Future Economy: How artificial intelligence will reshape industries and labour markets.",
            "Digital Sovereignty: Strategies for nations and enterprises to secure their digital future.",
            "Market Acceleration: Playbooks for rapid expansion in emerging markets."
          ]
@@ -254,7 +254,7 @@ export const SERVICE_CONTENT: Record<string, ServicePageContent> = {
   'academic-advisory-accreditation': {
      id: 'academic-advisory-accreditation',
      title: 'Academic Advisory & Accreditation',
-     subtitle: 'Educational program development and institutional accreditation support.',
+     subtitle: 'Educational programme development and institutional accreditation support.',
      sections: [
        {
          title: "Overview",
@@ -264,7 +264,7 @@ export const SERVICE_CONTENT: Record<string, ServicePageContent> = {
          title: "Key Services",
          isDark: true,
          bullets: [
-           "Program Design & Development: Creating industry-aligned curricula that enhance graduate employability.",
+           "Programme Design & Development: Creating industry-aligned curricula that enhance graduate employability.",
            "Accreditation Support: Guiding institutions through the rigorous process of international accreditation (e.g., ABET, AACSB).",
            "Institutional Strategy: Advising on long-term growth, faculty development, and research priorities.",
            "Industry Partnerships: Facilitating collaborations between universities and the corporate sector for research and internships."
@@ -278,7 +278,7 @@ export const SERVICE_CONTENT: Record<string, ServicePageContent> = {
   },
   'fund-raising-services': {
      id: 'fund-raising-services',
-     title: 'Fund Raising Services',
+     title: 'Fundraising Services',
      subtitle: 'Strategic fundraising support and investor relations.',
      sections: [
        {
@@ -308,7 +308,7 @@ export const SERVICE_CONTENT: Record<string, ServicePageContent> = {
      sections: [
        {
          title: "Why Choose Our Executive Training?",
-         content: "Empowering C-suite leaders with the mindset and tools to navigate complexity, drive innovation, and lead high-performance teams in a digital age. Our programs are not generic; they are tailored to the specific challenges of your industry."
+         content: "Empowering C-suite leaders with the mindset and tools to navigate complexity, drive innovation, and lead high-performance teams in a digital age. Our programmes are not generic; they are tailored to the specific challenges of your industry."
        },
        {
          title: "Training & Coaching Topics",
@@ -316,13 +316,13 @@ export const SERVICE_CONTENT: Record<string, ServicePageContent> = {
          bullets: [
            "Digital Leadership & Transformation: Leading teams through technological disruption.",
            "Strategic Decision Making: Frameworks for high-stakes choices in volatile markets.",
-           "Innovation Culture: Building organizations that continuously adapt and evolve.",
+           "Innovation Culture: Building organisations that continuously adapt and evolve.",
            "Governance & Ethics: Best practices for board members and senior executives.",
-           "Change Management: guiding organizations through structural shifts and mergers."
+           "Change Management: guiding organisations through structural shifts and mergers."
          ]
        },
        {
-         title: "Program Formats",
+         title: "Programme Formats",
          bullets: [
            "One-on-One Executive Coaching",
            "Senior Leadership Workshops",
@@ -340,13 +340,13 @@ export const BOOKS_CONTENT: Record<string, BookContent> = {
     id: 'artificial-intelligence-for-sme-leaders',
     title: "Artificial Intelligence for SME Leaders",
     subtitle: "A step-by-step guide for founders and managers to adopt AI and drive growth.",
-    description: "In a world dominated by tech giants, how do Small and Medium Enterprises compete? This book provides a pragmatic roadmap for SME leaders to leverage AI not just for efficiency, but for exponential growth. Move beyond the hype and implement systems that drive real revenue. Dr. Usman Zafar breaks down complex algorithms into actionable business strategies, ensuring that your organization doesn't just survive the AI revolution, but thrives in it.",
+    description: "In a world dominated by tech giants, how do Small and Medium Enterprises compete? This book provides a pragmatic roadmap for SME leaders to leverage AI not just for efficiency, but for exponential growth. Move beyond the hype and implement systems that drive real revenue. Dr. Usman Zafar breaks down complex algorithms into actionable business strategies, ensuring that your organisation doesn't just survive the AI revolution, but thrives in it.",
     image: "/images/ai-sme-leaders.webp",
     price: "$29.99",
     amazonUrl: "https://www.amazon.com/SME-Leaders-Artificial-Intelligence-Customers-ebook/dp/B0FV1LXS1Z",
     type: "Kindle eBook",
     highlights: [
-      "Assessing your organization's AI readiness",
+      "Assessing your organisation's AI readiness",
       "Low-code/No-code tools for immediate impact",
       "Building an AI-first culture in smaller teams",
       "Cost-effective implementation strategies",
@@ -374,7 +374,7 @@ export const BOOKS_CONTENT: Record<string, BookContent> = {
     amazonUrl: "https://www.amazon.com/Digital-Sovereignty-Silent-Control-Borderless-ebook/dp/B0G168HTCZ",
     type: "Kindle eBook",
     highlights: [
-      "The rise of the Splinternet and data localization",
+      "The rise of the Splinternet and data localisation",
       "GDPR, CCPA, and the global compliance mesh",
       "National AI strategies: China, EU, and US",
       "The future of cloud infrastructure and edge computing",
@@ -396,7 +396,7 @@ export const BOOKS_CONTENT: Record<string, BookContent> = {
     id: 'sentient-cities',
     title: "Sentient Cities",
     subtitle: "The Digital Twin Revolution: How AI-powered virtual replicas are transforming urban planning, infrastructure, and the future of human settlement.",
-    description: "Your city is about to start thinking. The only question is whether you'll understand what it's saying.\n\nMore than 500 cities worldwide are already run, in part, by AI-powered digital twins — living virtual replicas fed by millions of sensors that predict traffic four minutes before it jams, detect a water-main fracture years before it bursts, and simulate ten thousand versions of a neighborhood before a single brick is laid. The market behind this revolution is projected to grow from $13.6 billion to over $600 billion by 2035.\n\nSentient Cities is the definitive field guide to that transformation — written by one of the world's most recognized smart-city leaders, and refined over three editions into the book city leaders, engineers, investors, and technologists reach for first.",
+    description: "Your city is about to start thinking. The only question is whether you'll understand what it's saying.\n\nMore than 500 cities worldwide are already run, in part, by AI-powered digital twins — living virtual replicas fed by millions of sensors that predict traffic four minutes before it jams, detect a water-main fracture years before it bursts, and simulate ten thousand versions of a neighborhood before a single brick is laid. The market behind this revolution is projected to grow from $13.6 billion to over $600 billion by 2035.\n\nSentient Cities is the definitive field guide to that transformation — written by one of the world's most recognised smart-city leaders, and refined over three editions into the book city leaders, engineers, investors, and technologists reach for first.",
     image: "/images/sentient-cities.webp",
     price: "$9.99",
     amazonUrl: "https://www.amazon.com/dp/B0H8F8RG4B",
@@ -404,7 +404,7 @@ export const BOOKS_CONTENT: Record<string, BookContent> = {
     highlights: [
       "The Urban Brain — the 5-layer operating system that lets a city sense, think, and act",
       "The end of the traffic jam — how Hangzhou, Seoul, and Singapore cut congestion by up to 22%",
-      "Generative urban design — AI that produces thousands of optimized city blueprints in minutes",
+      "Generative urban design — AI that produces thousands of optimised city blueprints in minutes",
       "The net-zero playbook — district energy twins, solar mapping, and peer-to-peer energy trading",
       "Predictive infrastructure — the ROI case that turns $6 trillion of deferred maintenance into foresight",
       "The investment map — where the money is flowing, which platforms are winning, and the jobs being created",
@@ -418,7 +418,7 @@ export const BOOKS_CONTENT: Record<string, BookContent> = {
       "Investors & Consultants"
     ],
     features: [
-      { title: "Full-Color Data Panels", description: "Packed with full-color data panels, charts, and original illustrations." },
+      { title: "Full-Color Data Panels", description: "Packed with full-colour data panels, charts, and original illustrations." },
       { title: "Implementation Playbook", description: "A complete roadmap and a ten-point action plan for city leaders." },
       { title: "ROI Framework", description: "A complete ROI case study and comprehensive glossary." }
     ]
@@ -439,7 +439,7 @@ export const FAQS: FAQItem[] = [
     answer: "Every engagement begins with a diagnostic phase, followed by a strategic roadmap. Projects are typically structured on a retainer basis or fixed-outcome milestones to ensure alignment."
   },
   {
-    question: "How can organizations get started?",
+    question: "How can organisations get started?",
     answer: "The process begins with a discovery call to assess alignment. Please use the booking form to schedule a preliminary discussion with Dr. Usman's team."
   }
 ];
@@ -472,7 +472,7 @@ The Opportunistic Play: The UAE continues to see a surge in new company setups, 
 <h3>The How: Choosing Your Entry Model
 - Employer of Record (EOR): Best for "testing the water." Allows market entry in weeks with low risk.
 - Local Entity: The route for long-term commitment. Full control but longer timelines (e.g., Germany can take up to 5 months).
-- PEO (Professional Employer Organization): Co-employment model ideal for businesses that want to outsource compliance burden.</h3>
+- PEO (Professional Employer Organisation): Co-employment model ideal for businesses that want to outsource compliance burden.</h3>
 
 <h3>The Risks: What to Watch in 2026
 - Permanent Establishment (PE) Risk: Hiring without proper entity structure can trigger tax penalties.
@@ -499,13 +499,13 @@ The Opportunistic Play: The UAE continues to see a surge in new company setups, 
 Digital sovereignty encompasses control over the physical infrastructure (like servers and networks), the code layer (standards and algorithms), and the data layer (ownership and flows). Geopolitical tensions between the US and China are accelerating this trend. The US's CHIPS and Science Act aims to bolster domestic semiconductor production, reducing reliance on foreign supply chains.</h3>
 
 <h3>The Global Battlegrounds: Regulations and Fragmentation
-Countries are enacting data localization laws, requiring companies to store and process data within national borders. India's mandate for financial data localization has compelled giants like Mastercard and Visa to build new facilities. Russia's strict rules led LinkedIn to exit the market entirely.</h3>
+Countries are enacting data localisation laws, requiring companies to store and process data within national borders. India's mandate for financial data localisation has compelled giants like Mastercard and Visa to build new facilities. Russia's strict rules led LinkedIn to exit the market entirely.</h3>
 
 <p>In Europe, the EU leads with GDPR (fines up to ~$25 million), the Digital Markets Act (DMA), and the AI Act. China pursues a state-centric model through the PIPL and Cybersecurity Law. The US ban on TikTok (signed 2024) symbolizes the "digital Cold War."</p>
 
 <h3>Implications for Executives
 Risks: data breaches, non-compliance fines, supply chain vulnerabilities, extraterritorial law conflicts.
-Opportunities: Sovereign cloud solutions, data localization for trust, investment in resilient tech stacks.</h3>
+Opportunities: Sovereign cloud solutions, data localisation for trust, investment in resilient tech stacks.</h3>
 
 <p>The Urgency: Executives must audit data flows, engage in policy advocacy, and explore partnerships aligned with regional sovereignty goals. Proactive data governance is now a competitive advantage.</p>`
   },
@@ -557,7 +557,7 @@ Opportunities: Sovereign cloud solutions, data localization for trust, investmen
     date: "October 3, 2023",
     readTime: "3 min read",
     image: "/blogs/blog-5.webp",
-    excerpt: "Governments in the GCC are investing heavily in AI to transform services across healthcare, education, and transportation..",
+    excerpt: "Governments in the GCC are investing heavily in AI to transform services across healthcare, education, and transportation.",
     author: "Dr. Usman Zafar",
     tags: ["Artificial Intelligence", "LinkedIn", "Usman Zafar"],
     link: "https://www.linkedin.com/pulse/gcc-public-sector-ai-initiatives-dr-usman-zafar/",
@@ -570,7 +570,7 @@ Opportunities: Sovereign cloud solutions, data localization for trust, investmen
 
 <h3>United Arab Emirates:
 - Artificial Intelligence Office (AIO): National AI strategy; AI Summer Camp for students; AI Lab funding for startups.
-- Dubai Smart City: AI for personalized government services and public transportation optimization.
+- Dubai Smart City: AI for personalized government services and public transportation optimisation.
 - Abu Dhabi Government Services Platform: Unified platform using AI for personalized recommendations and automated permit issuance.</h3>
 
 <h3>Other GCC Countries:
@@ -580,7 +580,7 @@ Opportunities: Sovereign cloud solutions, data localization for trust, investmen
 
 <h3>Deep Dive — Dubai Smart City:
 - AI personalizes government services based on user preferences and past interactions.
-- AI manages public transportation using real-time traffic camera and sensor data to optimize bus routes and schedules.</h3>
+- AI manages public transportation using real-time traffic camera and sensor data to optimise bus routes and schedules.</h3>
 
 <h3>Deep Dive — Abu Dhabi Government Services Platform:
 - Unified digital gateway for all Abu Dhabi government services.
@@ -634,18 +634,18 @@ Opportunities: Sovereign cloud solutions, data localization for trust, investmen
     date: "September 14, 2023",
     readTime: "3 min read",
     image: "/blogs/blog-8.webp",
-    excerpt: "AI is rapidly transforming LinkedIn through features like job recommendations, personalized news feeds, and automated messaging — but it also raises important privacy concerns..",
+    excerpt: "AI is rapidly transforming LinkedIn through features like job recommendations, personalized news feeds, and automated messaging — but it also raises important privacy concerns.",
     author: "Dr. Usman Zafar",
     tags: ["Artificial Intelligence", "LinkedIn", "Usman Zafar"],
     link: "https://www.linkedin.com/pulse/ai-gdpr-guide-linkedin-users-dr-usman-zafar/",
     content: `<p class="lead">AI is rapidly transforming LinkedIn through features like job recommendations, personalized news feeds, and automated messaging — but it also raises important privacy concerns.</p>
 
-<p>GDPR Overview: In effect since May 25, 2018, the GDPR applies to any organization processing personal data of EU residents, regardless of the organization's location.</p>
+<p>GDPR Overview: In effect since May 25, 2018, the GDPR applies to any organisation processing personal data of EU residents, regardless of the organisation's location.</p>
 
 <h3>GDPR Requirements Relevant to AI:
 - Obtain consent before collecting or processing personal data
 - Provide individuals access to their data and right to erasure
-- Implement technical and organizational measures to protect data
+- Implement technical and organisational measures to protect data
 - Conduct Data Protection Impact Assessments (DPIAs) for high-risk AI activities</h3>
 
 <h3>Privacy Risks of AI:
@@ -671,13 +671,13 @@ Opportunities: Sovereign cloud solutions, data localization for trust, investmen
     date: "August 11, 2023",
     readTime: "3 min read",
     image: "/blogs/blog-10.webp",
-    excerpt: "AI is set to play a major role in transforming healthcare, processing vast data and identifying patterns humans may miss..",
+    excerpt: "AI is set to play a major role in transforming healthcare, processing vast data and identifying patterns humans may miss.",
     author: "Dr. Usman Zafar",
     tags: ["Artificial Intelligence", "LinkedIn", "Usman Zafar"],
     link: "https://www.linkedin.com/pulse/ai-revolution-healthcare-glimpse-future-dr-usman-zafar/",
     content: `<p class="lead">AI is set to play a major role in transforming healthcare, processing vast data and identifying patterns humans may miss.</p>
 
-<p>Revolutionizing Diagnosis: AI-powered tools (ML algorithms analyzing X-rays, CT scans) detect diseases at earlier stages with greater precision.</p>
+<p>Revolutionising Diagnosis: AI-powered tools (ML algorithms analysing X-rays, CT scans) detect diseases at earlier stages with greater precision.</p>
 
 <p>Transforming Drug Discovery: AI has already led to successful treatments for diseases like Ebola and multiple sclerosis; holds promise for cancer and Alzheimer's.</p>
 
@@ -691,11 +691,11 @@ Opportunities: Sovereign cloud solutions, data localization for trust, investmen
 
 <p>AI and Healthcare Accessibility: AI-powered chatbots and virtual assistants provide personalized medical advice in remote areas without traditional healthcare facilities.</p>
 
-<p>AI in Mental Health: ML algorithms analyze speech/language patterns to detect early signs of depression or anxiety; personalized treatment plans based on genetic and biometric data.</p>
+<p>AI in Mental Health: ML algorithms analyse speech/language patterns to detect early signs of depression or anxiety; personalized treatment plans based on genetic and biometric data.</p>
 
-<p>AI in Aging Care: Remote monitoring via sensors/wearables tracks vital signs and behavioral changes; early intervention prevents serious complications.</p>
+<p>AI in Aging Care: Remote monitoring via sensors/wearables tracks vital signs and behavioural changes; early intervention prevents serious complications.</p>
 
-<p>AI and Innovation: IBM Watson + Memorial Sloan Kettering Cancer Center — analyzed millions of pages of medical literature to identify personalized cancer treatment options.</p>
+<p>AI and Innovation: IBM Watson + Memorial Sloan Kettering Cancer Center — analysed millions of pages of medical literature to identify personalized cancer treatment options.</p>
 
 <p>Implementation Challenges: Data privacy/security, regulatory hurdles, workforce training. Solution: collaboration across healthcare providers, tech companies, regulators, and patient advocates.</p>`
   },
@@ -707,11 +707,11 @@ Opportunities: Sovereign cloud solutions, data localization for trust, investmen
     date: "August 8, 2023",
     readTime: "3 min read",
     image: "/blogs/blog-11.webp",
-    excerpt: "Sustainable cities prioritize citizen well-being while minimizing environmental impact through renewable energy, public transportation, waste management, and green spaces..",
+    excerpt: "Sustainable cities prioritise citizen well-being while minimising environmental impact through renewable energy, public transportation, waste management, and green spaces.",
     author: "Dr. Usman Zafar",
     tags: ["Artificial Intelligence", "LinkedIn", "Usman Zafar"],
     link: "https://www.linkedin.com/pulse/future-green-top-5-sustainable-cities-2023-dr-usman-zafar/",
-    content: `<p class="lead">Sustainable cities prioritize citizen well-being while minimizing environmental impact through renewable energy, public transportation, waste management, and green spaces.</p>
+    content: `<p class="lead">Sustainable cities prioritise citizen well-being while minimising environmental impact through renewable energy, public transportation, waste management, and green spaces.</p>
 
 <h3>Criteria for Sustainable Cities:
 - Renewable energy (solar, wind, hydro)
@@ -761,7 +761,7 @@ Opportunities: Sovereign cloud solutions, data localization for trust, investmen
 
 <p>Quantum Computing: Major impact on finance, healthcare, and logistics. Requires expertise in physics, mathematics, and computer science.</p>
 
-<p>Blockchain Technology: Decentralized digital ledger revolutionizing finance, healthcare, and logistics through secure, transparent transactions.</p>
+<p>Blockchain Technology: Decentralised digital ledger revolutionising finance, healthcare, and logistics through secure, transparent transactions.</p>
 
 <p>Internet of Things (IoT): Connecting physical devices to exchange data — enabling smart homes, remote patient monitoring, and real-time logistics tracking.</p>
 
@@ -785,7 +785,7 @@ Opportunities: Sovereign cloud solutions, data localization for trust, investmen
 
 <p>Dr. Zafar's Role: Managing and coordinating business strategy in EMEA & African regions to execute large Smart Cities and Tech Projects for Web Worx Tech USA. He will coordinate a tailored expansion plan for the region.</p>
 
-<p>About Dr. Usman Zafar: UAE-based Business Management and Technology Executive with a successful track record in building and transforming result-oriented organizations. Specialized in Investment and Technology Management; held Executive-level positions in major Blue-Chip and Fortune 500 Technology Corporations. Trusted advisor to governments and private enterprises in UK, Europe, Canada, and the US.</p>
+<p>About Dr. Usman Zafar: UAE-based Business Management and Technology Executive with a successful track record in building and transforming result-oriented organisations. Specialised in Investment and Technology Management; held Executive-level positions in major Blue-Chip and Fortune 500 Technology Corporations. Trusted advisor to governments and private enterprises in UK, Europe, Canada, and the US.</p>
 
 <p>About WEBWORXTECH: Leading web and mobile app development company comprising 50+ tech professionals. Services include web design/development, mobile app development, eCommerce development, and Shopify store development. Vision: to become a one-stop-shop for IT solutions providing excellence in design, delivery, and user experience.</p>`
   },
@@ -818,70 +818,6 @@ Opportunities: Sovereign cloud solutions, data localization for trust, investmen
 <p>Key pioneers mentioned: dontflush.me, Geiger Maps JP, Streetline, IBM, Nest.</p>
 
 <p>Cisco estimates smart city technology can save close to 30% of energy. IoT is the future of smart cities — already emerging in infrastructure, logistics, transportation, and information sensors.</p>`
-  },
-  {
-    id: '18',
-    slug: 'integrated-digital-healthcare-systems-ltd-uk-partners-with-duc-international-consulting-to-expand-market-reach-to-the-mena-region',
-    title: "Integrated Digital Healthcare Systems LTD UK Partners with DUC International Consulting to Expand Market Reach to the MENA Region",
-    category: "Strategic Growth",
-    date: "January 12, 2017",
-    readTime: "3 min read",
-    image: "/blogs/blog-18.webp",
-    excerpt: "iDHS (Integrated Digital Healthcare Systems Ltd, UK) has signed a partnership deal with DUC International Consulting to expand iDHS operations throughout the Middle East and Nor...",
-    author: "Dr. Usman Zafar",
-    tags: ["Strategic Growth", "LinkedIn", "Usman Zafar"],
-    link: "https://www.linkedin.com/pulse/integrated-digital-healthcare-systems-ltd-uk-partners-dr-usman-zafar/",
-    content: `<p class="lead">iDHS (Integrated Digital Healthcare Systems Ltd, UK) has signed a partnership deal with DUC International Consulting to expand iDHS operations throughout the Middle East and North Africa, targeting large corporate clients, governments, and industry organizations in Healthcare and Insurance sectors.</p>
-
-<p>Quote (Elizabeth Adeshina, CEO of iDHS): "With the DUC International Consulting partnership, we can quickly expand iDHS operations throughout the Middle East meeting prospects from large corporate, governments and industry organizations."</p>
-
-<p>Quote (Dr. Usman Zafar, CEO of DUC Consulting): "We are quite excited about iDHS.HealthWise as an integrated healthcare mobile and web-based App which aims to put medical consultation and other health promoting services and products in the user's hand."</p>
-
-<h3>About iDHS.HealthWise App & Platform:
-- Accessible via any internet-enabled mobile device, laptop, and computer
-- Direct text and audio-visual access to general and specialist doctors worldwide
-- Free symptom checker
-- Free pregnancy resources
-- Self-test and care solutions
-- Medical database for clinicians
-- Health insurance (country-specific)</h3>
-
-<p>Mission: Placing accessible, timely, and affordable healthcare within reach of millions in the UK, Europe, Africa, and the MENA region.</p>`
-  },
-  {
-    id: '19',
-    slug: 'your-gateway-to-enter-into-middle-east-africa-to-secure-large-scale-public-private-sector-projects-through-duc-global-managed-services',
-    title: "Your Gateway to Enter into Middle East & Africa to Secure Large Scale Public & Private Sector Projects Through DUC Global Managed Services",
-    category: "Business Strategy",
-    date: "December 29, 2016",
-    readTime: "3 min read",
-    image: "/blogs/blog-19.webp",
-    excerpt: "DUC International Consulting is a Global Managed Services Company based in Dubai, UAE, providing a one-stop-shop service for organizations expanding into the Middle East and bey...",
-    author: "Dr. Usman Zafar",
-    tags: ["Business Strategy", "LinkedIn", "Usman Zafar"],
-    link: "https://www.linkedin.com/pulse/your-gateway-enter-middle-east-africa-secure-large-scale-zafar/",
-    content: `<p class="lead">DUC International Consulting is a Global Managed Services Company based in Dubai, UAE, providing a one-stop-shop service for organizations expanding into the Middle East and beyond.</p>
-
-<p>Experience: 12+ years assisting blue chip companies from the Western World (UK, US, Germany, Italy, Denmark, Pakistan, India, Canada, Ireland, Africa) to win key strategic projects in the MENA region.</p>
-
-<p>Presence: Middle East, Pakistan, UK, Italy, Canada, and a global partner network.</p>
-
-<h3>C-Level Advisory Services Include:
-- Developing business plans and marketing strategies for UAE/MENA penetration
-- Maximizing revenue returns from market investments in public sector
-- Qualifying assignments and preparing complex proposals for public sector organizations
-- Evaluating business development opportunities across public and private sector networks
-- Developing compelling business value propositions for the chosen markets
-- Direct introductions to key strategic accounts
-- Account management strategy to close large-scale enterprise projects
-- Full project lifecycle management from scope definition to executive reporting
-- Localization and branding exercises per GCC requirements
-- Review and analysis of direct sales and indirect channel strategies
-- Representing organizations in business development meetings with potential clients/partners</h3>
-
-<p>Engagement Model: Monthly fixed fee plus percentage of business revenue secured through DUC's network.</p>
-
-<p>Contact: Dr. Usman Zafar, Founder & CEO, DUC International Consulting — usman@duconsulting.com</p>`
   },
 ];
 

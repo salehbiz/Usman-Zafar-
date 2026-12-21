@@ -28,7 +28,7 @@ const CoreValue: React.FC = () => {
           </div>
 
           <p className="text-lg md:text-xl text-brand/80 leading-relaxed max-w-lg">
-            Organizations today face unprecedented complexity. We provide the structural clarity needed to navigate volatility, ensuring that high-level strategy translates into on-the-ground execution.
+            Organisations today face unprecedented complexity. We provide the structural clarity needed to navigate volatility, ensuring that high-level strategy translates into on-the-ground execution.
           </p>
           
           <Link 

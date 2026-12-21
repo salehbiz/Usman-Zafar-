@@ -31,7 +31,7 @@ const Navbar: React.FC = () => {
   }, [isHomePage]);
 
   // Styles Definition
-  // Solid: Brand color, pill shape, soft shadow
+  // Solid: Brand colour, pill shape, soft shadow
   const solidStateClass = 'bg-[#134443] shadow-lg border border-white/10 py-3';
   
   // Transparent: No background, larger padding for hero

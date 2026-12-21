@@ -21,14 +21,14 @@ const GenericPage: React.FC<GenericPageProps> = ({ title, subtitle, image }) => 
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-12">
             <div className="lg:col-span-2 space-y-8 text-lg text-brand/80 leading-[1.7]">
                 <p>
-                    Organizations today face unprecedented complexity. Navigating this landscape requires more than just standard consulting frameworks; it demands a fundamental rethinking of how value is created, captured, and distributed.
+                    Organisations today face unprecedented complexity. Navigating this landscape requires more than just standard consulting frameworks; it demands a fundamental rethinking of how value is created, captured, and distributed.
                 </p>
                 <p>
                     Whether advising government bodies on smart city infrastructure or helping enterprise boards navigate digital disruption, the focus remains constant: clarity, structure, and execution.
                 </p>
                 <h3 className="text-3xl font-semibold text-brand mt-12 mb-6 tracking-[-0.01em]">Our Approach</h3>
                 <p>
-                    We begin with a rigorous diagnostic phase, identifying not just the symptoms of organizational friction, but their root causes. From there, we build bespoke strategies that leverage existing assets while boldly entering new markets.
+                    We begin with a rigorous diagnostic phase, identifying not just the symptoms of organisational friction, but their root causes. From there, we build bespoke strategies that leverage existing assets while boldly entering new markets.
                 </p>
                 {/* Simulated Content Blocks */}
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-12">

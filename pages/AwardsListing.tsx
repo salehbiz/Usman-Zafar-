@@ -7,19 +7,19 @@ const AWARDS_DATA = [
   {
     id: 1,
     title: "51 Most Impactful Smart Cities Leaders – Global Listing",
-    description: "Recognizing influential contributions to Smart City development and sustainable digital transformation.",
+    description: "Recognising influential contributions to Smart City development and sustainable digital transformation.",
     image: "https://i.postimg.cc/P5GWdC2t/image.png"
   },
   {
     id: 2,
     title: "Leading Global Advisor of the Year – PRIME Awards",
-    description: "Recognizing excellence in global advisory leadership and transformative strategic impact.",
+    description: "Recognising excellence in global advisory leadership and transformative strategic impact.",
     image: "https://i.postimg.cc/TPfnWZ8Y/image.png"
   },
   {
     id: 3,
     title: "Abu Dhabi Chamber SME Excellence Recognition",
-    description: "Honoring contributions to SME development and economic advancement.",
+    description: "Honouring contributions to SME development and economic advancement.",
     image: "https://i.postimg.cc/4y7cgGcf/image.png"
   },
   {
@@ -73,13 +73,13 @@ const AWARDS_DATA = [
   {
     id: 12,
     title: "Ajman International Export Development Recognition",
-    description: "Honoring insights into economic development, export growth, and trade innovation.",
+    description: "Honouring insights into economic development, export growth, and trade innovation.",
     image: "https://i.postimg.cc/h4kMpDN1/image.png"
   },
   {
     id: 13,
     title: "Future IT Summit – Moderator Appreciation Award",
-    description: "Recognizing leadership in moderating major industry panels on technology and innovation.",
+    description: "Recognising leadership in moderating major industry panels on technology and innovation.",
     image: "https://i.postimg.cc/Mpx5Js6x/image.png"
   },
   {
@@ -103,19 +103,19 @@ const AWARDS_DATA = [
   {
     id: 17,
     title: "Global Achievers Award",
-    description: "Recognizing Dr. Usman Zafar for outstanding global leadership, business excellence, and impact as Chairman of World Business Hub (WBH).",
+    description: "Recognising Dr. Usman Zafar for outstanding global leadership, business excellence, and impact as Chairman of World Business Hub (WBH).",
     image: "https://i.postimg.cc/g2YVTnsP/image.png"
   },
   {
     id: 18,
     title: "Certificate of Appreciation – Federal Authority (UAE)",
-    description: "Recognized by the Federal Authority for Identity, Citizenship, Customs, and Port Security for contributions toward improving government services through the Zero Government Bureaucracy initiative.",
+    description: "Recognised by the Federal Authority for Identity, Citizenship, Customs, and Port Security for contributions toward improving government services through the Zero Government Bureaucracy initiative.",
     image: "https://i.postimg.cc/vmK5TXsQ/image.png"
   },
   {
     id: 19,
     title: "Appreciation Certificate – HCT Innovation Month",
-    description: "Recognized by the Higher Colleges of Technology for delivering an expert talk on technology transformation and future smart cities.",
+    description: "Recognised by the Higher Colleges of Technology for delivering an expert talk on technology transformation and future smart cities.",
     image: "https://i.postimg.cc/j2Hf8bJZ/image.png"
   },
   {
@@ -127,7 +127,7 @@ const AWARDS_DATA = [
   {
     id: 21,
     title: "Certificate of Appreciation – HCT Industry Advisory Committee",
-    description: "Recognized for valuable contributions and expert guidance as a member of the Computer Information Sciences Industry Advisory Committee.",
+    description: "Recognised for valuable contributions and expert guidance as a member of the Computer Information Sciences Industry Advisory Committee.",
     image: "https://i.postimg.cc/qMGnyprT/image.png"
   }
 ];
@@ -234,7 +234,7 @@ const AwardsListing: React.FC = () => {
                </div>
 
                <h2 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-white mb-6 tracking-tight leading-[1.05]">
-                  Recognized for Impact. <br/> Trusted for Leadership.
+                  Recognised for Impact. <br/> Trusted for Leadership.
                </h2>
                
                <p className="text-[#F3F6F4]/60 text-lg md:text-xl mb-12 font-light leading-relaxed">

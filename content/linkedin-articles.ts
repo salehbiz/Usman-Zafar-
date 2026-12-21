@@ -35,8 +35,8 @@ const SMART_CITY_FAIL: ArticleItem = {
 
 <h2>3. The data sovereignty problem</h2>
 <p>When a city deploys a smart city system, it generates data about its infrastructure, its traffic patterns, its energy use, its citizens' movements through public space. That data is enormously valuable.</p>
-<p>In too many contracts, ownership of that data is ambiguous. The city assumes it owns the data. The vendor assumes that operating the platform gives it rights to aggregate, analyze, and commercialize the data. When the relationship ends, the dispute begins.</p>
-<p>Data sovereignty is not a technical question. It is a governance question. Every smart city contract should state, in plain language: who owns the data, who can access it, who can commercialize it, and what happens to it when the contract ends.</p>
+<p>In too many contracts, ownership of that data is ambiguous. The city assumes it owns the data. The vendor assumes that operating the platform gives it rights to aggregate, analyse, and commercialise the data. When the relationship ends, the dispute begins.</p>
+<p>Data sovereignty is not a technical question. It is a governance question. Every smart city contract should state, in plain language: who owns the data, who can access it, who can commercialise it, and what happens to it when the contract ends.</p>
 <p>If the contract does not answer those four questions explicitly, it has not answered them at all.</p>
 
 <h2>4. The governance vacuum</h2>
@@ -45,7 +45,7 @@ const SMART_CITY_FAIL: ArticleItem = {
 <p>The governance framework should be built before the first vendor meeting. Not after the first incident.</p>
 
 <h2>5. The ROI illusion</h2>
-<p>Smart city projects are often approved on the basis of projected returns: efficiency gains, cost savings, revenue from data monetization, that are rarely tracked after implementation begins.</p>
+<p>Smart city projects are often approved on the basis of projected returns: efficiency gains, cost savings, revenue from data monetisation, that are rarely tracked after implementation begins.</p>
 <p>The investment case gets made once, at the procurement stage. Then the project moves into implementation. Then operations. By the time anyone asks whether the projected returns materialized, the team that built the business case has moved on and the data to answer the question was never collected.</p>
 <p>A smart city investment without a measurement framework is not an investment. It is a wager.</p>
 <p>The cities that manage this well build the measurement framework into the contract from day one. The metrics that justified the investment become the metrics that govern the ongoing relationship with the vendor.</p>

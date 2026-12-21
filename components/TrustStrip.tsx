@@ -5,7 +5,7 @@ const TrustStrip: React.FC = () => {
     <section className="py-12 border-t border-brand/5 border-b mb-12 bg-[#F6F5EF]">
       <div className="max-w-[1400px] mx-auto px-6 text-center">
         <p className="text-brand/50 font-medium mb-8 text-sm uppercase tracking-widest">
-          Trusted by leaders, institutions, and organizations globally
+          Trusted by leaders, institutions, and organisations globally
         </p>
         <div className="flex flex-wrap justify-center items-center gap-12 lg:gap-20 opacity-50 grayscale hover:grayscale-0 transition-all duration-500">
            {/* Placeholder logos using text for simplicity but styled as logos */}

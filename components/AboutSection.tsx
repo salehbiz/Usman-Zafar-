@@ -38,7 +38,7 @@ const AboutSection: React.FC = () => {
 
                 {/* Paragraph */}
                 <p className="text-[#124442]/80 text-lg leading-[1.7] mb-10 max-w-xl font-light">
-                   Dr. Usman Zafar is a global business strategist and advisor with over two decades of experience leading market expansion, investment strategy, and digital transformation across the Middle East, Asia Pacific, and Africa. His work bridges policy, capital, and execution to help governments and founders build scalable systems.
+                   Dr. Usman Zafar is a global business strategist and advisor with more than 25 years of experience leading market expansion, investment strategy, and digital transformation across the Middle East, Asia Pacific, and Africa. His work bridges policy, capital, and execution to help governments and founders build scalable systems.
                 </p>
 
                 {/* Bullet Points */}

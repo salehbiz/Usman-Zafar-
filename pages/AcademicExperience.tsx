@@ -14,13 +14,13 @@ const ACADEMIC_ROLES = [
     institution: "Ajman University",
     period: "Jun 2015 – Present",
     role: "Advisory Board Member",
-    description: "Strengthening program quality, industry alignment, and national education priorities to enhance graduate outcomes."
+    description: "Strengthening programme quality, industry alignment, and national education priorities to enhance graduate outcomes."
   },
   {
     institution: "Al Ain University of Science and Technology",
     period: "Feb 2003 – Nov 2006",
     role: "Founding Member & External Board Member",
-    description: "Led program development, accreditation strategy, and research direction during institutional formation."
+    description: "Led programme development, accreditation strategy, and research direction during institutional formation."
   },
   {
     institution: "Manipal University",
@@ -78,7 +78,7 @@ const AcademicExperience: React.FC = () => {
         </h1>
         <div className="bg-white rounded-[32px] p-8 md:p-12 border border-[#124442]/5 shadow-sm">
             <p className="text-lg md:text-xl text-[#124442]/80 leading-relaxed font-light">
-                Dr. Usman Zafar is a dedicated educator and academic advisor with PhDs in Information Technology and International Trade and Business. He has served in senior academic, advisory, and teaching roles across leading universities, shaping curriculum, accreditation frameworks, and industry-aligned programs that enhance graduate employability and innovation. His work bridges academia and industry, supporting global education standards and institutional growth.
+                Dr. Usman Zafar is a dedicated educator and academic advisor with PhDs in Information Technology and International Trade and Business. He has served in senior academic, advisory, and teaching roles across leading universities, shaping curriculum, accreditation frameworks, and industry-aligned programmes that enhance graduate employability and innovation. His work bridges academia and industry, supporting global education standards and institutional growth.
             </p>
         </div>
       </div>

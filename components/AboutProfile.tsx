@@ -36,10 +36,10 @@ const AboutProfile: React.FC = () => {
                
                <div className="space-y-6 text-lg text-[#F3F6F4]/60 font-light leading-relaxed mb-12 max-w-md">
                  <p>
-                   Dr. Usman Zafar is a globally recognized strategist, advisor, and thought leader working at the intersection of policy, technology, and markets.
+                   Dr. Usman Zafar is a globally recognised strategist, advisor, and thought leader working at the intersection of policy, technology, and markets.
                  </p>
                  <p>
-                   His work spans governments, enterprises, and high-growth organizations, helping leaders move from complexity to clarity — and from strategy to execution.
+                   His work spans governments, enterprises, and high-growth organisations, helping leaders move from complexity to clarity — and from strategy to execution.
                  </p>
                </div>
 

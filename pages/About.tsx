@@ -569,7 +569,7 @@ const About: React.FC = () => {
                 <div className="flex flex-col items-center">
                    <p className="text-white font-bold text-lg">Jose Graca</p>
                    <p className="text-[#C8F16B] text-xs uppercase tracking-widest mt-1 max-w-lg">
-                      Next Gen Decentralized AI Super APP Earn, Learn, Grow | AI & AGI Strategist | CPA | Advisory Board | M&A
+                      Next Gen Decentralised AI Super APP Earn, Learn, Grow | AI & AGI Strategist | CPA | Advisory Board | M&A
                    </p>
                    <button 
                       onClick={() => window.open('https://www.linkedin.com/in/drusmanzafar', '_blank')}
