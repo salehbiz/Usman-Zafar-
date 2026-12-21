@@ -23,10 +23,10 @@ const STATIC: Record<string, Entry> = {
   '/about': { title: 'About Dr. Usman Zafar | Board Advisor, Former Public Sector CIO', description: '25+ years leading market expansion, AI and digital transformation across the Middle East, Europe, Africa and Asia-Pacific. CEO of World Business Hub, author of three books, Top 51 Global Smart Cities Leader.' },
   '/services': { title: 'Board Advisory, AI & Smart City Services | Dr. Usman Zafar', description: 'Board advisory and market acceleration, AI advisory, smart cities strategy, fundraising and keynote speaking for companies and governments worldwide.' },
   '/solutions': { title: 'Global Market Acceleration Solutions | Dr. Usman Zafar', description: 'Execution-led solutions that give you C-level access, market entry plans and investor introductions in new markets, without building a local sales team first.' },
-  '/essential-market-entry': { title: 'Essential Market Entry | MENA Market Entry Advisory', description: 'Light-touch MENA market entry support: 12-month entry plan, 5 key account introductions per month, investor mapping and monthly progress reporting.' },
-  '/growth-acceleration': { title: 'Growth Acceleration | GCC Expansion Advisory', description: 'Structured GCC scaling: 12-month plan with KPIs, 8–10 qualified introductions per month, active funding facilitation and bi-monthly board reports.' },
-  '/premium-strategic': { title: 'Premium Strategic Advisory | C-Level Access in MENA', description: 'High-impact C-level penetration: quarterly strategic reviews, 12–15 introductions per month, PPP/BOT advisory support and bi-weekly reporting.' },
-  '/enterprise-advisory': { title: 'Enterprise Board Advisory | GCC & MENA', description: 'Full-spectrum MENA acceleration: 12-month strategic plan, 5–7 meetings per week, end-to-end funding and project execution, executive and board reporting.' },
+  '/essential-market-entry': { title: 'Essential Market Entry Advisory | Dr. Usman Zafar', description: 'Light-touch market entry support: 12-month entry plan, 5 key account introductions per month, investor mapping and monthly progress reporting.' },
+  '/growth-acceleration': { title: 'Growth Acceleration Advisory | Dr. Usman Zafar', description: 'Structured scaling in new markets: 12-month plan with KPIs, 8–10 qualified introductions per month, active funding facilitation and bi-monthly board reports.' },
+  '/premium-strategic': { title: 'Premium Strategic Advisory | C-Level Access | Dr. Usman Zafar', description: 'High-impact C-level penetration: quarterly strategic reviews, 12–15 introductions per month, PPP/BOT advisory support and bi-weekly reporting.' },
+  '/enterprise-advisory': { title: 'Enterprise Board Advisory | Dr. Usman Zafar', description: 'Full-spectrum market acceleration: 12-month strategic plan, 5–7 meetings per week, end-to-end funding and project execution, executive and board reporting.' },
   '/keynotes': { title: 'AI, Smart Cities & Leadership Keynote Speaker in Dubai | Dr. Usman Zafar', description: 'Book Dr. Usman Zafar for keynotes on AI, digital sovereignty, smart cities and future economies. 100+ international keynotes, including UN and Smart Cities Council forums.' },
   '/books': { title: 'Books by Dr. Usman Zafar | AI for SMEs, Digital Sovereignty, Sentient Cities', description: 'Three books on AI adoption for SME leaders, the global data wars and digital sovereignty, and how digital twins are transforming the cities of the future.' },
   '/blogs': { title: 'Insights on AI, Smart Cities & Board Governance | Dr. Usman Zafar', description: 'Articles, newsletter editions and popular LinkedIn posts by Dr. Usman Zafar on AI governance, smart cities, digital sovereignty and market expansion.' },
@@ -35,27 +35,27 @@ const STATIC: Record<string, Entry> = {
   '/awards': { title: 'Awards & Recognition | Dr. Usman Zafar', description: 'Recognitions including Top 51 Global Influential Smart Cities Leaders (2019) and Global Jury Member of the International Prime Awards.' },
   '/academic-experience': { title: 'Academic Experience & University Advisory Boards | Dr. Usman Zafar', description: 'Industry Advisory Committee at Higher Colleges of Technology, College Advisory Board at Ajman University, and former Acting MIS Department Chair at Al Ain University.' },
   '/education': { title: 'Education & Qualifications | Dr. Usman Zafar', description: 'Doctoral research, executive certifications and continuous learning of Dr. Usman Zafar, board advisor and AI and smart cities strategist.' },
-  '/contact': { title: 'Contact Dr. Usman Zafar | Book a Board Advisory Consultation', description: 'Discuss board advisory, GCC market entry, AI strategy or a keynote. Offices in Business Bay, Dubai and London. advisor@usmanzafar.com' },
-  '/aria': { title: 'Aria – AI Strategy Assistant | Dr. Usman Zafar', description: "Talk to Aria, Dr. Usman Zafar's AI voice assistant, to clarify your strategy, positioning and next growth step." },
+  '/contact': { title: 'Contact Dr. Usman Zafar | Book a Board Advisory Consultation', description: 'Discuss board advisory, market entry, AI strategy or a keynote with Dr. Usman Zafar. Offices in Dubai and London. advisor@usmanzafar.com' },
+  '/aria': { title: 'Aria – Executive Advisory Concierge | Dr. Usman Zafar', description: "Talk to Aria, Dr. Usman Zafar's executive advisory concierge, to assess your market-entry readiness, find the right advisory tier and prepare for a strategic call." },
   '/execution-brief': { title: 'The Execution Brief: Weekly Newsletter on AI, Smart Cities & Digital Sovereignty | Dr. Usman Zafar', description: 'A weekly briefing for boards and leaders: one idea, three board questions and the execution gaps in AI, smart cities and digital sovereignty. Join 2,600+ subscribers.' },
   // duplicates -> canonical
   '/newsletter': { title: 'The Execution Brief | Dr. Usman Zafar', description: 'Weekly newsletter by Dr. Usman Zafar.', canonical: '/execution-brief' },
-  '/insights': { title: 'Insights on Board Advisory, AI & MENA Growth | Dr. Usman Zafar', description: 'Articles on GCC market entry, board governance, AI strategy and smart cities.', canonical: '/blogs' },
+  '/insights': { title: 'Insights on AI, Smart Cities & Board Governance | Dr. Usman Zafar', description: 'Articles on market entry, board governance, AI strategy and smart cities.', canonical: '/blogs' },
   '/videos': { title: 'Videos, Keynotes & Interviews | Dr. Usman Zafar', description: 'Keynotes, interviews and panel talks by Dr. Usman Zafar.', canonical: '/youtube' },
-  '/services/essential-market-entry': { title: 'Essential Market Entry', description: 'MENA market entry package.', canonical: '/essential-market-entry' },
-  '/services/growth-acceleration': { title: 'Growth Acceleration', description: 'GCC expansion package.', canonical: '/growth-acceleration' },
+  '/services/essential-market-entry': { title: 'Essential Market Entry', description: 'Market entry advisory package.', canonical: '/essential-market-entry' },
+  '/services/growth-acceleration': { title: 'Growth Acceleration', description: 'Growth acceleration package.', canonical: '/growth-acceleration' },
   '/services/premium-strategic-advisory': { title: 'Premium Strategic Advisory', description: 'C-level access package.', canonical: '/premium-strategic' },
   '/services/enterprise-advisory': { title: 'Enterprise Board Advisory', description: 'Enterprise board advisory package.', canonical: '/enterprise-advisory' },
 };
 
 const SERVICE_SEO: Record<string, Entry> = {
-  'board-advisory-market-acceleration': { title: 'Board Advisory & Market Acceleration in Dubai, GCC & MENA | Dr. Usman Zafar', description: 'Board advisory and C-level market acceleration for companies entering the GCC and MENA, without hiring local sales or BD teams. 90+ global partnerships, 100+ projects.' },
-  'smart-cities-strategic-advisory': { title: 'Smart Cities Strategic Advisory, UAE & GCC | Dr. Usman Zafar', description: 'Smart city strategy, digital twins, urban data platforms and PPP structuring for governments and solution providers across the GCC and MENA.' },
-  'artificial-intelligence-advisory': { title: 'AI Strategy & Advisory for Boards and Governments, MENA | Dr. Usman Zafar', description: 'AI strategy, governance and implementation guidance for boards, enterprises and public-sector leaders in the UAE, Saudi Arabia and the wider GCC.' },
-  'keynotes-public-speaking': { title: 'Keynote Speaker on AI & Smart Cities, Dubai | Dr. Usman Zafar', description: 'Keynotes and panel moderation on AI, digital sovereignty, smart cities and the future of work for conferences, governments and corporate events.' },
-  'academic-advisory-accreditation': { title: 'Academic Advisory & Accreditation Support, UAE | Dr. Usman Zafar', description: 'Industry advisory and accreditation support for universities and colleges, from curriculum relevance to industry partnerships.' },
-  'fund-raising-services': { title: 'Fundraising & Investor Relations Advisory, GCC | Dr. Usman Zafar', description: 'Investor mapping, pitch readiness and introductions to GCC investors, family offices and funds for growth-stage companies.' },
-  'executive-training-coaching': { title: 'Executive Training & Leadership Coaching, Dubai | Dr. Usman Zafar', description: 'Executive training and coaching on AI leadership, digital transformation and strategy for C-suite teams and government leaders.' },
+  'board-advisory-market-acceleration': { title: 'Board Advisory & Market Acceleration | Dr. Usman Zafar', description: 'Board advisory and C-level market acceleration for companies entering new markets, without hiring local sales or BD teams. 90+ global partnerships, 100+ projects.' },
+  'smart-cities-strategic-advisory': { title: 'Smart Cities Strategic Advisory | Dr. Usman Zafar', description: 'Smart city strategy, digital twins, urban data platforms and PPP structuring for governments and solution providers worldwide.' },
+  'artificial-intelligence-advisory': { title: 'AI Strategy & Advisory for Boards and Governments | Dr. Usman Zafar', description: 'AI strategy, governance and implementation guidance for boards, enterprises and public-sector leaders.' },
+  'keynotes-public-speaking': { title: 'Keynote Speaker on AI & Smart Cities | Dr. Usman Zafar', description: 'Keynotes and panel moderation on AI, digital sovereignty, smart cities and the future of work for conferences, governments and corporate events.' },
+  'academic-advisory-accreditation': { title: 'Academic Advisory & Accreditation Support | Dr. Usman Zafar', description: 'Industry advisory and accreditation support for universities and colleges, from curriculum relevance to industry partnerships.' },
+  'fund-raising-services': { title: 'Fundraising & Investor Relations Advisory | Dr. Usman Zafar', description: 'Investor mapping, pitch readiness and introductions to investors, family offices and funds for growth-stage companies.' },
+  'executive-training-coaching': { title: 'Executive Training & Leadership Coaching | Dr. Usman Zafar', description: 'Executive training and coaching on AI leadership, digital transformation and strategy for C-suite teams and government leaders.' },
 };
 
 function clean(s: string, max = 158) {
@@ -116,7 +116,7 @@ export function getSeo(rawPath: string): Seo | null {
     if (!b) return null;
     const url = `${SITE}/blogs/${b.slug}`;
     const image = SITE + b.image;
-    return { ...base, type: 'article', image, title: `${b.title} | Dr. Usman Zafar`, description: clean(b.excerpt), canonical: url, jsonLd: [schema, crumbs([['Home', '/'], ['Insights', '/blogs'], [b.title, `/blogs/${b.slug}`]]), {
+    return { ...base, type: 'article', image, title: b.title.length > 45 ? b.title : `${b.title} | Dr. Usman Zafar`, description: clean(b.excerpt), canonical: url, jsonLd: [schema, crumbs([['Home', '/'], ['Insights', '/blogs'], [b.title, `/blogs/${b.slug}`]]), {
       '@context': 'https://schema.org', '@type': 'BlogPosting', headline: b.title, description: clean(b.excerpt), image,
       datePublished: isNaN(Date.parse(b.date)) ? undefined : new Date(b.date).toISOString().slice(0, 10),
       author: { '@id': `${SITE}/#person` }, publisher: { '@id': `${SITE}/#org` }, mainEntityOfPage: url,

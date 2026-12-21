@@ -27,7 +27,7 @@ const Footer: React.FC = () => {
           <div className="lg:col-span-4 space-y-8">
             <h3 className="text-2xl font-semibold tracking-tight text-white">usmanzafar.com</h3>
             <p className="text-[#F3F6F4]/60 leading-relaxed max-w-xs font-light">
-              Board advisor and C-level market accelerator helping companies, investors and governments grow across the GCC, MENA, Africa and Asia Pacific.
+              Board advisor and C-level market accelerator helping companies, investors and governments enter new markets and grow worldwide.
             </p>
             <div className="flex gap-4 pt-4">
                 <a href="https://www.linkedin.com/in/drusmanzafar" target="_blank" rel="noopener me" aria-label="LinkedIn" className="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center text-white/60 hover:text-[#C8F16B] hover:border-[#C8F16B] transition-all"><Linkedin size={18}/></a>

@@ -132,6 +132,21 @@
             "source": "/blogs/your-gateway-to-enter-into-middle-east-africa-to-secure-large-scale-public-private-sector-projects-through-duc-global-managed-services",
             "destination": "/blogs",
             "permanent": true
+        },
+        {
+            "source": "/blogs/ai-and-gdpr-a-guide-for-linkedin-users",
+            "destination": "/blogs",
+            "permanent": true
+        },
+        {
+            "source": "/blogs/the-future-is-green-top-5-sustainable-cities-of-2023",
+            "destination": "/blogs",
+            "permanent": true
+        },
+        {
+            "source": "/blogs/smart-city-anatomy-from-empires-to-century-cities-infographic",
+            "destination": "/blogs",
+            "permanent": true
         }
     ],
     "headers": [

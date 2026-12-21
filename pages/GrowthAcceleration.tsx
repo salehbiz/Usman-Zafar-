@@ -28,7 +28,7 @@ const content = {
       title: 'Reporting',
       bullets: [
         'Bi-monthly board reports',
-        'Representation at one regional conference per quarter'
+        'Representation at one industry conference per quarter'
       ]
     },
     {
@@ -36,7 +36,7 @@ const content = {
       bullets: [
         '5% success fee on investments secured',
         'Monthly retainer + 3-month probation',
-        'Client covers travel outside UAE'
+        'Client covers travel outside the UAE'
       ]
     }
   ]

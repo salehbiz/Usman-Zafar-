@@ -47,7 +47,7 @@ const AdvisoryDetail: React.FC<AdvisoryDetailProps> = ({ content }) => {
                   Strategic Advisory
                </div>
                <div className="absolute top-8 right-8 bg-[#C8F16B]/90 backdrop-blur-md px-4 py-2 rounded-full border border-white/20 shadow-lg text-sm font-bold text-[#0B1F1C] animate-float z-10" style={{ animationDelay: '1s' }}>
-                  MENA Expansion
+                  Market Expansion
                </div>
             </div>
 
@@ -130,7 +130,7 @@ const AdvisoryDetail: React.FC<AdvisoryDetailProps> = ({ content }) => {
             <div className="absolute top-0 left-0 w-full h-full bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-5"></div>
             <div className="relative z-10">
                <h2 className="text-4xl lg:text-5xl font-semibold text-white mb-8 tracking-tight">
-                  Ready to Accelerate Your MENA Expansion?
+                  Ready to Accelerate Your Expansion?
                </h2>
                <Link to={'/contact'} className="inline-block px-10 py-5 bg-[#C8F16B] text-[#0B2625] rounded-full font-bold text-lg hover:bg-white transition-colors">
                   Book a Strategic Call
