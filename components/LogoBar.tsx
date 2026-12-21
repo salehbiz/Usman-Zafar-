@@ -28,7 +28,7 @@ const LogoBar: React.FC = () => (
               alt={l.name}
               title={l.name}
               loading="lazy"
-              className="max-h-12 md:max-h-14 max-w-full object-contain grayscale opacity-80 hover:grayscale-0 hover:opacity-100 transition"
+              className="max-h-12 md:max-h-14 max-w-full object-contain"
             />
           </li>
         ))}

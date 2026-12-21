@@ -40,7 +40,7 @@ const Contact: React.FC = () => {
               <div className="w-12 h-12 rounded-xl bg-[#C8F16B] flex items-center justify-center text-[#124442] mb-6 shadow-lg shadow-[#C8F16B]/20 shrink-0">
                  <Clock size={24} />
               </div>
-              <h3 className="text-white text-xl font-bold mb-3">15-Minute Session</h3>
+              <h3 className="text-white text-xl font-bold mb-3">30-Minute Session</h3>
               <p className="text-[#F6F5EF]/70 leading-relaxed text-sm">
                  Focused consultation tailored to your specific needs and challenges.
               </p>
@@ -53,7 +53,7 @@ const Contact: React.FC = () => {
               </div>
               <h3 className="text-white text-xl font-bold mb-3">Expert Guidance</h3>
               <p className="text-[#F6F5EF]/70 leading-relaxed text-sm">
-                 Get actionable insights from industry professionals with proven results.
+                 Get actionable insights directly from Dr. Zafar, drawn from 25+ years of delivery.
               </p>
            </div>
 

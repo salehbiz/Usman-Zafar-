@@ -23,7 +23,7 @@ const EnquiryForm: React.FC = () => {
   return (
     <section aria-labelledby="enquiry-heading" className="max-w-3xl mx-auto mt-20 text-left bg-white/60 border border-[#124442]/10 rounded-[28px] p-8 md:p-10">
       <h2 id="enquiry-heading" className="text-2xl md:text-3xl font-semibold tracking-tight">Not ready to book? Send an enquiry.</h2>
-      <p className="mt-2 text-[#124442]/70">Tell Dr. Zafar a little about your plans and he will reply personally, usually within two working days.</p>
+      <p className="mt-2 text-[#124442]/70">Tell Dr. Zafar a little about your plans and he will reply personally.</p>
       {sent ? (
         <p role="status" className="mt-8 font-medium">Thank you. Your email app should have opened with your enquiry: just press send. You can also write directly to <a className="underline" href={`mailto:${TO}`}>{TO}</a>.</p>
       ) : (
