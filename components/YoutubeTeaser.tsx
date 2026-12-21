@@ -56,22 +56,18 @@ const YoutubeTeaser: React.FC = () => {
                 />
                 
                 {/* Hover Overlay */}
-                <div className="absolute inset-0 bg-[#0B1F1C]/15 group-hover:bg-[#0B1F1C]/40 transition-colors duration-300"></div>
+                <div className="absolute inset-0 bg-transparent group-hover:bg-[#0B1F1C]/30 transition-colors duration-300"></div>
 
                 {/* Small Play Button */}
-                <div className="absolute w-12 h-12 bg-white/90 backdrop-blur-sm rounded-full flex items-center justify-center text-[#124442] shadow-lg group-hover:bg-[#C8F16B] group-hover:scale-105 transition-all duration-300">
-                  <Play size={18} className="ml-0.5 fill-current" />
-                </div>
-
-                <div className="absolute top-4 left-4 bg-white/95 backdrop-blur-sm px-3 py-1 rounded-full shadow-sm">
-                  <span className="text-[#124442] text-[10px] font-bold uppercase tracking-widest">{video.category}</span>
+                <div className="absolute bottom-3 right-3 w-10 h-10 bg-white/90 backdrop-blur-sm rounded-full flex items-center justify-center text-[#124442] shadow-lg group-hover:bg-[#C8F16B] group-hover:scale-105 transition-all duration-300">
+                  <Play size={16} className="ml-0.5 fill-current" />
                 </div>
               </div>
 
               {/* Text Info */}
               <div className="flex flex-col flex-grow">
                 <div className="flex items-center gap-1.5 text-[#124442]/40 text-xs font-medium mb-3">
-                  <Calendar size={12} /> {video.publishDate}
+                  <span className="text-[#124442] font-bold uppercase tracking-widest text-[10px] bg-[#124442]/5 px-2.5 py-1 rounded-full mr-1">{video.category}</span><Calendar size={12} /> {video.publishDate}
                 </div>
 
                 <h3 className="text-xl font-semibold text-[#124442] leading-tight mb-3 group-hover:text-[#1A5A59] transition-colors line-clamp-2">
