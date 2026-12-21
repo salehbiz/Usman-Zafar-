@@ -145,10 +145,7 @@ const AdvisoryPackages: React.FC = () => {
               <div className="absolute inset-0 rounded-[24px] bg-gradient-to-br from-[#C8F16B]/0 to-[#C8F16B]/10 opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none"></div>
 
               <div className="relative z-10 h-full flex flex-col">
-                <h3 className="text-xl font-semibold text-white mb-2 group-hover:text-[#C8F16B] transition-colors">{pkg.title}</h3>
-                <div className="text-lg font-semibold text-[#C8F16B] mb-4">
-                  {pkg.price}
-                </div>
+                <h3 className="text-xl font-semibold text-white mb-4 group-hover:text-[#C8F16B] transition-colors">{pkg.title}</h3>
                 <p className="text-[#8DA399] text-sm mb-6 min-h-[40px]">
                   {pkg.description}
                 </p>
