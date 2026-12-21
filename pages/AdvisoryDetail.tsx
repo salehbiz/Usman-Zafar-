@@ -66,8 +66,7 @@ const AdvisoryDetail: React.FC<AdvisoryDetailProps> = ({ content }) => {
                      <div 
                         key={index} 
                         className={`
-                           rounded-[32px] overflow-hidden
-                           ${section.isDark ? 'bg-[#124442] text-white p-8 md:p-12 shadow-xl' : ''}
+                           ${section.isDark ? 'rounded-[32px] overflow-hidden bg-[#124442] text-white p-8 md:p-12 shadow-xl' : ''}
                         `}
                      >
                         {section.title && (
@@ -112,7 +111,7 @@ const AdvisoryDetail: React.FC<AdvisoryDetailProps> = ({ content }) => {
                         <div className="relative z-10">
                            <h3 className="text-2xl font-semibold mb-2">Ready to accelerate?</h3>
                            <p className="text-[#F3F6F4]/70 text-sm mb-6">Schedule a strategic consultation to discuss your specific requirements.</p>
-                           <Link to={'/contact'} className="inline-block w-full py-4 bg-[#C8F16B] text-[#0B1F1C] rounded-xl font-bold hover:bg-white transition-colors">
+                           <Link to={'/contact'} className="inline-block w-full py-4 text-center bg-[#C8F16B] text-[#0B1F1C] rounded-xl font-bold hover:bg-white transition-colors">
                               Book a Strategic Call
                            </Link>
                         </div>

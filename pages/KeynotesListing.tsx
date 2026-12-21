@@ -7,18 +7,18 @@ import FinalCTA from '../components/FinalCTA';
 // Strictly ordered list of 70 events as requested.
 const KEYNOTES_DATA = [
     {
-        title: "DUBAI COURTS E-NOTARY CONFERENCE",
-        description: "UNDER THE PATRONAGE OF HIGHNESS SHEIKH MAKTOUM BIN MOHAMMED BIN RASHID AL MAKTOUM, DEPUTY RULER OF DUBAI AL TAQNYAH / DUBAI COURTS HOSTED AN “ENOTARY CONFERENCE” AT AL BUSTAN ROTANA HOTEL DUBAI UAE.",
+        title: "Dubai Courts e-Notary Conference",
+        description: "Under the patronage of His Highness Sheikh Maktoum bin Mohammed bin Rashid Al Maktoum, Deputy Ruler of Dubai, Al Taqnyah and Dubai Courts hosted an “e-Notary Conference” at Al Bustan Rotana Hotel, Dubai, UAE.",
         image: "https://i.postimg.cc/fL2yM3d4/image.png"
     },
     {
-        title: "Prime Awards Global Edition 2025 – Guest of Honor & Honouree",
-        description: "Dr. Usman Zafar attended the International Prime Awards as the Guest of Honor and delivered a keynote alongside UAE Royal Family members and global dignitaries. He was honored with the Global Advisory Distinguished Guest Honouree 2025 award for his contributions to innovation, leadership, and business transformation.",
+        title: "Prime Awards Global Edition 2025 – Guest of Honour & Honouree",
+        description: "Dr. Usman Zafar attended the International Prime Awards as the Guest of Honour and delivered a keynote alongside UAE Royal Family members and global dignitaries. He was honoured with the Global Advisory Distinguished Guest Honouree 2025 award for his contributions to innovation, leadership, and business transformation.",
         image: "https://i.postimg.cc/g0q61b2B/image.png"
     },
     {
-        title: "Royal Rapchee Entertainment – Red Carpet Welcome & Guest of Honor",
-        description: "Dr. Usman Zafar received a Red Carpet Welcome as the Guest of Honor after securing $50 million in funding to support the launch of a global, family-friendly OTT platform. The ceremony took place at Dusit Thani Dubai in March 2025, recognizing his key role in structuring the investment.",
+        title: "Royal Rapchee Entertainment – Red Carpet Welcome & Guest of Honour",
+        description: "Dr. Usman Zafar received a Red Carpet Welcome as the Guest of Honour after securing $50 million in funding to support the launch of a global, family-friendly OTT platform. The ceremony took place at Dusit Thani Dubai in March 2025, recognising his key role in structuring the investment.",
         image: "https://i.postimg.cc/Vv5rSSB3/image.png"
     },
     {
@@ -28,32 +28,32 @@ const KEYNOTES_DATA = [
     },
     {
         title: "Innovation Provider of the Year – UAE & Venezuela Joint Ceremony",
-        description: "Dr. Usman received the Innovation Provider of the Year Award for World Business Hub (WBH), presented by H.E. Sheikh Isa Al-Muallah and the Ambassador of Venezuela. The award recognized his contributions to innovation and market expansion initiatives.",
+        description: "Dr. Usman received the Innovation Provider of the Year Award for World Business Hub (WBH), presented by H.E. Sheikh Isa Al-Muallah and the Ambassador of Venezuela. The award recognised his contributions to innovation and market expansion initiatives.",
         image: "https://i.postimg.cc/63pTS7SW/image.png"
     },
     {
         title: "Kenya Delegations – Smart Cities, Digital Transformation & National Projects",
-        description: "During his official visits to Kenya, Dr. Usman delivered keynote briefings to government leaders, universities, and county officials on Smart Cities frameworks, national infrastructure planning, blockchain centers of excellence, and multi-million-dollar development projects. His engagements included collaborations with KCA University, Murang’a County, Nairobi Governor’s Office, and national strategic programs.",
+        description: "During his official visits to Kenya, Dr. Usman delivered keynote briefings to government leaders, universities, and county officials on Smart Cities frameworks, national infrastructure planning, blockchain centres of excellence, and multi-million-dollar development projects. His engagements included collaborations with KCA University, Murang’a County, Nairobi Governor’s Office, and national strategic programmes.",
         image: "https://i.postimg.cc/4yh4kp1J/image.png"
     },
     {
         title: "Future IT Summit",
-        description: "Dr Usman Zafar was honored to Chair the Panel discussion at Future IT Summit to talk about “GCC Organizations’ Digital Transformation Readiness Roadmap and How prepared are we?” at Burj Al Arab.",
+        description: "Dr. Usman Zafar was honoured to Chair the Panel discussion at Future IT Summit to talk about “GCC Organizations’ Digital Transformation Readiness Roadmap and How prepared are we?” at Burj Al Arab.",
         image: "https://i.postimg.cc/tRLW15wv/image.png"
     },
     {
-        title: "3rd Government Organization Websites Global Competitiveness Strategy Development Conference",
+        title: "3rd Government Organisation Websites Global Competitiveness Strategy Development Conference",
         description: "Dr. Usman Zafar presenting “Technology, Innovation and Lateral Thinking for Web Services” and leading the panel discussion “Use of Social Media for eGovernment Services” during the 3rd GCC Government Organization Websites Global Competitiveness Conference at Radisson SAS Hotel Dubai.",
         image: "https://i.postimg.cc/cCYK7p2k/image.png"
     },
     {
         title: "2nd Annual Customer Engagement Technology with e-Government Conference",
-        description: "Dr Usman Zafar presenting “e-Government Transformation to Mobile Government: Opportunities & Challenges” as a keynote speaker at CET Middle Conference at the Address Hotel Dubai, UAE.",
+        description: "Dr. Usman Zafar presenting “e-Government Transformation to Mobile Government: Opportunities & Challenges” as a keynote speaker at CET Middle Conference at the Address Hotel Dubai, UAE.",
         image: "https://i.postimg.cc/Dw5ScdjG/image.png"
     },
     {
         title: "Open Data Forum by Emirates ID & United Nations Abu Dhabi",
-        description: "Dr Usman Zafar presenting “Open Data Strategies” as a speaker and moderating the distinguished panelist session during the 1st Open Data Forum organized by Emirates ID & United Nations at Ritz Carlton Hotel, Abu Dhabi, UAE.",
+        description: "Dr. Usman Zafar presenting “Open Data Strategies” as a speaker and moderating the distinguished panelist session during the 1st Open Data Forum organised by Emirates ID & United Nations at Ritz Carlton Hotel, Abu Dhabi, UAE.",
         image: "https://i.postimg.cc/PxvNTGXj/image.png"
     },
     {
@@ -72,8 +72,8 @@ const KEYNOTES_DATA = [
         image: "https://i.postimg.cc/k50qN2mj/image.png"
     },
     {
-        title: "Royal Returns Investment – Grand Inauguration Guest of Honor",
-        description: "Dr. Usman Zafar served as Guest of Honor and received the Leading Global Advisor of the Year 2024 award.",
+        title: "Royal Returns Investment – Grand Inauguration Guest of Honour",
+        description: "Dr. Usman Zafar served as Guest of Honour and received the Leading Global Advisor of the Year 2024 award.",
         image: "https://i.postimg.cc/DypVdSQd/image.png"
     },
     {
@@ -97,7 +97,7 @@ const KEYNOTES_DATA = [
         image: "https://i.postimg.cc/rFFVs1Kr/image.png"
     },
     {
-        title: "eGovernment Program in Judicial Legislation, e-Notary & e-Justice",
+        title: "eGovernment Programme in Judicial Legislation, e-Notary & e-Justice",
         description: "Dr. Usman Zafar presenting “Key Challenges in eCourts Systems”.",
         image: "https://i.postimg.cc/bvb8WLBP/image.png"
     },
@@ -257,7 +257,7 @@ const KEYNOTES_DATA = [
         image: "https://i.postimg.cc/BvX9fp7v/image.png"
     },
     {
-        title: "IQPC Bio Materic Conference",
+        title: "IQPC Biometric Conference",
         description: "",
         image: "https://i.postimg.cc/fy71fryL/image.png"
     },

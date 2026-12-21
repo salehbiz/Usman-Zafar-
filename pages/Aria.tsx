@@ -186,7 +186,7 @@ const Aria: React.FC = () => {
             </div>
             <div className="space-y-4">
               {[
-                { text: "\"Who is Dr. Usman Zafar and what does he specialize in?\"" },
+                { text: "\"Who is Dr. Usman Zafar and what does he specialise in?\"" },
                 { text: "\"How can Dr. Usman help someone like me?\"" },
                 { text: "\"Is this the right fit for what I’m trying to build?\"" },
                 { text: "\"What kind of work does he typically do?\"" },

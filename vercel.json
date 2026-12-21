@@ -122,6 +122,16 @@
             "source": "/blogs/uae-government-places-weight-behind-mobile-payments",
             "destination": "/blogs",
             "permanent": true
+        },
+        {
+            "source": "/blogs/integrated-digital-healthcare-systems-ltd-uk-partners-with-duc-international-consulting-to-expand-market-reach-to-the-mena-region",
+            "destination": "/blogs",
+            "permanent": true
+        },
+        {
+            "source": "/blogs/your-gateway-to-enter-into-middle-east-africa-to-secure-large-scale-public-private-sector-projects-through-duc-global-managed-services",
+            "destination": "/blogs",
+            "permanent": true
         }
     ],
     "headers": [

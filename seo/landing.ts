@@ -22,10 +22,10 @@ export interface LandingPageData {
 const GCC = ['United Arab Emirates', 'Saudi Arabia', 'Qatar', 'Bahrain', 'Kuwait', 'Oman'];
 
 export const PROOF_STATS = [
-  { value: '20+', label: 'years in the Middle East' },
-  { value: '100+', label: 'transformation programs led' },
+  { value: '25+', label: 'years of experience' },
+  { value: '100+', label: 'transformation programmes led' },
   { value: '90+', label: 'global partnerships built' },
-  { value: 'US$200M+', label: 'program value delivered' },
+  { value: 'US$200M+', label: 'programme value delivered' },
 ];
 
 export const LANDING_PAGES: LandingPageData[] = [
@@ -33,7 +33,7 @@ export const LANDING_PAGES: LandingPageData[] = [
     path: '/board-advisory',
     eyebrow: 'Board Advisory Platform · GCC & MENA',
     h1: 'Board Advisory for Companies Scaling into the GCC & MENA',
-    intro: 'Dr. Usman Zafar sits on and advises the boards of technology companies, investment groups and government-linked organisations entering the Middle East. Through World Business Hub (WBH) in Dubai, he gives your board direct access to C-level decision makers, a market-entry plan your team can execute, and a senior representative on the ground — without building a regional sales team first.',
+    intro: 'Dr. Usman Zafar advises the boards of technology companies, investment groups, and government-linked organisations entering high-growth markets. Leading every mandate personally, he provides direct access to C-level decision makers, an executable market-entry roadmap, and senior representation on the ground in Dubai. You gain immediate regional traction without the cost and delay of building a local sales team first.',
     seoTitle: 'Board Advisory Platform for GCC & MENA | Dr. Usman Zafar, Dubai',
     seoDescription: 'Board advisory, non-executive director and C-level market acceleration for companies entering the UAE, Saudi Arabia and the wider GCC. Four advisory packages, tailored to scope.',
     breadcrumb: 'Board Advisory',
@@ -57,7 +57,7 @@ export const LANDING_PAGES: LandingPageData[] = [
           'Technology and AI companies from Europe, Asia and North America entering the UAE or Saudi Arabia',
           'Investment funds and holding groups building a regional portfolio or partnership pipeline',
           'Founders preparing for a GCC fundraising round or strategic partnership',
-          'Government-facing solution providers targeting smart city, digital government or PPP programs',
+          'Government-facing solution providers targeting smart city, digital government or PPP programmes',
         ],
       },
       {
@@ -72,7 +72,7 @@ export const LANDING_PAGES: LandingPageData[] = [
       },
       {
         title: 'Why Dr. Usman Zafar',
-        body: 'Dr. Zafar is a former CIO in the UAE public sector, secured AED 50M+ in GCC public-sector contracts as UAE Country Manager for ]init[ AG, and led the delivery of 100+ transformation programs valued at US$200M+, including the Dubai Courts eNotary system. He currently serves as Senior Board Advisor to Meridian Ventures for GCC and MENA market acceleration, and has held board and advisory roles with X0PA AI, BIN SHAMIKH Group, Belobaba, TR1ton Group and AFIK Group. He was recognised among the Top 51 Global Influential Smart Cities Leaders in 2019.',
+        body: 'Dr. Zafar is a former CIO in the UAE public sector, secured AED 50M+ in GCC public-sector contracts as UAE Country Manager for ]init[ AG, and led the delivery of 100+ transformation programmes valued at US$200M+, including the Dubai Courts eNotary system. He currently serves as Senior Board Advisor to Meridian Ventures for GCC and MENA market acceleration, and has held board and advisory roles with X0PA AI, BIN SHAMIKH Group, Belobaba, TR1ton Group and AFIK Group. He was recognised among the Top 51 Global Influential Smart Cities Leaders in 2019.',
       },
     ],
     faqs: [
@@ -100,7 +100,7 @@ export const LANDING_PAGES: LandingPageData[] = [
         bullets: [
           'Choosing between mainland, free zone and partner-led entry for your sector',
           'Prioritising emirates, sectors and the first 20 target accounts',
-          'Navigating public-sector procurement and digital government programs',
+          'Navigating public-sector procurement and digital government programmes',
           'Finding distributors, system integrators and strategic partners that actually sell',
           'Positioning your company with UAE investors, family offices and funds',
         ],
@@ -109,7 +109,7 @@ export const LANDING_PAGES: LandingPageData[] = [
         title: 'UAE track record',
         bullets: [
           'Former CIO in the UAE public sector',
-          'Led delivery of the Dubai Courts eNotary system as part of 100+ transformation programs',
+          'Led delivery of the Dubai Courts eNotary system as part of 100+ transformation programmes',
           'Secured AED 50M+ in GCC public-sector contracts as UAE Country Manager for ]init[ AG',
           'Industry Advisory Committee member at Higher Colleges of Technology since 2020 and College Advisory Board member at Ajman University since 2015',
           'Facilitated the Blockchain Centre of Excellence agreement between Belobaba and Canadian University Dubai (2023)',
@@ -142,7 +142,7 @@ export const LANDING_PAGES: LandingPageData[] = [
       {
         title: 'A practical Saudi entry plan',
         bullets: [
-          'Market and sector prioritisation aligned with national transformation programs',
+          'Market and sector prioritisation aligned with national transformation programmes',
           'Local partner, distributor and joint-venture strategy',
           'Introductions to enterprise, government-linked and investor decision makers',
           'Positioning for PPP and BOT infrastructure and smart city projects',
@@ -206,7 +206,7 @@ export const LANDING_PAGES: LandingPageData[] = [
       },
     ],
     faqs: [
-      { q: 'Which GCC country should we enter first?', a: 'Many technology companies start with the UAE for speed and access, then expand to Saudi Arabia for scale. Some sectors, especially large government and infrastructure programs, justify leading with Saudi Arabia. The diagnostic phase answers this for your business.' },
+      { q: 'Which GCC country should we enter first?', a: 'Many technology companies start with the UAE for speed and access, then expand to Saudi Arabia for scale. Some sectors, especially large government and infrastructure programmes, justify leading with Saudi Arabia. The diagnostic phase answers this for your business.' },
       { q: 'How long does GCC market entry take?', a: 'Plans are built over 12 months. Early introductions start in the first month; first contracts typically depend on your sale cycle and whether you sell to government or private buyers.' },
     ],
     related: ['/saudi-arabia-market-entry', '/board-advisor-dubai', '/growth-acceleration', '/board-advisory'],
@@ -294,7 +294,7 @@ export const LANDING_PAGES: LandingPageData[] = [
     path: '/ppp-bot-advisory',
     eyebrow: 'Public-Private Partnerships · Build-Operate-Transfer',
     h1: 'PPP and BOT Advisory for Smart City and Infrastructure Projects',
-    intro: 'Governments across the GCC, Africa and Asia are delivering smart city, digital government and infrastructure programs through Public-Private Partnership (PPP) and Build-Operate-Transfer (BOT) models. Dr. Usman Zafar helps solution providers and investors structure, position and win these projects.',
+    intro: 'Governments across the GCC, Africa and Asia are delivering smart city, digital government and infrastructure programmes through Public-Private Partnership (PPP) and Build-Operate-Transfer (BOT) models. Dr. Usman Zafar helps solution providers and investors structure, position and win these projects.',
     seoTitle: 'PPP & BOT Advisory for Smart Cities and Infrastructure | Dr. Usman Zafar',
     seoDescription: 'PPP and BOT advisory for smart city, digital government and infrastructure projects in the GCC, Africa and Asia: structuring, partners, investors and government engagement.',
     breadcrumb: 'PPP & BOT Advisory',

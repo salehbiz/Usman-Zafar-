@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { Check, ArrowUpRight, ArrowRight } from 'lucide-react';
 import { LandingPageData, PROOF_STATS, PACKAGES, LINK_LABELS } from '../seo/landing';
 import { ENGAGEMENT_BY_SLUG } from '../seo/engagements';
+import EngagementModel from '../components/EngagementModel';
 
 const LandingPage: React.FC<{ page: LandingPageData }> = ({ page }) => {
   const engagements = page.engagements.map(s => ENGAGEMENT_BY_SLUG[s]).filter(Boolean);
@@ -35,6 +36,7 @@ const LandingPage: React.FC<{ page: LandingPageData }> = ({ page }) => {
             </div>
           ))}
         </dl>
+        <EngagementModel className="mt-8" />
       </section>
 
       {/* Body */}

@@ -99,24 +99,21 @@ const YoutubeVideos: React.FC = () => {
                 <img 
                   src={`https://img.youtube.com/vi/${featuredVideo.youtubeId}/maxresdefault.jpg`} 
                   alt={featuredVideo.title}
-                  className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 opacity-90"
+                  className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                 />
-                <div className="absolute inset-0 bg-[#0B1F1C]/20 group-hover:bg-[#0B1F1C]/40 transition-colors duration-300"></div>
+                <div className="absolute inset-0 bg-transparent group-hover:bg-[#0B1F1C]/30 transition-colors duration-300"></div>
                 
                 {/* Play Button Indicator */}
-                <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-20 h-20 bg-white/95 backdrop-blur-sm rounded-full flex items-center justify-center text-[#124442] shadow-2xl group-hover:scale-110 group-hover:bg-[#C8F16B] transition-all duration-300">
-                  <Play size={32} className="ml-1 fill-current" />
+                <div className="absolute bottom-5 right-5 w-14 h-14 bg-white/95 backdrop-blur-sm rounded-full flex items-center justify-center text-[#124442] shadow-2xl group-hover:scale-110 group-hover:bg-[#C8F16B] transition-all duration-300">
+                  <Play size={22} className="ml-1 fill-current" />
                 </div>
 
-                <div className="absolute bottom-6 left-6 bg-[#124442] text-[#C8F16B] text-[10px] font-bold tracking-widest uppercase px-3 py-1.5 rounded-full">
-                  Featured
-                </div>
               </div>
 
               {/* Text Information */}
               <div className="lg:w-2/5 flex flex-col justify-center py-4">
                 <span className="text-[#124442]/60 text-xs font-bold uppercase tracking-widest mb-4">
-                  {featuredVideo.category}
+                  <span className="bg-[#124442] text-[#C8F16B] px-2.5 py-1 rounded-full mr-2">Featured</span>{featuredVideo.category}
                 </span>
                 
                 <h3 className="text-3xl md:text-4xl font-semibold leading-tight text-[#124442] mb-6 hover:text-[#1A5A59] transition-colors">
@@ -216,22 +213,18 @@ const YoutubeVideos: React.FC = () => {
                     />
                     
                     {/* Hover Overlay */}
-                    <div className="absolute inset-0 bg-[#0B1F1C]/15 group-hover:bg-[#0B1F1C]/40 transition-colors duration-300"></div>
+                    <div className="absolute inset-0 bg-transparent group-hover:bg-[#0B1F1C]/30 transition-colors duration-300"></div>
 
                     {/* Small Play Button */}
-                    <div className="absolute w-12 h-12 bg-white/90 backdrop-blur-sm rounded-full flex items-center justify-center text-[#124442] shadow-lg group-hover:bg-[#C8F16B] group-hover:scale-105 transition-all duration-300">
-                      <Play size={18} className="ml-0.5 fill-current" />
-                    </div>
-
-                    <div className="absolute top-4 left-4 bg-white/95 backdrop-blur-sm px-3 py-1 rounded-full shadow-sm">
-                      <span className="text-[#124442] text-[10px] font-bold uppercase tracking-widest">{video.category}</span>
+                    <div className="absolute bottom-3 right-3 w-10 h-10 bg-white/90 backdrop-blur-sm rounded-full flex items-center justify-center text-[#124442] shadow-lg group-hover:bg-[#C8F16B] group-hover:scale-105 transition-all duration-300">
+                      <Play size={16} className="ml-0.5 fill-current" />
                     </div>
                   </div>
 
                   {/* Description Details */}
                   <div className="flex flex-col flex-grow">
                     <div className="flex items-center gap-1.5 text-[#124442]/40 text-xs font-medium mb-3">
-                      <Calendar size={12} /> {video.publishDate}
+                      <span className="text-[#124442] font-bold uppercase tracking-widest text-[10px] bg-[#124442]/5 px-2.5 py-1 rounded-full mr-1">{video.category}</span><Calendar size={12} /> {video.publishDate}
                     </div>
 
                     <h3 className="text-xl font-semibold text-[#124442] leading-tight mb-3 group-hover:text-[#1A5A59] transition-colors line-clamp-2">

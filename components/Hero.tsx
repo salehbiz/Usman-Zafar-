@@ -1,3 +1,4 @@
+import AuthorityBar from './AuthorityBar';
 import React, { useState, useEffect } from 'react';
 import { ArrowRight, Box, TrendingUp, Mic, Building2 } from 'lucide-react';
 import { Link } from 'react-router-dom';
@@ -40,7 +41,7 @@ const Hero: React.FC = () => {
   const activeCard = cards[activeIndex];
 
   return (
-    <section className="relative w-full min-h-[110dvh] sm:h-screen sm:min-h-[700px] flex items-stretch sm:items-end overflow-hidden bg-[#F6F5EF]">
+    <section className="relative w-full min-h-[110dvh] sm:h-screen sm:min-h-[700px] flex items-stretch sm:flex-col sm:items-stretch sm:justify-end overflow-hidden bg-[#F6F5EF]">
 
       {/* 1. BACKGROUND IMAGE (z-0) */}
       <div className="absolute inset-0 z-0">
@@ -75,7 +76,7 @@ const Hero: React.FC = () => {
       {/* 3. CONTENT CONTAINER */}
       {/* Mobile: Top safe zone via spacer. justify-end anchors content to bottom. */}
       {/* Desktop (lg): Reverts to original spacing/layout. */}
-      <div className="relative z-10 w-full max-w-[1450px] mx-auto px-6 md:px-12 lg:px-16 flex flex-col lg:flex-row items-end justify-end lg:justify-between gap-6 lg:gap-12 flex-grow sm:flex-grow-0 lg:pb-20 pb-10 pt-[10dvh] sm:pt-0">
+      <div className="relative z-10 w-full max-w-[1450px] mx-auto px-6 md:px-12 lg:px-16 flex flex-col lg:flex-row items-end justify-end lg:justify-between gap-6 lg:gap-12 flex-grow sm:flex-grow-0 lg:pb-12 pb-10 pt-[10dvh] sm:pt-0">
 
         {/* MOBILE ONLY SPACER: Guaranteed 55vh image-only area at top */}
         <div className="w-full h-[55vh] shrink-0 sm:hidden" aria-hidden="true" />
@@ -87,12 +88,12 @@ const Hero: React.FC = () => {
           <h1 className="text-[36px] sm:text-4xl md:text-5xl lg:text-[64px] font-medium tracking-[-0.02em] text-white mb-4 sm:mb-6 leading-[1.08] sm:leading-[1.1] drop-shadow-sm">
             Hi, I am <br />
             Dr. Usman Zafar
-            <span className="sr-only">, Board Advisor and MENA Market Acceleration Strategist in Dubai</span>
+            <span className="sr-only">, Board Advisor and Global Market Acceleration Strategist</span>
           </h1>
 
           {/* Subtitle */}
           <p className="text-white/80 font-normal text-[11px] sm:text-[13px] uppercase tracking-[0.04em] sm:tracking-[0.08em] mb-8 sm:mb-10 max-w-xl flex flex-wrap items-center gap-2 sm:gap-3 drop-shadow-sm leading-relaxed">
-            BOARD ADVISOR <span className="text-white/60">•</span> MENA MARKET ACCELERATOR <span className="text-white/60">•</span> STRATEGIST
+            BOARD ADVISOR <span className="text-white/60">•</span> MARKET ACCELERATOR <span className="text-white/60">•</span> AI &amp; SMART CITIES
           </p>
 
           {/* Buttons */}
@@ -155,6 +156,7 @@ const Hero: React.FC = () => {
           </div>
         </div>
       </div>
+      <AuthorityBar inHero />
     </section>
   );
 };

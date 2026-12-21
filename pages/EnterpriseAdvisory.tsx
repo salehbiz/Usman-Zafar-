@@ -16,7 +16,7 @@ const content = {
       title: 'Scope of Services',
       bullets: [
         'Comprehensive 12-month strategic plan',
-        'Full localization + revenue model development',
+        'Full localisation + revenue model development',
         '5–7 key meetings per week',
         'Government and institutional penetration',
         'Public sector advisory (policy & systems change)',

@@ -38,19 +38,19 @@ const ServicesListing: React.FC = () => {
     },
     {
       title: "Academic Advisory & Accreditation",
-      desc: "Educational program development and institutional accreditation support services.",
+      desc: "Educational programme development and institutional accreditation support services.",
       image: "https://i.postimg.cc/4xDRb4F7/image.png",
       path: "/pages/academic-advisory-accreditation"
     },
     {
-      title: "Fund Raising Services",
+      title: "Fundraising Services",
       desc: "Strategic fundraising support and investor relations for growth-stage companies.",
       image: "https://i.postimg.cc/YS6Z66WX/image.png",
       path: "/pages/fund-raising-services"
     },
     {
       title: "Executive Training & Coaching",
-      desc: "Leadership development and executive coaching programs for senior management teams.",
+      desc: "Leadership development and executive coaching programmes for senior management teams.",
       image: "https://i.postimg.cc/C5QQhJ3Z/image.png",
       path: "/pages/executive-training-coaching"
     }
@@ -136,7 +136,7 @@ const ServicesListing: React.FC = () => {
                  Strategic Advisory & Execution for Governments, Boards, and Founders
               </h2>
               <p className="text-[#124442]/70 text-lg leading-relaxed font-light">
-                 Dr. Usman Zafar operates where policy meets practice. Our advisory approach is globally informed but locally grounded, helping organizations bridge the gap between high-level ambition and on-the-ground reality. Whether entering new markets or implementing national AI frameworks, we provide the structural clarity needed to succeed.
+                 Dr. Usman Zafar operates where policy meets practice. Our advisory approach is globally informed but locally grounded, helping organisations bridge the gap between high-level ambition and on-the-ground reality. Whether entering new markets or implementing national AI frameworks, we provide the structural clarity needed to succeed.
               </p>
            </div>
 

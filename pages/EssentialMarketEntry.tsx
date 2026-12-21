@@ -15,7 +15,7 @@ const content = {
     {
       title: 'Scope of Services',
       bullets: [
-        'Develop a 12-month basic Market Entry & Localization Plan',
+        'Develop a 12-month basic Market Entry & Localisation Plan',
         'Focus on short-term revenue and service adoption',
         'Provide up to 5 key account introductions per month (enterprises, universities, government bodies)',
         'High-level channel partner identification guidance',

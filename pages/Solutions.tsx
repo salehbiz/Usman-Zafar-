@@ -28,7 +28,7 @@ const Solutions: React.FC = () => {
           </h1>
           
           <p className="text-lg md:text-xl text-brand/70 font-light max-w-2xl leading-relaxed mb-10">
-            High-impact advisory for organizations looking to scale at speed. We bridge the gap between global strategy and MENA market reality.
+            High-impact advisory for organisations looking to scale at speed. We bridge the gap between global strategy and MENA market reality.
           </p>
 
           <div className="flex flex-wrap gap-4">
@@ -56,7 +56,7 @@ const Solutions: React.FC = () => {
           {[
             { 
               step: "01", 
-              title: "Analyze", 
+              title: "Analyse", 
               desc: "Deep-dive diagnostic of your current market position and regulatory environment." 
             },
             { 

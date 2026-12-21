@@ -30,7 +30,7 @@ const ExecutionBrief: React.FC = () => (
         {[
           ['The idea', 'One development in AI, cities or digital sovereignty that boards should be paying attention to.'],
           ['Three board questions', 'Questions to take into your next board or leadership meeting.'],
-          ['The execution gap', 'Where strategy usually breaks down in practice, drawn from 20+ years of delivery.'],
+          ['The execution gap', 'Where strategy usually breaks down in practice, drawn from 25+ years of delivery.'],
         ].map(([t, d]) => (
           <div key={t} className="rounded-[24px] bg-white/[0.03] border border-white/10 p-6">
             <h3 className="text-lg font-semibold text-[#C8F16B]">{t}</h3>

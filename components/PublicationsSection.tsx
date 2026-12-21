@@ -38,7 +38,7 @@ const PublicationsSection: React.FC = () => {
     : { to: '/books' };
 
   return (
-    <section id="books-section" className="pt-32 pb-24 px-6 md:px-12 bg-[#F6F5EF] relative overflow-hidden scroll-mt-28">
+    <section id="books-section" className={`${isBooksPage ? 'pt-12' : 'pt-0'} pb-24 px-6 md:px-12 bg-[#F6F5EF] relative overflow-hidden scroll-mt-28`}>
       <div className="max-w-[1400px] mx-auto">
         
         {/* --- HEADER ROW (Only shown if NOT on Books Listing page) --- */}

@@ -60,11 +60,11 @@ export const ENGAGEMENTS: Engagement[] = [
     mandate: [
       'GCC public-sector business development and contract capture',
       'Localisation and branding for the GCC region',
-      'Delivery leadership for digital government programs',
+      'Delivery leadership for digital government programmes',
     ],
     milestones: [
       { date: 'Result', text: 'Secured AED 50M+ in GCC public-sector contracts.' },
-      { date: 'Portfolio', text: 'Led delivery of 100+ transformation programs valued at US$200M+, including the Dubai Courts eNotary system.' },
+      { date: 'Portfolio', text: 'Led delivery of 100+ transformation programmes valued at US$200M+, including the Dubai Courts eNotary system.' },
     ],
   },
   {
