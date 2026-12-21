@@ -64,25 +64,19 @@ const Insights: React.FC = () => {
                   alt={article.title}
                   loading="lazy"
                   decoding="async"
-                  className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 opacity-90 group-hover:opacity-100"
+                  className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                 />
                 
-                {/* Gradient Overlay */}
-                <div className="absolute inset-0 bg-gradient-to-t from-[#0B1F1C] via-[#0B1F1C]/20 to-transparent opacity-60 group-hover:opacity-40 transition-opacity duration-500"></div>
-                
-                {/* Category Pill */}
-                <div className="absolute top-4 left-4">
-                   <div className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-[#0B1F1C]/80 backdrop-blur-md border border-white/10 text-[#C8F16B] text-[10px] font-bold uppercase tracking-widest shadow-lg">
-                      <Tag size={10} /> {article.category}
-                   </div>
-                </div>
               </div>
 
               {/* Content Container */}
               <div className="p-6 lg:p-8 flex flex-col flex-grow">
                 
                 {/* Meta Row */}
-                <div className="flex items-center gap-3 text-white/40 text-xs font-medium mb-4">
+                <div className="flex flex-wrap items-center gap-3 text-white/40 text-xs font-medium mb-4">
+                   <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-[#C8F16B]/10 text-[#C8F16B] text-[10px] font-bold uppercase tracking-widest">
+                      <Tag size={10} /> {article.category}
+                   </span>
                    <span className="flex items-center gap-1.5">
                      <Calendar size={12} /> {article.date}
                    </span>
