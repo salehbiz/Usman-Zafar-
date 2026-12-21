@@ -21,11 +21,11 @@ const AriaIntro: React.FC = () => {
           </h2>
 
           <p className="text-xl md:text-2xl text-[#F3F6F4] font-medium leading-tight max-w-lg">
-            Usman’s AI assistant for strategy, websites, positioning, and growth.
+            Dr. Usman Zafar’s executive advisory concierge.
           </p>
 
           <p className="text-[#F3F6F4]/70 text-lg font-light leading-[1.8] max-w-lg">
-            Ask Aria what you’re working on, where you’re stuck, or what you’re trying to build. She’ll help you clarify the next step — and, if it makes sense, connect you with Usman.
+            Tell Aria where you want to expand. She’ll help you assess your market-entry readiness, find the advisory tier that fits, and prepare for a strategic call with Dr. Zafar.
           </p>
 
           <div className="pt-4">

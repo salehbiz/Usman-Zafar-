@@ -36,7 +36,7 @@ const STATIC: Record<string, Entry> = {
   '/academic-experience': { title: 'Academic Experience & University Advisory Boards | Dr. Usman Zafar', description: 'Industry Advisory Committee at Higher Colleges of Technology, College Advisory Board at Ajman University, and former Acting MIS Department Chair at Al Ain University.' },
   '/education': { title: 'Education & Qualifications | Dr. Usman Zafar', description: 'Doctoral research, executive certifications and continuous learning of Dr. Usman Zafar, board advisor and AI and smart cities strategist.' },
   '/contact': { title: 'Contact Dr. Usman Zafar | Book a Board Advisory Consultation', description: 'Discuss board advisory, GCC market entry, AI strategy or a keynote. Offices in Business Bay, Dubai and London. advisor@usmanzafar.com' },
-  '/aria': { title: 'Aria – AI Strategy Assistant | Dr. Usman Zafar', description: "Talk to Aria, Dr. Usman Zafar's AI voice assistant, to clarify your strategy, positioning and next growth step." },
+  '/aria': { title: 'Aria – Executive Advisory Concierge | Dr. Usman Zafar', description: "Talk to Aria, Dr. Usman Zafar's executive advisory concierge, to assess your market-entry readiness, find the right advisory tier and prepare for a strategic call." },
   '/execution-brief': { title: 'The Execution Brief: Weekly Newsletter on AI, Smart Cities & Digital Sovereignty | Dr. Usman Zafar', description: 'A weekly briefing for boards and leaders: one idea, three board questions and the execution gaps in AI, smart cities and digital sovereignty. Join 2,600+ subscribers.' },
   // duplicates -> canonical
   '/newsletter': { title: 'The Execution Brief | Dr. Usman Zafar', description: 'Weekly newsletter by Dr. Usman Zafar.', canonical: '/execution-brief' },

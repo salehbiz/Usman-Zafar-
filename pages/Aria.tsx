@@ -55,11 +55,11 @@ const Aria: React.FC = () => {
               </h1>
               
               <p className="text-xl md:text-2xl text-[#124442] font-medium leading-tight max-w-xl">
-                Your AI assistant for strategy, websites, positioning, and growth.
+                Dr. Usman Zafar’s executive advisory concierge.
               </p>
               
               <p className="text-lg text-[#124442]/80 font-light leading-[1.7] max-w-lg mb-8">
-                Ask Aria what you're working on, where you're stuck, or what you're trying to build. She'll help you clarify the next step — and, if it makes sense, connect you with Usman.
+                Tell Aria where you want to expand. She’ll help you assess your market-entry readiness, find the advisory tier that fits, and prepare for a strategic call with Dr. Zafar.
               </p>
 
               <div className="pt-4 flex flex-col gap-4 items-start">
@@ -102,10 +102,10 @@ const Aria: React.FC = () => {
         
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
           {[
-            { icon: Lightbulb, title: "Strategic clarity", desc: "Understand what you're working on, what matters, and what doesn't." },
-            { icon: Target, title: "Positioning & messaging", desc: "Figure out how to communicate your value clearly and effectively." },
-            { icon: LayoutTemplate, title: "Website direction", desc: "Structure your site so it actually converts, not just looks good." },
-            { icon: TrendingUp, title: "Decision-making", desc: "Cut through noise and focus on the next step that moves things forward." }
+            { icon: Lightbulb, title: "Market-entry readiness", desc: "See how ready you are to enter a new market, and what is still missing." },
+            { icon: Target, title: "The right advisory tier", desc: "Match your goals and stage to the engagement that fits." },
+            { icon: LayoutTemplate, title: "Call preparation", desc: "Know what to bring so your strategic call is productive from the first minute." },
+            { icon: TrendingUp, title: "A clear next step", desc: "Leave with a defined next step, whether or not you book a call." }
           ].map((item, i) => (
             <div key={i} className="bg-white/40 backdrop-blur-sm border border-[#124442]/10 rounded-[24px] p-8 flex flex-col items-center text-center hover:bg-white/60 transition-colors shadow-sm">
               <div className="w-16 h-16 rounded-full bg-[#0B2625] text-[#C8F16B] flex items-center justify-center mb-6 shadow-lg">
@@ -191,7 +191,7 @@ const Aria: React.FC = () => {
                 { text: "\"Is this the right fit for what I’m trying to build?\"" },
                 { text: "\"What kind of work does he typically do?\"" },
                 { text: "\"How should I prepare before reaching out to him?\"" },
-                { text: "\"Can I build something like this for my own website?\"", isLighter: true }
+                { text: "\"Which advisory package fits my stage?\"", isLighter: false }
               ].map((q, i) => (
                 <div key={i} className={`flex items-center gap-4 bg-white/40 border border-[#124442]/10 rounded-2xl p-5 shadow-sm transition-colors ${q.isLighter ? 'opacity-70 hover:opacity-100' : 'hover:bg-white/60'}`}>
                   <MessageSquare size={20} className={`flex-shrink-0 ${q.isLighter ? 'text-[#124442]/40' : 'text-[#C8F16B]'}`} />
@@ -232,63 +232,26 @@ const Aria: React.FC = () => {
         </div>
       </section>
 
-      {/* 5. BEYOND CONVERSATION */}
+      {/* 5. NEXT STEP */}
       <section className="px-6 md:px-12 max-w-[1400px] mx-auto">
         <div className="bg-[#0B1A1A] rounded-[40px] p-10 md:p-16 lg:p-20 relative overflow-hidden shadow-2xl border border-white/5">
           {/* Top subtle glow */}
           <div className="absolute top-0 left-1/2 -translate-x-1/2 w-3/4 h-[300px] bg-[#C8F16B]/[0.03] rounded-full blur-[100px] pointer-events-none"></div>
 
-          {/* Heading */}
-          <div className="text-center mb-16 relative z-10 flex flex-col items-center">
-            <span className="text-[#C8F16B] font-bold text-[10px] uppercase tracking-[0.3em] mb-4">BEYOND CONVERSATION</span>
+          <div className="text-center relative z-10 flex flex-col items-center">
+            <span className="text-[#C8F16B] font-bold text-[10px] uppercase tracking-[0.3em] mb-4">THE NEXT STEP</span>
             <div className="w-12 h-[2px] bg-white/20 mb-8"></div>
             <h2 className="text-4xl md:text-5xl font-medium text-white tracking-tight mb-6">
-              Your own voice AI agent. Your digital edge.
+              From conversation to board-level advice.
             </h2>
-            <p className="text-white/60 text-base max-w-2xl mx-auto leading-relaxed">
-              Take what you experience with Aria and bring it to your own brand.<br className="hidden md:block" />
-              We build custom voice AI agents and websites that work for you — 24/7.
+            <p className="text-white/60 text-base max-w-2xl mx-auto leading-relaxed mb-10">
+              Once Aria has helped you frame the opportunity, the next step is a 30-minute strategic call with Dr. Usman Zafar, who leads every advisory engagement personally.
             </p>
-          </div>
-
-          {/* Features Grid */}
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-8 relative z-10 mb-20 lg:divide-x divide-white/10">
-            {[
-              { icon: MessageCircle, title: "Always available", desc: "Your agent works 24/7, answering questions and capturing opportunities." },
-              { icon: User, title: "Qualified conversations", desc: "Engage the right people, ask the right questions, and pre-qualify leads." },
-              { icon: Calendar, title: "Smart scheduling", desc: "Book calls, manage calendars, and reduce back-and-forth." },
-              { icon: Database, title: "Capture & remember", desc: "Never lose a detail. Your agent remembers and follows up automatically." },
-              { icon: BarChart3, title: "Insights that help", desc: "Get summaries, trends, and insights from every conversation." },
-              { icon: Shield, title: "Your brand, your voice", desc: "Built around your brand identity, tone, and goals — seamlessly." }
-            ].map((f, i) => (
-              <div key={i} className="flex flex-col items-center text-center px-4">
-                <div className="w-14 h-14 rounded-full border border-[#C8F16B]/40 flex items-center justify-center text-[#C8F16B] mb-6 shadow-sm">
-                  <f.icon size={20} strokeWidth={1.5} />
-                </div>
-                <h4 className="text-white font-medium text-sm mb-3">{f.title}</h4>
-                <p className="text-white/50 text-[13px] leading-relaxed max-w-[200px]">
-                  {f.desc}
-                </p>
-              </div>
-            ))}
-          </div>
-
-          {/* Bottom Banner */}
-          <div className="relative z-10 bg-gradient-to-r from-white/[0.02] to-white/[0.05] border border-white/10 rounded-2xl p-6 md:p-8 flex flex-col md:flex-row items-center justify-between gap-6 hover:border-white/20 transition-colors">
-            <div className="flex items-center gap-6">
-               <div className="w-12 h-12 flex-shrink-0 flex items-center justify-center text-[#C8F16B]">
-                 <Sparkles size={32} strokeWidth={1.5} />
-               </div>
-               <div>
-                 <h4 className="text-white font-semibold text-lg mb-1">Custom website + voice AI agent.</h4>
-                 <p className="text-white/60 text-sm">A powerful combination that represents your brand and drives real results.</p>
-               </div>
-            </div>
-            <Link 
+            <Link
               to={'/contact'}
-              className="flex items-center gap-3 bg-[#C8F16B] text-[#0B2625] rounded-full px-8 py-3.5 font-bold hover:bg-white transition-colors whitespace-nowrap flex-shrink-0"
+              className="flex items-center gap-3 bg-[#C8F16B] text-[#0B2625] rounded-full px-8 py-3.5 font-bold hover:bg-white transition-colors whitespace-nowrap"
             >
-               <span>Explore how it works</span>
+               <span>Book a Strategic Call</span>
                <ArrowUpRight size={18} className="mt-0.5" />
             </Link>
           </div>
