@@ -374,7 +374,7 @@ const About: React.FC = () => {
         <section className="px-6 md:px-12 max-w-[1400px] mx-auto mb-16 lg:mb-20">
            <div className="relative w-full h-[480px] lg:h-[620px] rounded-[40px] overflow-hidden shadow-2xl animate-fade-in group">
               <img 
-                  src="https://i.postimg.cc/15P7y1xH/GLY7904-(1).webp" 
+                  src="/images/15P7y1xH.webp" 
                   alt="Dr. Usman Zafar" 
                   className="absolute inset-0 w-full h-full object-cover object-[center_25%] transition-transform duration-[3s] ease-out group-hover:scale-105"
               />
@@ -410,7 +410,7 @@ const About: React.FC = () => {
               <div className="lg:col-span-5 lg:order-2">
                  <div className="relative aspect-[4/5] rounded-[32px] overflow-hidden shadow-2xl group">
                     <img 
-                       src="https://i.postimg.cc/zGTfKh2C/image.png" 
+                       src="/images/zGTfKh2C.webp" 
                        alt="Strategic Consultation" 
                        className="w-full h-full object-cover transition-transform duration-[1.5s] ease-out group-hover:scale-105 grayscale hover:grayscale-0"
                     />

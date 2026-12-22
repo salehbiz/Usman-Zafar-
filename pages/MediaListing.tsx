@@ -3,21 +3,20 @@ import { Link } from 'react-router-dom';
 import { ArrowRight, X, ChevronLeft, ChevronRight, ZoomIn, ImageOff } from 'lucide-react';
 import { MAGAZINE_FEATURES, ANNOUNCEMENTS, PRESS_ARCHIVE } from '../content/media';
 
-// NOTE: Use direct image links that end in .jpg/.png/.webp. 
-// Avoid viewer page links (e.g. postimg.cc/gallery/...) - use the 'Direct Link' option.
-// Further press clippings not in the archive above (hosted on postimg for now).
+// Images are self-hosted under /public.
+// Further press clippings not in the archive above.
 const MEDIA_IMAGES = [
-  { id: 20, src: "https://i.postimg.cc/02VT3qf7/image.png", title: "Qatar Tribune · Seminar on smart cities and e-governance" },
-  { id: 21, src: "https://i.postimg.cc/ZqdXCvhG/image.png", title: "Gulf Times · PEF talk focuses on use of MoI e-services" },
-  { id: 15, src: "https://i.postimg.cc/yNxY5Pck/image.png", title: "mGovernment · by Dr. Usman Zafar, Country Manager, ]init[" },
-  { id: 14, src: "https://i.postimg.cc/VkYN91NZ/image.png", title: "Arabic press · ]init[ presents smart government best practices" },
-  { id: 13, src: "https://i.postimg.cc/kXPG4W3f/image.png", title: "Al Bayan · Dubai Courts eNotary conference under royal patronage" },
-  { id: 12, src: "https://i.postimg.cc/xdpqT7nH/image.png", title: "Arabic press · eNotary conference, 30 May, Dubai" },
-  { id: 16, src: "https://i.postimg.cc/TwW223tS/image.png", title: "Akhbar Al Arab · Al Taqnyah call centre and unified communications solutions" },
-  { id: 8, src: "https://i.postimg.cc/Kz4Fq8XQ/image.png", title: "Gulf Today · Firms join hands to combat e-crime and fraud" },
-  { id: 7, src: "https://i.postimg.cc/FKTNVJBW/image.png", title: "Emarat Al Youm · Cyber Sign fights forgery and supports e-commerce" },
-  { id: 6, src: "https://i.postimg.cc/Mp866wR2/image.png", title: "Al Bayan · ACN: Al Taqnyah launch and View from the Channel" },
-  { id: 5, src: "https://i.postimg.cc/fLgWD07H/image.png", title: "PC Magazine Middle East · ARMS Group launches Al Taqnyah Business Solutions" },
+  { id: 20, src: "/images/02VT3qf7.webp", title: "Qatar Tribune · Seminar on smart cities and e-governance" },
+  { id: 21, src: "/images/ZqdXCvhG.webp", title: "Gulf Times · PEF talk focuses on use of MoI e-services" },
+  { id: 15, src: "/images/yNxY5Pck.webp", title: "mGovernment · by Dr. Usman Zafar, Country Manager, ]init[" },
+  { id: 14, src: "/images/VkYN91NZ.webp", title: "Arabic press · ]init[ presents smart government best practices" },
+  { id: 13, src: "/images/kXPG4W3f.webp", title: "Al Bayan · Dubai Courts eNotary conference under royal patronage" },
+  { id: 12, src: "/images/xdpqT7nH.webp", title: "Arabic press · eNotary conference, 30 May, Dubai" },
+  { id: 16, src: "/images/TwW223tS.webp", title: "Akhbar Al Arab · Al Taqnyah call centre and unified communications solutions" },
+  { id: 8, src: "/images/Kz4Fq8XQ.webp", title: "Gulf Today · Firms join hands to combat e-crime and fraud" },
+  { id: 7, src: "/images/FKTNVJBW.webp", title: "Emarat Al Youm · Cyber Sign fights forgery and supports e-commerce" },
+  { id: 6, src: "/images/Mp866wR2.webp", title: "Al Bayan · ACN: Al Taqnyah launch and View from the Channel" },
+  { id: 5, src: "/images/fLgWD07H.webp", title: "PC Magazine Middle East · ARMS Group launches Al Taqnyah Business Solutions" },
 ];
 
 // Everything the lightbox can show, in page order.

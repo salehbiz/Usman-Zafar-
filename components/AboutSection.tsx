@@ -79,7 +79,7 @@ const AboutSection: React.FC = () => {
                className="relative h-[400px] lg:h-[550px] w-full rounded-[40px] overflow-hidden shadow-2xl group/image order-1 lg:order-2"
              >
                 <img 
-                   src="https://i.postimg.cc/fL2yM3d4/image.png" 
+                   src="/images/fL2yM3d4.webp" 
                    alt="Dr. Usman Zafar" 
                    className="w-full h-full object-cover object-top transition-transform duration-[1.5s] ease-out group-hover/image:scale-[1.03]"
                 />
