@@ -30,7 +30,7 @@ const CONTRASTS = [
 ];
 
 const PROOF = [
-  { value: '30+', label: 'board engagements' },
+  { value: '60+', label: 'board engagements' },
   { value: '100+', label: 'transformation programmes' },
   { value: '20+', label: 'years advising governments' },
   { value: '3', label: 'published books' },
