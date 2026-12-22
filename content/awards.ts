@@ -37,16 +37,12 @@ export const INTERNATIONAL_HONOURS: AwardItem[] = [
   { year: 'Aug 2024', title: 'Guest of Honour & Keynote Speaker', issuer: 'International Prime Awards Africa 2024 · Dubai', description: 'Distinguished guest and keynote at the Africa edition of the awards.', image: img('honour-03') },
   { year: 'Feb 2024', title: 'Lifetime Achievement Award nominee', issuer: 'Global.INC · Night of Stars, Ahmedabad', description: 'Nominated at the Global.INC Lifetime Achievement Awards gala.', image: img('honour-04') },
   { year: 'Feb 2024', title: 'Certificate of Nomination · Business Excellence Award', issuer: 'Global.INC · Night of the Stars, Ahmedabad', description: 'Nominated for exceptional leadership impact and outstanding professional performance.', image: img('honour-05') },
-  { year: 'Nov 2022', title: 'Lifetime Achievement Award in Business Development', issuer: 'PACI Summits · Sustainability & Investment Summit, Seychelles', description: 'Invited as VIP guest to receive the award, under the patronage of the President of the Seychelles.', image: img('honour-06') },
   { year: '2022', title: 'Business Excellence Award', issuer: 'Baloch Royals Investment · Investors Meetup, Dubai', description: 'Recognised at the Investors Meetup & Business Excellence Awards.', image: img('honour-07') },
-  { year: 'Apr 2021', title: 'Doctorate of Excellence', issuer: 'ICONS Films & Awards · Dubai', description: 'Conferred at the ICONS awards ceremony in Dubai.', image: img('honour-08') },
-  { year: 'Mar 2021', title: 'Innovation in Public Sector Award', issuer: 'International Innovation & Wisdom Awards (IIAWA) · Dubai', description: 'Presented at Address Dubai Marina, 31 March 2021.', image: img('honour-09') },
   { year: '2021', title: 'International Humanitarian Award', issuer: 'Moyurpongkhi Foundation · Bangladesh', description: 'For outstanding contribution to humanity work and social service.', image: img('honour-10') },
 ];
 
 export const CERTIFICATES: AwardItem[] = [
   { year: '2024', issuer: 'Federal Authority for Identity, Citizenship, Customs & Port Security', title: 'Certificate of Appreciation · Zero Bureaucracy Charter review', description: '', image: img('cert-01') },
-  { year: '2023', issuer: 'European International University, Paris', title: 'Professional Doctorate in International Trade & Business: acceptance letter', description: '', image: img('cert-02') },
   { year: '2023', issuer: 'Higher Colleges of Technology · Innovation Month', title: 'Appreciation · Expert talk on Technology Transformation & Future Smart Cities', description: '', image: img('cert-03') },
   { year: '2022', issuer: 'Higher Colleges of Technology', title: 'Certificate of Appreciation · Industry Advisory Committee Member', description: '', image: img('cert-04') },
   { year: '2021', issuer: 'Higher Colleges of Technology', title: 'Certificate of Appreciation · Industry Advisory Committee, 2020–2021', description: '', image: img('cert-05') },
