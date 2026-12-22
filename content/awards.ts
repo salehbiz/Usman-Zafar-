@@ -50,7 +50,6 @@ export const CERTIFICATES: AwardItem[] = [
   { year: '2019', issuer: '51 Most Impactful Smart Cities Leaders', title: 'Recognised among the world’s top smart cities leaders', description: '', image: img('cert-07') },
   { year: '2019', issuer: 'GCC Leadership Awards', title: 'Young Achiever Award', description: '', image: img('cert-08') },
   { year: '2019', issuer: '8th International Smart City Conference & Expo', title: 'Smart City Expo Award · Leading Smart City Expert in the Region', description: '', image: img('cert-09') },
-  { year: 'Honoris causa', issuer: 'European Digital University (USA)', title: 'Doctor of Excellence · 4th Industrial Revolution Evangelist', description: '', image: img('cert-10') },
   { year: '2018', issuer: 'Locus Chain Foundation', title: 'Appreciation · Launch of the Locus Chain Foundation, Dubai World Trade Centre', description: '', image: img('cert-11') },
   { year: '2017', issuer: 'Al Ain SME Forum & Exhibition', title: 'Certificate of Appreciation', description: '', image: img('cert-12') },
   { year: '2015', issuer: 'Pakistan Engineers Forum, Qatar', title: 'Certificate of Appreciation · Keynote, Seminar on Smart Cities e-Governance', description: '', image: img('cert-13') },

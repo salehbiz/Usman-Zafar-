@@ -53,7 +53,7 @@ const AwardsListing: React.FC = () => {
             </h1>
             
             <p className="text-xl text-[#F3F6F4]/80 font-light max-w-2xl mx-auto leading-relaxed">
-                Global recognition for leadership, innovation and impact across technology, governance and business: 24 awards and honours and 23 certificates since 2004.
+                Global recognition for leadership, innovation and impact across technology, governance and business: 24 awards and honours and 22 certificates since 2004.
             </p>
         </div>
       </section>
