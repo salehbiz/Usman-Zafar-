@@ -5,7 +5,7 @@ const content = {
   id: 'enterprise-advisory',
   title: 'Enterprise Full-Spectrum Board Advisory',
   subtitle: 'Premium full-scale engagement designed for enterprises requiring complete market acceleration and ecosystem development.',
-  heroImage: 'https://i.postimg.cc/xjRrkZYh/image.png',
+  heroImage: '/images/xjRrkZYh.webp',
   sections: [
     {
       title: 'Engagement Fee',

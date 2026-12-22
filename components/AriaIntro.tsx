@@ -69,7 +69,7 @@ const AriaIntro: React.FC = () => {
 
            <div className="relative w-[300px] md:w-[400px] aspect-[4/5] rounded-[32px] overflow-hidden z-10 shadow-2xl">
               <img 
-                src="https://i.postimg.cc/d1n8ff2V/aria.png" 
+                src="/images/d1n8ff2V.webp" 
                 alt="Aria AI Assistant"
                 className="absolute inset-0 w-full h-full object-cover transition-transform duration-[4s] ease-out hover:scale-105"
               />

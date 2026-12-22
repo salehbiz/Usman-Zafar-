@@ -78,7 +78,7 @@ const Aria: React.FC = () => {
               <div className="absolute inset-0 pointer-events-none opacity-30" style={{ background: 'radial-gradient(circle at 50% 50%, rgba(200, 241, 107, 0.4) 0%, transparent 70%)' }}></div>
               
               <img 
-                src="https://i.postimg.cc/d1n8ff2V/aria.png" 
+                src="/images/d1n8ff2V.webp" 
                 alt="Aria AI Assistant" 
                 className="absolute inset-0 w-full h-full object-cover transition-transform duration-[4s] ease-out group-hover:scale-105 opacity-90"
               />
@@ -207,7 +207,7 @@ const Aria: React.FC = () => {
             <div className="absolute inset-0 pointer-events-none opacity-40" style={{ background: 'radial-gradient(circle at 70% 40%, rgba(200, 241, 107, 0.3) 0%, transparent 60%)' }}></div>
             
             <img 
-              src="https://i.postimg.cc/d1n8ff2V/aria.png" 
+              src="/images/d1n8ff2V.webp" 
               alt="Aria AI Assistant" 
               className="absolute right-[-5%] bottom-0 h-full w-auto object-cover object-right opacity-90 transition-transform duration-700 hover:scale-105"
             />

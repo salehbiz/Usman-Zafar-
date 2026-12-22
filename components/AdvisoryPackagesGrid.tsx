@@ -6,25 +6,25 @@ const ADVISORY_PACKAGES = [
   {
     title: "Essential Market Entry Advisory",
     desc: "Light-touch entry strategy for companies entering MENA/GCC with structured support and initial network access.",
-    image: "https://i.postimg.cc/ZR8ZnKK5/image.png",
+    image: "/images/ZR8ZnKK5.webp",
     path: "/essential-market-entry"
   },
   {
     title: "Growth Acceleration Advisory",
     desc: "Scaling-focused advisory with deeper business development, partnerships, and execution support.",
-    image: "https://i.postimg.cc/QCLMHy3J/image.png",
+    image: "/images/QCLMHy3J.webp",
     path: "/growth-acceleration"
   },
   {
     title: "Premium Strategic Advisory",
     desc: "High-impact advisory with C-level access, project execution, and regional expansion strategy.",
-    image: "https://i.postimg.cc/wxhqwFzV/image.png",
+    image: "/images/wxhqwFzV.webp",
     path: "/premium-strategic"
   },
   {
     title: "Enterprise Full-Spectrum Board Advisory",
     desc: "Full-scale advisory for large enterprises including policy, PPP ecosystems, and global expansion.",
-    image: "https://i.postimg.cc/xjRrkZYh/image.png",
+    image: "/images/xjRrkZYh.webp",
     path: "/enterprise-advisory"
   }
 ];
