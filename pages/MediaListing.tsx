@@ -5,38 +5,19 @@ import { MAGAZINE_FEATURES, ANNOUNCEMENTS, PRESS_ARCHIVE } from '../content/medi
 
 // NOTE: Use direct image links that end in .jpg/.png/.webp. 
 // Avoid viewer page links (e.g. postimg.cc/gallery/...) - use the 'Direct Link' option.
+// Further press clippings not in the archive above (hosted on postimg for now).
 const MEDIA_IMAGES = [
-  { id: 1, src: "https://i.postimg.cc/ncjKrK2M/CX1-(1).png", title: "Media Feature 1" },
-  { id: 2, src: "https://i.postimg.cc/3RfpJWDk/CX2-(1).png", title: "Media Feature 2" },
-  { id: 3, src: "https://i.postimg.cc/RhjHK8dR/CX3_(1).png", title: "Media Feature 3" },
-  { id: 4, src: "https://i.postimg.cc/TPC5ChQv/CX4-(1).png", title: "Media Feature 4" },
-  { id: 5, src: "https://i.postimg.cc/fLgWD07H/image.png", title: "Media Feature 5" },
-  { id: 6, src: "https://i.postimg.cc/Mp866wR2/image.png", title: "Media Feature 6" },
-  { id: 7, src: "https://i.postimg.cc/FKTNVJBW/image.png", title: "Media Feature 7" },
-  { id: 8, src: "https://i.postimg.cc/Kz4Fq8XQ/image.png", title: "Media Feature 8" },
-  { id: 9, src: "https://i.postimg.cc/tRZn7X1Z/image.png", title: "Media Feature 9" },
-  { id: 10, src: "https://i.postimg.cc/8PLFBtBX/image.png", title: "Media Feature 10" },
-  { id: 11, src: "https://i.postimg.cc/QdbHvCzP/image.png", title: "Media Feature 11" },
-  { id: 12, src: "https://i.postimg.cc/xdpqT7nH/image.png", title: "Media Feature 12" },
-  { id: 13, src: "https://i.postimg.cc/kXPG4W3f/image.png", title: "Media Feature 13" },
-  { id: 14, src: "https://i.postimg.cc/VkYN91NZ/image.png", title: "Media Feature 14" },
-  { id: 15, src: "https://i.postimg.cc/yNxY5Pck/image.png", title: "Media Feature 15" },
-  { id: 16, src: "https://i.postimg.cc/TwW223tS/image.png", title: "Media Feature 16" },
-  { id: 17, src: "https://i.postimg.cc/8PLFBtBX/image.png", title: "Media Feature 17" },
-  { id: 18, src: "https://i.postimg.cc/rpDMgp2g/image.png", title: "Media Feature 18" },
-  { id: 19, src: "https://i.postimg.cc/QtLGbkbt/image.png", title: "Media Feature 19" },
-  { id: 20, src: "https://i.postimg.cc/02VT3qf7/image.png", title: "Media Feature 20" },
-  { id: 21, src: "https://i.postimg.cc/ZqdXCvhG/image.png", title: "Media Feature 21" },
-  { id: 22, src: "https://i.postimg.cc/J01F6TBM/image.png", title: "Media Feature 22" },
-  { id: 23, src: "https://i.postimg.cc/VLkTXV8g/image.png", title: "Media Feature 23" },
-  { id: 24, src: "https://i.postimg.cc/Y0ndXtHh/image.png", title: "Media Feature 24" },
-  { id: 25, src: "https://i.postimg.cc/TYskg20q/image.png", title: "Media Feature 25" },
-  { id: 26, src: "https://i.postimg.cc/Mpj9Dkry/image.png", title: "Media Feature 26" },
-  { id: 27, src: "https://i.postimg.cc/pXgSCtZ1/image.png", title: "Media Feature 27" },
-  { id: 28, src: "https://i.postimg.cc/85pNDmYX/image.png", title: "Media Feature 28" },
-  { id: 29, src: "https://i.postimg.cc/NfHh3nM5/image.png", title: "Media Feature 29" },
-  { id: 30, src: "https://i.postimg.cc/QtLGbkbt/image.png", title: "Media Feature 30" },
-  { id: 31, src: "https://i.postimg.cc/SRJsMGQZ/image.png", title: "Media Feature 31" },
+  { id: 20, src: "https://i.postimg.cc/02VT3qf7/image.png", title: "Qatar Tribune · Seminar on smart cities and e-governance" },
+  { id: 21, src: "https://i.postimg.cc/ZqdXCvhG/image.png", title: "Gulf Times · PEF talk focuses on use of MoI e-services" },
+  { id: 15, src: "https://i.postimg.cc/yNxY5Pck/image.png", title: "mGovernment · by Dr. Usman Zafar, Country Manager, ]init[" },
+  { id: 14, src: "https://i.postimg.cc/VkYN91NZ/image.png", title: "Arabic press · ]init[ presents smart government best practices" },
+  { id: 13, src: "https://i.postimg.cc/kXPG4W3f/image.png", title: "Al Bayan · Dubai Courts eNotary conference under royal patronage" },
+  { id: 12, src: "https://i.postimg.cc/xdpqT7nH/image.png", title: "Arabic press · eNotary conference, 30 May, Dubai" },
+  { id: 16, src: "https://i.postimg.cc/TwW223tS/image.png", title: "Akhbar Al Arab · Al Taqnyah call centre and unified communications solutions" },
+  { id: 8, src: "https://i.postimg.cc/Kz4Fq8XQ/image.png", title: "Gulf Today · Firms join hands to combat e-crime and fraud" },
+  { id: 7, src: "https://i.postimg.cc/FKTNVJBW/image.png", title: "Emarat Al Youm · Cyber Sign fights forgery and supports e-commerce" },
+  { id: 6, src: "https://i.postimg.cc/Mp866wR2/image.png", title: "Al Bayan · ACN: Al Taqnyah launch and View from the Channel" },
+  { id: 5, src: "https://i.postimg.cc/fLgWD07H/image.png", title: "PC Magazine Middle East · ARMS Group launches Al Taqnyah Business Solutions" },
 ];
 
 // Everything the lightbox can show, in page order.
@@ -141,10 +122,10 @@ const MediaListing: React.FC = () => {
     <div className="bg-[#F6F5EF] min-h-screen font-sans text-[#124442] selection:bg-[#C8F16B] selection:text-[#0B1F1C]">
       
       {/* 1. HERO SECTION */}
-      <section className="relative w-full h-[60vh] min-h-[500px] flex items-end justify-start overflow-hidden bg-[#0B1F1C]">
+      <section className="relative w-full min-h-[640px] md:min-h-[560px] md:h-[60vh] flex items-end justify-start overflow-hidden bg-[#0B1F1C]">
         {/* Background Image with Blur */}
         <img 
-          src={MEDIA_IMAGES[26].src} 
+          src="/media/feature-2.webp" 
           alt="Media Background" 
           className="absolute inset-0 w-full h-full object-cover opacity-40 blur-sm scale-105"
         />
@@ -171,6 +152,14 @@ const MediaListing: React.FC = () => {
           <p className="text-xl text-[#F3F6F4]/80 font-light max-w-2xl leading-relaxed">
             Magazine features, interviews and two decades of press coverage, from 2005 to today.
           </p>
+          <div className="mt-8 grid grid-cols-3 gap-4 max-w-xl">
+            {[['4', 'magazine features in 2026'], [String(PRESS_ARCHIVE.length), 'press articles since 2005'], ['100+', 'international keynotes']].map(([v, l]) => (
+              <div key={l}>
+                <p className="text-2xl md:text-3xl font-semibold text-[#C8F16B] tracking-tight">{v}</p>
+                <p className="text-xs md:text-sm text-white/70 leading-snug">{l}</p>
+              </div>
+            ))}
+          </div>
         </div>
       </section>
 
@@ -249,7 +238,7 @@ const MediaListing: React.FC = () => {
           
           <div className="flex items-center gap-3 mb-12">
              <div className="w-8 h-[2px] bg-[#124442]"></div>
-             <h2 className="text-[#124442] font-semibold text-2xl tracking-tight">Photo gallery</h2>
+             <h2 className="text-[#124442] font-semibold text-2xl tracking-tight">More press clippings</h2>
           </div>
 
           <div className="columns-1 md:columns-2 xl:columns-3 gap-8 space-y-8">
@@ -269,13 +258,13 @@ const MediaListing: React.FC = () => {
 
          <div className="max-w-[1400px] mx-auto flex flex-col md:flex-row items-center justify-between gap-6 relative z-10">
             <p className="text-xl md:text-2xl font-medium text-white tracking-tight">
-               For media inquiries, reach out anytime.
+               Interviews, expert commentary and speaking requests.
             </p>
             <Link 
                to={'/contact'}
                className="px-8 py-3 bg-[#C8F16B] text-[#0B1F1C] rounded-full font-bold text-sm hover:bg-white transition-all duration-300 shadow-lg shadow-[#C8F16B]/20 flex items-center gap-2"
             >
-               Contact Team <ArrowRight size={16} />
+               Request an Interview <ArrowRight size={16} />
             </Link>
          </div>
       </section>

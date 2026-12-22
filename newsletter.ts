@@ -7,7 +7,7 @@ export const NEWSLETTER = {
   path: '/execution-brief',
   tagline: 'One idea, three board questions and the execution gaps in AI, cities and digital sovereignty.',
   frequency: 'Weekly, every Friday',
-  subscribers: '2,600+',
+  subscribers: '2,700+',
   linkedinUrl: 'https://www.linkedin.com/newsletters/7537156468182118400/',
   senderEmail: 'advisor@usmanzafar.com',
   KIT_FORM_ID: '10357810', // Kit form "The Execution Brief"
