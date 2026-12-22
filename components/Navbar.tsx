@@ -64,6 +64,7 @@ const Navbar: React.FC = () => {
           <NavLink to="/board-advisory" className={getNavLinkClass}>Board Advisory</NavLink>
           <NavLink to="/services" className={getNavLinkClass}>Services</NavLink>
           <NavLink to="/keynotes" className={getNavLinkClass}>Keynotes</NavLink>
+          <NavLink to="/awards" className={getNavLinkClass}>Awards</NavLink>
         </div>
 
         {/* CENTER LOGO */}
