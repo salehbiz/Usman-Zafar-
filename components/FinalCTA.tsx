@@ -62,7 +62,7 @@ const FinalCTA: React.FC = () => {
                 <div className="hidden md:block w-1 h-1 bg-[#C8F16B]/30 rounded-full"></div>
                 <div className="flex items-center gap-2">
                     <Globe size={16} className="text-[#C8F16B]" />
-                    <span>MENA • APAC • Europe</span>
+                    <span>Global Reach</span>
                 </div>
                 <div className="hidden md:block w-1 h-1 bg-[#C8F16B]/30 rounded-full"></div>
                 <div className="flex items-center gap-2">

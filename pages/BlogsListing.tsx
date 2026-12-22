@@ -44,13 +44,11 @@ const BlogsListing: React.FC = () => {
                         decoding="async"
                         className="max-w-full max-h-full object-contain transition-transform duration-700 group-hover:scale-102"
                      />
-                     <div className="absolute top-4 left-4 bg-white/90 backdrop-blur-sm px-3 py-1 rounded-full shadow-sm">
-                        <span className="text-[#124442] text-[10px] font-bold uppercase tracking-widest">{article.category}</span>
-                     </div>
                   </div>
 
                   <div className="flex flex-col flex-grow">
-                     <div className="flex items-center gap-4 text-[#124442]/40 text-xs font-medium mb-3">
+                     <div className="flex flex-wrap items-center gap-3 text-[#124442]/40 text-xs font-medium mb-3">
+                        <span className="text-[#124442] font-bold uppercase tracking-widest text-[10px] bg-[#124442]/5 px-2.5 py-1 rounded-full">{article.category}</span>
                         <span className="flex items-center gap-1.5"><Calendar size={12} /> {article.date}</span>
                         <span className="flex items-center gap-1.5"><Clock size={12} /> {article.readTime}</span>
                      </div>

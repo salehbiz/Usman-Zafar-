@@ -4,7 +4,7 @@ import AdvisoryDetail from './AdvisoryDetail';
 const content = {
   id: 'essential-market-entry',
   title: 'Essential Market Entry Advisory',
-  subtitle: 'Light-touch board-level support for companies entering MENA/GCC. Ideal for early-stage firms needing structured market entry and initial network access.',
+  subtitle: 'Light-touch board-level support for companies entering a new market. Ideal for early-stage firms needing structured market entry and initial network access.',
   heroImage: 'https://i.postimg.cc/ZR8ZnKK5/image.png',
   sections: [
     {
@@ -20,7 +20,7 @@ const content = {
         'Provide up to 5 key account introductions per month (enterprises, universities, government bodies)',
         'High-level channel partner identification guidance',
         'Basic investor mapping',
-        '1–2 warm introductions to regional funds'
+        '1–2 warm introductions to relevant investment funds'
       ]
     },
     {

@@ -1,5 +1,6 @@
 import React, { useEffect } from 'react';
 import { Clock, Zap, ShieldCheck, ArrowRight, Lock, CheckCircle2 } from 'lucide-react';
+import EnquiryForm from '../components/EnquiryForm';
 
 const Contact: React.FC = () => {
   useEffect(() => {
@@ -28,7 +29,7 @@ const Contact: React.FC = () => {
            Ready to Transform <br/> Your Business?
         </h1>
         <p className="text-xl text-[#124442]/70 max-w-2xl mx-auto mb-16 font-light animate-slide-up-fade" style={{ animationDelay: '0.1s' }}>
-           Schedule a strategy call to discuss how we can help you achieve your goals and unlock your full potential.
+           Book a 30-minute strategic call with Dr. Usman Zafar to discuss your market entry, board or growth plans.
         </p>
 
         {/* Feature Cards - Dark Mode */}
@@ -39,7 +40,7 @@ const Contact: React.FC = () => {
               <div className="w-12 h-12 rounded-xl bg-[#C8F16B] flex items-center justify-center text-[#124442] mb-6 shadow-lg shadow-[#C8F16B]/20 shrink-0">
                  <Clock size={24} />
               </div>
-              <h3 className="text-white text-xl font-bold mb-3">15-Minute Session</h3>
+              <h3 className="text-white text-xl font-bold mb-3">30-Minute Session</h3>
               <p className="text-[#F6F5EF]/70 leading-relaxed text-sm">
                  Focused consultation tailored to your specific needs and challenges.
               </p>
@@ -52,7 +53,7 @@ const Contact: React.FC = () => {
               </div>
               <h3 className="text-white text-xl font-bold mb-3">Expert Guidance</h3>
               <p className="text-[#F6F5EF]/70 leading-relaxed text-sm">
-                 Get actionable insights from industry professionals with proven results.
+                 Get actionable insights directly from Dr. Zafar, drawn from 25+ years of delivery.
               </p>
            </div>
 
@@ -89,6 +90,7 @@ const Contact: React.FC = () => {
            </div>
         </div>
 
+        <EnquiryForm />
       </div>
     </div>
   );
