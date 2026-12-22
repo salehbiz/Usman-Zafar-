@@ -14,12 +14,14 @@ const TESTIMONIALS: Testimonial[] = [
   {
     text: "As the organizer of Crush the Chaos (Blu Pitt, Inc. monthly event), I genuinely enjoyed having Dr. Usman Zafar, as one of our featured speakers. What I appreciated most about Dr. Zafar wasn’t just his impressive background—it was the clarity and authenticity he brought to the conversation. His session, AI for Professional Services, wasn’t theoretical or abstract. It was grounded, strategic, and highly relevant. His perspective on the Middle East’s growth opportunities—and the importance of having a precise strategy to truly capitalize on them—really resonated with us. You could feel the impact of his presentation. We weren’t just listening, we were reflecting. I personally walked away with valuable insights. Dr. Zafar has a way of simplifying complex digital transformation and AI strategies into practical direction that leaders can actually act on. We’re truly grateful he shared his expertise with our community, and I would highly recommend him to any organization looking for strategic clarity in today’s fast-moving, AI-driven landscape.",
     name: "Phillip Brown",
+    image: "/testimonials/phillip-brown.jpg",
     role: "Clarity PPM Expert | Founder of Blu Pitt",
     linkedinUrl: "https://www.linkedin.com/in/phillipjbrown/"
   },
   {
     text: "Transformative leaders who genuinely understand both technology and global markets are rare - Dr. Usman Zafar exemplifies this exceptional combination. As a fellow Board Member at Bizmoni, I've witnessed firsthand how his strategic vision consistently translates into actionable growth opportunities across international markets. What distinguishes Dr. Zafar is his unique talent for unlocking market potential through digital transformation. His expertise in guiding organizations through complex technological landscapes has proven invaluable for companies seeking to expand into Dubai and broader Middle East markets. His recent appointments to multiple advisory boards, including Bizmoni and X0PA AI, reflect the high demand for his strategic insights in AI-powered solutions and global expansion strategies. Throughout our collaboration, his deep understanding of international business development consistently delivers actionable pathways for growth. Dr. Zafar's approach combines technological innovation with practical market expertise, particularly in navigating the complexities of MENA operations. His leadership in fostering international partnerships and driving digital transformation initiatives sets him apart as a true catalyst for organizational growth. For organizations seeking to expand their global footprint while leveraging cutting-edge technology, Dr. Zafar stands out as an exceptional strategist and advisor. His proven track record in unlocking market potential makes him an invaluable asset to forward-thinking companies.",
     name: "Martin Moser",
+    image: "/testimonials/martin-moser.jpg",
     role: "Executive Leader & Board Advisor",
     company: "Bizmoni",
     linkedinUrl: "https://www.linkedin.com/in/moserma/"
@@ -27,6 +29,7 @@ const TESTIMONIALS: Testimonial[] = [
   {
     text: "Dr. Usman Zafar is an outstanding person and expert. I have the privilege to work with him under my leadership. He never stops surprising me in every positive way with his knowledge and drive. He is a must to have in every team.",
     name: "Jose Graca",
+    image: "/testimonials/jose-graca.jpg",
     role: "CEO, Chairman, Founder",
     company: "Bizmoni",
     linkedinUrl: "https://www.linkedin.com/in/josegraca/"
@@ -34,12 +37,14 @@ const TESTIMONIALS: Testimonial[] = [
   {
     text: "Usman is a trailblazer in the technology market and a prominent speaker in such tech conferences. @bizmoni I'm proud to be in the same team as an advisory board member.",
     name: "Frando Sarmiento",
+    image: "/testimonials/frando-sarmiento.jpg",
     role: "Executive Director",
     linkedinUrl: "https://www.linkedin.com/in/frando-sarmiento-69916a7/"
   },
   {
     text: "I'm pleased to recommend Usman for his professional experience working with investors, entrepreneurs and global multidisciplinary technology teams. When I joined Bizmoni's board of directors, he was one of the first staff colleagues to support me with directions to meet our strategic objectives worldwide. He is a great business and technical leader.",
     name: "Rodrigo Rivera Vidal",
+    image: "/testimonials/rodrigo-rivera-vidal.jpg",
     role: "C-Level Executive | Industry Scientist",
     company: "Bizmoni",
     linkedinUrl: "https://www.linkedin.com/in/rodrigoriveravidal/"
@@ -47,31 +52,71 @@ const TESTIMONIALS: Testimonial[] = [
   {
     text: "I highly recommend Dr. Usman for his exceptional guidance and support. As I am in the process of settling in Dubai, Dr. Usman provided invaluable advice that made the transition smooth and stress-free. His deep knowledge of the city and its intricacies, combined with his willingness to help, truly set him apart. Whether you're new to Dubai or looking to expand your network, Dr. Usman is a fantastic resource and an excellent mentor.",
     name: "Faisal H. Nathoka",
+    image: "/testimonials/faisal-h-nathoka.jpg",
     role: "Real Estate Consultant | Board Member PAK-UK Business Council",
     linkedinUrl: "https://www.linkedin.com/in/faisalnathoka/"
   },
   {
     text: "I'm delighted to recommend Dr. Usman Zafar, a distinguished figure in the field of technology and global infrastructure development. It has been my pleasure working with Dr. Zafar on various projects. Dr. Zafar's leadership as an entrepreneur, international speaker and C-level business leader has consistently driven transformative projects forward. His visionary approach and unwavering dedication make him an invaluable asset in any professional setting. We are still working on mega projects around PPP and BOT at WBH and I am certain that Dr. Zafar will uphold the standard of delivery like he already has for the past two decades.",
     name: "Owais Iqbal",
+    image: "/testimonials/owais-iqbal.jpg",
     role: "Real Estate, Tech & Business Value Creation",
     linkedinUrl: "https://www.linkedin.com/in/owaisiqball/"
   },
   {
     text: "Dr Usman has been our advisor screening potential business partners in UAE region and facilitating relevant links to other clients throughout Europe via the DUC network and associates. Dr Usman has been very professional in all aspects and he has contributed several key connections from which we have benefited. Above all Dr Usman is friendly and competent which ensures the best atmosphere for business discussions and negotiations.",
     name: "Thomas Cort Hansen",
+    image: "/testimonials/thomas-cort-hansen.jpg",
     role: "E-commerce & Logistics AI Specialist",
     linkedinUrl: "https://www.linkedin.com/in/thomascorthansen/"
   },
   {
     text: "It is a pleasure to work with Dr Usman, a world class professional in ecommerce. I have been working with him just for a few months and already we are meeting with C level officers in large Corporates and Governments and enjoying commercial contracts in Governments and commercial discussions in other countries which Dr Usman has instigated.",
     name: "Jonny Holden",
+    image: "/testimonials/jonny-holden.jpg",
     role: "Vice President - Strategic Partnerships"
   },
   {
     text: "I have known Dr. Usman for more than 2 years now and one of the ways to describe him would be very talented, practical and smart person who has lots of connections globally. Dr. Usman will never stop to surprise me with his ability to take complex project and problems and come up with easy and cost effective solutions. He is definitely someone everyone would like to know and become friends with. Very proud and fortunate that I had the chance to work with him.",
     name: "Jaber AL Lamki",
+    image: "/testimonials/jaber-al-lamki.jpg",
     role: "Senior Strategic Communication Advisor",
     linkedinUrl: "https://www.linkedin.com/in/jaber-al-lamki-40196622/"
+  },
+  {
+    text: "I had the pleasure to work with Dr. Usman for almost 3 years and I found him a very detail-oriented Managing Director. He is a top level executive with exceptional drive, focus for delivering results and always a positive and constructive predisposition. I am impressed by his relentless energy and the high integrity with which he deals with people. During the period that I worked with Dr. Usman the business delivered on its objectives, bringing significant growth and bottom-line improvement. Dr. Usman was forever looking into the future, using his deep understanding of e-Government, e-services and eTransformation to formulate strategies which kept the company one step ahead in the market.",
+    name: "Atiq Rehman",
+    image: "/testimonials/atiq-rehman.jpg",
+    role: "Technical Program Manager | AI Transformation",
+    linkedinUrl: "https://www.linkedin.com/in/attiqq/"
+  },
+  {
+    text: "Doing business with Usman is rewarding and enjoyable. Usman's knowledge of e-commerce reflects his PhD credentials. He successfully applies this wisdom to real business scenarios and with his wide and valuable network of contacts Usman provides real value to companies seeking to set up in the Middle East. He is able to influence at Board level and beyond with great results. His strong presentation skills are evident when he speaks at conferences.",
+    name: "Simon Instone",
+    image: "/testimonials/simon-instone.jpg",
+    role: "Business Partner",
+    linkedinUrl: "https://www.linkedin.com/in/simoninstone/"
+  },
+  {
+    text: "Dr. Usman is an objective and proactive business leader and entrepreneur in positioning businesses ahead of the competition. He is also successful in the boardroom with technology partners. He has always been a great motivator and visionary for Al Taqnyah, cheerful in any situation and turning everything into success. His reflections on his bigger plans for the business inspired me to join Al Taqnyah. It has been a great experience and I look forward to his continued strategic guidance.",
+    name: "Manoj Tilwani",
+    image: "/testimonials/manoj-tilwani.jpg",
+    role: "Technology Business Leader | Strategic Alliances",
+    linkedinUrl: "https://www.linkedin.com/in/manojtilwani/"
+  },
+  {
+    text: "Dr. Usman is a very creative, talented and smart team leader. He is a perfect lecturer and a professional consultant and trainer. Dr. Usman is a competent and hard-working researcher.",
+    name: "Mohamed Noureldin A. Abdelhakim, PhD",
+    image: "/testimonials/mohamed-noureldin-abdelhakim.jpg",
+    role: "Professor of Business and Informatics",
+    linkedinUrl: "https://www.linkedin.com/in/mohamed-noureldin-a-abdelhakim-phd-36024014/"
+  },
+  {
+    text: "Dr. Usman is a very knowledgeable person with a very attractive and dynamic character. It is a real pleasure to work with him, especially when it comes to exploring new business ideas. He exploits opportunities in a very efficient way to improve business outcomes for himself as well as for his business partners.",
+    name: "Idrees Mustafa, PMP",
+    image: "/testimonials/idrees-mustafa.jpg",
+    role: "Retail Manager, Qatar Fuel (WOQOD)",
+    linkedinUrl: "https://www.linkedin.com/in/idrees-mustafa-pmp-15991621/"
   }
 ];
 
