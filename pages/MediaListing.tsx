@@ -1,6 +1,7 @@
 import React, { useState, useEffect, useCallback } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, X, ChevronLeft, ChevronRight, ZoomIn, ImageOff } from 'lucide-react';
+import { MAGAZINE_FEATURES, ANNOUNCEMENTS, PRESS_ARCHIVE } from '../content/media';
 
 // NOTE: Use direct image links that end in .jpg/.png/.webp. 
 // Avoid viewer page links (e.g. postimg.cc/gallery/...) - use the 'Direct Link' option.
@@ -37,6 +38,17 @@ const MEDIA_IMAGES = [
   { id: 30, src: "https://i.postimg.cc/QtLGbkbt/image.png", title: "Media Feature 30" },
   { id: 31, src: "https://i.postimg.cc/SRJsMGQZ/image.png", title: "Media Feature 31" },
 ];
+
+// Everything the lightbox can show, in page order.
+const ALL_MEDIA = [
+  ...MAGAZINE_FEATURES.map(f => ({ src: f.image, title: `${f.outlet} · ${f.title}` })),
+  ...ANNOUNCEMENTS.map(a => ({ src: a.image, title: `${a.outlet} · ${a.title}` })),
+  ...PRESS_ARCHIVE.map(a => ({ src: a.image, title: `${a.outlet} · ${a.date}` })),
+  ...MEDIA_IMAGES.map(m => ({ src: m.src, title: m.title })),
+];
+const ANN_OFFSET = MAGAZINE_FEATURES.length;
+const PRESS_OFFSET = ANN_OFFSET + ANNOUNCEMENTS.length;
+const GALLERY_OFFSET = PRESS_OFFSET + PRESS_ARCHIVE.length;
 
 interface MediaCardProps {
   item: typeof MEDIA_IMAGES[0];
@@ -98,13 +110,13 @@ const MediaListing: React.FC = () => {
   // Lightbox Navigation Logic
   const nextImage = useCallback(() => {
     if (lightboxIndex !== null) {
-      setLightboxIndex((lightboxIndex + 1) % MEDIA_IMAGES.length);
+      setLightboxIndex((lightboxIndex + 1) % ALL_MEDIA.length);
     }
   }, [lightboxIndex]);
 
   const prevImage = useCallback(() => {
     if (lightboxIndex !== null) {
-      setLightboxIndex((lightboxIndex - 1 + MEDIA_IMAGES.length) % MEDIA_IMAGES.length);
+      setLightboxIndex((lightboxIndex - 1 + ALL_MEDIA.length) % ALL_MEDIA.length);
     }
   }, [lightboxIndex]);
 
@@ -157,23 +169,92 @@ const MediaListing: React.FC = () => {
             Media
           </h1>
           <p className="text-xl text-[#F3F6F4]/80 font-light max-w-2xl leading-relaxed">
-            Press features, appearances, and highlights.
+            Magazine features, interviews and two decades of press coverage, from 2005 to today.
           </p>
         </div>
       </section>
 
-      {/* 2. GALLERY SECTION */}
+      {/* 2. LATEST COVERAGE */}
+      <section className="px-6 md:px-12 pt-24 pb-8 bg-[#F6F5EF]">
+        <div className="max-w-[1400px] mx-auto">
+          <div className="flex items-center gap-3 mb-3">
+            <div className="w-8 h-[2px] bg-[#124442]"></div>
+            <h2 className="text-[#124442] font-semibold text-2xl tracking-tight">Magazine features · 2026</h2>
+          </div>
+          <p className="text-[#124442]/70 mb-10 max-w-2xl">The latest interviews, cover stories and expert columns.</p>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+            {MAGAZINE_FEATURES.map((f, i) => (
+              <button key={f.title} type="button" onClick={() => setLightboxIndex(i)}
+                className="group text-left bg-[#0B1F1C] rounded-[24px] overflow-hidden border border-[#124442]/10 hover:-translate-y-1 hover:shadow-2xl transition-all duration-300">
+                <div className="aspect-[2/1] overflow-hidden bg-[#0B1F1C]">
+                  <img src={f.image} alt={`${f.outlet}: ${f.title}`} loading="lazy" className="w-full h-full object-cover object-top group-hover:scale-[1.02] transition-transform duration-700" />
+                </div>
+                <div className="p-6 md:p-8">
+                  <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#C8F16B]">{f.outlet} · {f.date}</p>
+                  <h3 className="mt-3 text-xl md:text-2xl font-semibold text-white leading-snug">{f.title}</h3>
+                </div>
+              </button>
+            ))}
+          </div>
+
+          <div className="flex items-center gap-3 mt-20 mb-10">
+            <div className="w-8 h-[2px] bg-[#124442]"></div>
+            <h2 className="text-[#124442] font-semibold text-2xl tracking-tight">Appointments & announcements</h2>
+          </div>
+          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-5">
+            {ANNOUNCEMENTS.map((a, i) => (
+              <button key={a.outlet} type="button" onClick={() => setLightboxIndex(ANN_OFFSET + i)}
+                className="group text-left bg-white rounded-[20px] overflow-hidden border border-[#124442]/10 hover:-translate-y-1 hover:shadow-xl transition-all duration-300">
+                <div className="aspect-[5/3] overflow-hidden bg-[#F6F5EF]">
+                  <img src={a.image} alt={`${a.outlet}: ${a.title}`} loading="lazy" className="w-full h-full object-cover" />
+                </div>
+                <div className="p-4">
+                  <h3 className="text-sm font-semibold text-[#124442]">{a.outlet}</h3>
+                  <p className="mt-1 text-xs text-[#124442]/70 leading-relaxed">{a.title}</p>
+                </div>
+              </button>
+            ))}
+          </div>
+
+          <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-3 mt-20 mb-10">
+            <div className="flex items-center gap-3">
+              <div className="w-8 h-[2px] bg-[#124442]"></div>
+              <h2 className="text-[#124442] font-semibold text-2xl tracking-tight">Press archive · 2005–2026</h2>
+            </div>
+            <p className="text-sm text-[#124442]/70">{PRESS_ARCHIVE.length} articles, interviews and press releases, newest first</p>
+          </div>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            {PRESS_ARCHIVE.map((a, i) => (
+              <button key={a.image} type="button" onClick={() => setLightboxIndex(PRESS_OFFSET + i)}
+                className="group text-left bg-white rounded-[20px] overflow-hidden border border-[#124442]/10 hover:-translate-y-1 hover:shadow-xl transition-all duration-300 flex flex-col">
+                <div className="aspect-[16/9] overflow-hidden bg-[#EDEDE6]">
+                  <img src={a.image} alt={`${a.outlet}: ${a.title}`} loading="lazy" className="w-full h-full object-cover object-top" />
+                </div>
+                <div className="p-5 flex gap-4 items-start">
+                  <span className="shrink-0 px-3 py-1 rounded-full bg-[#0B1F1C] text-[#C8F16B] text-xs font-semibold">{a.date}</span>
+                  <div className="min-w-0">
+                    <h3 className="text-sm font-semibold text-[#124442]">{a.outlet}</h3>
+                    <p className="mt-1 text-sm text-[#124442]/70 leading-relaxed">{a.title}</p>
+                  </div>
+                </div>
+              </button>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* 3. GALLERY SECTION */}
       <section className="px-6 md:px-12 py-24 bg-[#F6F5EF]">
         <div className="max-w-[1600px] mx-auto">
           
           <div className="flex items-center gap-3 mb-12">
              <div className="w-8 h-[2px] bg-[#124442]"></div>
-             <h2 className="text-[#124442] font-semibold text-2xl tracking-tight">Press & Features</h2>
+             <h2 className="text-[#124442] font-semibold text-2xl tracking-tight">Photo gallery</h2>
           </div>
 
           <div className="columns-1 md:columns-2 xl:columns-3 gap-8 space-y-8">
             {MEDIA_IMAGES.map((img, idx) => (
-              <MediaCard key={img.id} item={img} onClick={() => setLightboxIndex(idx)} />
+              <MediaCard key={img.id} item={img} onClick={() => setLightboxIndex(GALLERY_OFFSET + idx)} />
             ))}
           </div>
 
@@ -214,13 +295,13 @@ const MediaListing: React.FC = () => {
            {/* Main Image Wrapper */}
            <div className="relative w-full h-full flex items-center justify-center">
               <img 
-                src={MEDIA_IMAGES[lightboxIndex].src} 
-                alt={MEDIA_IMAGES[lightboxIndex].title} 
+                src={ALL_MEDIA[lightboxIndex].src} 
+                alt={ALL_MEDIA[lightboxIndex].title} 
                 className="max-w-full max-h-full object-contain rounded-lg shadow-2xl border border-white/10"
               />
               
               <div className="absolute bottom-4 left-1/2 -translate-x-1/2 bg-black/60 backdrop-blur-md px-4 py-2 rounded-full border border-white/10 text-white/80 text-sm font-medium tracking-wide">
-                 {MEDIA_IMAGES[lightboxIndex].title} <span className="opacity-40 mx-2">|</span> {lightboxIndex + 1} of {MEDIA_IMAGES.length}
+                 {ALL_MEDIA[lightboxIndex].title} <span className="opacity-40 mx-2">|</span> {lightboxIndex + 1} of {ALL_MEDIA.length}
               </div>
            </div>
 
