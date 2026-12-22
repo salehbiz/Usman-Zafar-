@@ -19,6 +19,7 @@ const Home: React.FC = () => {
       <Hero />
       <AuthorityBar />
       <LogoBar />
+      <WhyWorkWithUs />
       <AboutSection />
       
       {/* Shared Dark Background for Services & Aria Intro */}
@@ -47,7 +48,6 @@ const Home: React.FC = () => {
       <PublicationsSection />
       <AdvisoryPackages />
       <TestimonialsGrid />
-      <WhyWorkWithUs />
       <YoutubeTeaser />
       <Insights />
       <FinalCTA />
