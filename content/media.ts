@@ -43,11 +43,11 @@ export const MAGAZINE_FEATURES: MediaFeature[] = [
 ];
 
 export const ANNOUNCEMENTS: MediaItem[] = [
-  { outlet: 'AI Without Borders Network', date: '', title: 'Global Advisory Council', image: '/media/appt-1.webp' },
-  { outlet: 'LetsFame', date: '', title: 'Welcome to the Advisory Board', image: '/media/appt-2.webp' },
-  { outlet: 'BELOBABA', date: '', title: 'EMEA expansion: Business Director & Advisory Board', image: '/media/appt-3.webp' },
-  { outlet: 'International Prime Awards', date: '', title: 'Guest of Honour & Keynote, Bangkok', image: '/media/appt-4.webp' },
-  { outlet: 'Bizmoni', date: '', title: 'Speaker & panelist, AI superapp launch', image: '/media/appt-5.webp' },
+  { outlet: 'AI Without Borders Network', date: '', title: 'Joined the Global Advisory Council', image: '/media/appt-1.webp' },
+  { outlet: 'LetsFame', date: '', title: 'Joined the Advisory Board', image: '/media/appt-2.webp' },
+  { outlet: 'BELOBABA', date: 'Oct 2022', title: 'New Business Director & Advisory Board, EMEA expansion', image: '/media/appt-3.webp' },
+  { outlet: 'International Prime Awards', date: 'Jan 2025', title: 'Guest of Honour & Keynote Speaker, Bangkok', image: '/media/appt-4.webp' },
+  { outlet: 'Bizmoni', date: 'Jan 2025', title: 'Speaker & panelist, AI superapp launch', image: '/media/appt-5.webp' },
 ];
 
 export const PRESS_ARCHIVE: MediaItem[] = [

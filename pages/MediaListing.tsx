@@ -194,10 +194,11 @@ const MediaListing: React.FC = () => {
             {ANNOUNCEMENTS.map((a, i) => (
               <button key={a.outlet} type="button" onClick={() => setLightboxIndex(ANN_OFFSET + i)}
                 className="group text-left bg-white rounded-[20px] overflow-hidden border border-[#124442]/10 hover:-translate-y-1 hover:shadow-xl transition-all duration-300">
-                <div className="aspect-[5/3] overflow-hidden bg-[#F6F5EF]">
-                  <img src={a.image} alt={`${a.outlet}: ${a.title}`} loading="lazy" className="w-full h-full object-cover" />
+                <div className="aspect-square overflow-hidden bg-[#0B1F1C] flex items-center justify-center">
+                  <img src={a.image} alt={`${a.outlet}: ${a.title}`} loading="lazy" className="w-full h-full object-contain group-hover:scale-[1.02] transition-transform duration-500" />
                 </div>
                 <div className="p-4">
+                  {a.date && <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#124442]/60 mb-1">{a.date}</p>}
                   <h3 className="text-sm font-semibold text-[#124442]">{a.outlet}</h3>
                   <p className="mt-1 text-xs text-[#124442]/70 leading-relaxed">{a.title}</p>
                 </div>
