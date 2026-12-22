@@ -190,7 +190,7 @@ const MediaListing: React.FC = () => {
             <div className="w-8 h-[2px] bg-[#124442]"></div>
             <h2 className="text-[#124442] font-semibold text-2xl tracking-tight">Appointments & announcements</h2>
           </div>
-          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-5">
+          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-5">
             {ANNOUNCEMENTS.map((a, i) => (
               <button key={a.outlet} type="button" onClick={() => setLightboxIndex(ANN_OFFSET + i)}
                 className="group text-left bg-white rounded-[20px] overflow-hidden border border-[#124442]/10 hover:-translate-y-1 hover:shadow-xl transition-all duration-300">
