@@ -392,6 +392,34 @@ export const BOOKS_CONTENT: Record<string, BookContent> = {
       { title: "Future Scenarios", description: "Projections for the internet's evolution over the next decade." }
     ]
   },
+  'the-wisdom-series': {
+    id: 'the-wisdom-series',
+    title: "The Wisdom Series",
+    subtitle: "Reflections on Strength, Loyalty, Time and Legacy. 81 reflections with a guided journal.",
+    description: "Some of life's most important lessons arrive in a single sentence.\n\nThe Wisdom Series brings together 81 reflections from Dr. Usman Zafar on the battles we fight in silence, the worth we forget to claim, the people we love and let go, and the time we can never recover.\n\nThe reflections began as short posts shared online, each drawn from a lesson lived, witnessed or struggled with across more than two decades of advising governments, boards and business leaders. Each one pairs a short, memorable quote with the thinking behind it and a question to carry with you, alongside a journal page for your own answers. Read one a day, or open to any page when you need it.",
+    image: "/images/the-wisdom-series.webp",
+    price: "",
+    amazonUrl: "https://www.amazon.com/s?k=9798156791569",
+    type: "Paperback · Hardcover · Kindle eBook",
+    highlights: [
+      "Part I, The Inner Battle: resilience and the private struggles that shape us",
+      "Part II, Silence and Self-Worth: the quiet strength of knowing your value",
+      "Part III, Love, Loyalty and Letting Go: the people we keep and the people we release",
+      "Part IV, Time, Growth and Legacy: what we build, and what we leave behind",
+      "81 reflections, each with a quote, the thinking behind it and a question to carry with you"
+    ],
+    audience: [
+      "Leaders & Executives",
+      "Entrepreneurs & Founders",
+      "Students & Young Professionals",
+      "Anyone Rebuilding or Starting Again"
+    ],
+    features: [
+      { title: "81 Reflections", description: "Short, memorable quotes written by Dr. Usman Zafar, each with the thinking behind it." },
+      { title: "Guided Journal", description: "A journal page for every reflection in the paperback and hardcover editions." },
+      { title: "Read Any Way", description: "One a day, or open to any page when you need it." }
+    ]
+  },
   'sentient-cities': {
     id: 'sentient-cities',
     title: "Sentient Cities",

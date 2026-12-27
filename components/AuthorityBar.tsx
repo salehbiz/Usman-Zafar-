@@ -30,7 +30,7 @@ const AuthorityBar: React.FC<{ inHero?: boolean }> = ({ inHero = false }) => (
       </dl>
       {!inHero && (
         <p className="mt-8 text-xs uppercase tracking-[0.18em] text-white/50">
-          Former public sector CIO <span aria-hidden="true">·</span> Board advisor <span aria-hidden="true">·</span> Author of three books
+          Former public sector CIO <span aria-hidden="true">·</span> Board advisor <span aria-hidden="true">·</span> Author of four books
         </p>
       )}
     </div>

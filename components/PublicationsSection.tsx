@@ -25,6 +25,13 @@ const PublicationsSection: React.FC = () => {
       teaser: "The Digital Twin Revolution: How virtual replicas are transforming urban planning, infrastructure, and the future of human settlement.",
       amazonLink: "https://www.amazon.com/dp/B0H8F8RG4B",
       image: "/images/sentient-cities.webp",
+      tag: "Featured"
+    },
+    {
+      title: "The Wisdom Series",
+      teaser: "Reflections on Strength, Loyalty, Time and Legacy: 81 reflections with a guided journal.",
+      amazonLink: "https://www.amazon.com/s?k=9798156791569",
+      image: "/images/the-wisdom-series.webp",
       tag: "New Release"
     }
   ];
@@ -84,7 +91,7 @@ const PublicationsSection: React.FC = () => {
         )}
 
         {/* --- CARDS ROW: 3 side-by-side --- */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
            {books.map((book, idx) => (
               <Card 
                 key={idx}

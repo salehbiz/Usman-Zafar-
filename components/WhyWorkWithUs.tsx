@@ -33,7 +33,7 @@ const PROOF = [
   { value: '60+', label: 'board engagements' },
   { value: '100+', label: 'transformation programmes' },
   { value: '20+', label: 'years advising governments' },
-  { value: '3', label: 'published books' },
+  { value: '4', label: 'published books' },
 ];
 
 const EXPERTISE = ['PPP / BOT structuring', 'Smart Cities & Digital Twins', 'AI Strategy', 'Market Entry & Investment'];
