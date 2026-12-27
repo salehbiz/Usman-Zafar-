@@ -82,3 +82,5 @@ body {
 }
 .article-body p.callout { background: #0B1F1C; color: rgba(255, 255, 255, 0.9); border-radius: 1rem; padding: 1.1rem 1.35rem; border-left: 4px solid #C8F16B; }
 .article-body p.callout strong { color: #C8F16B; }
+.article-body h2[id] { scroll-margin-top: 8rem; }
+@media (prefers-reduced-motion: no-preference) { html:has(.article-body) { scroll-behavior: smooth; } }
