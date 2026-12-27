@@ -489,25 +489,29 @@ export const BLOGS_DATA: ArticleItem[] = [
     link: "https://www.linkedin.com/pulse/2026-global-growth-playbook-scaling-smarter-fragmented-dr-usman-zafar-jfvxf/",
     content: `<p class="lead">In 2026, global expansion is no longer just a "nice-to-have" growth lever: it has become an essential requirement for business survival. As domestic markets face increasing saturation, the most successful leaders are those looking beyond their borders to capture new value.</p>
 
-<h3>The Why: Why Go Global Now?
-The data is clear: companies that expand internationally grow 1.5 times faster than those focused solely on domestic markets. The immediate rewards are equally compelling, with 70% of businesses reporting an increase in revenue within just one year of entering a new international territory. Expansion is a primary driver for attracting global talent, staying ahead of competitors, and satisfying aggressive growth expectations from investors.</h3>
+<h2>The Why: Why Go Global Now?</h2>
+<p>The data is clear: companies that expand internationally grow 1.5 times faster than those focused solely on domestic markets. The immediate rewards are equally compelling, with 70% of businesses reporting an increase in revenue within just one year of entering a new international territory. Expansion is a primary driver for attracting global talent, staying ahead of competitors, and satisfying aggressive growth expectations from investors.</p>
 
-<h3>The Where: High-Growth Hotspots vs. Stability
-The Growth Engine: Asia is the primary driver of the global market, with projected growth between 4.5% and 5%. Countries like China, India, Japan, and Korea are leading this charge, alongside rising stars in Southeast Asia (Vietnam, Indonesia, and the Philippines) that offer highly skilled talent pools.
-The Stability Anchor: The US remains a dominant market with a steady 2% growth projection. Europe is expected to grow by 1.2%, with specific hotspots like Poland and Romania emerging as tech and supply chain powerhouses.
-The Opportunistic Play: The UAE continues to see a surge in new company setups, fueled by heavy government investment and massive property development.</h3>
+<h2>The Where: High-Growth Hotspots vs. Stability</h2>
+<p><strong>The Growth Engine:</strong> Asia is the primary driver of the global market, with projected growth between 4.5% and 5%. Countries like China, India, Japan, and Korea are leading this charge, alongside rising stars in Southeast Asia (Vietnam, Indonesia, and the Philippines) that offer highly skilled talent pools.</p>
+<p><strong>The Stability Anchor:</strong> The US remains a dominant market with a steady 2% growth projection. Europe is expected to grow by 1.2%, with specific hotspots like Poland and Romania emerging as tech and supply chain powerhouses.</p>
+<p><strong>The Opportunistic Play:</strong> The UAE continues to see a surge in new company setups, fueled by heavy government investment and massive property development.</p>
 
-<h3>The How: Choosing Your Entry Model
-- Employer of Record (EOR): Best for "testing the water." Allows market entry in weeks with low risk.
-- Local Entity: The route for long-term commitment. Full control but longer timelines (e.g., Germany can take up to 5 months).
-- PEO (Professional Employer Organisation): Co-employment model ideal for businesses that want to outsource compliance burden.</h3>
+<h2>The How: Choosing Your Entry Model</h2>
+<ul>
+<li><strong>Employer of Record (EOR):</strong> Best for "testing the water." Allows market entry in weeks with low risk.</li>
+<li><strong>Local Entity:</strong> The route for long-term commitment. Full control but longer timelines (e.g., Germany can take up to 5 months).</li>
+<li><strong>PEO (Professional Employer Organisation):</strong> Co-employment model ideal for businesses that want to outsource compliance burden.</li>
+</ul>
 
-<h3>The Risks: What to Watch in 2026
-- Permanent Establishment (PE) Risk: Hiring without proper entity structure can trigger tax penalties.
-- Contractor Misclassification: Can lead to "employment" status claims.
-- The AI Valuation Bubble: Focus shifting from AI "intelligence" to actual application in banking and healthcare.</h3>
+<h2>The Risks: What to Watch in 2026</h2>
+<ul>
+<li><strong>Permanent Establishment (PE) Risk:</strong> Hiring without proper entity structure can trigger tax penalties.</li>
+<li><strong>Contractor Misclassification:</strong> Can lead to "employment" status claims.</li>
+<li><strong>The AI Valuation Bubble:</strong> Focus shifting from AI "intelligence" to actual application in banking and healthcare.</li>
+</ul>
 
-<h3>The Bottom Line: Don't choose a market based on hype — choose it based on fit. Success in 2026 requires a Global Readiness mindset where compliance and governance are seen as enablers of speed, not blockers.</h3>`
+<p><strong>The Bottom Line:</strong> Don't choose a market based on hype — choose it based on fit. Success in 2026 requires a Global Readiness mindset where compliance and governance are seen as enablers of speed, not blockers.</p>`
   },
   {
     id: '2',
@@ -523,19 +527,19 @@ The Opportunistic Play: The UAE continues to see a surge in new company setups, 
     link: "https://www.linkedin.com/pulse/digital-sovereignty-silent-battle-data-control-borderless-zafar-agzdf/",
     content: `<p class="lead">In an interconnected world where data flows freely across borders, a quiet yet fierce struggle is unfolding. Nations are increasingly asserting control over their digital assets, driven by geopolitical rivalries, national security concerns, and the fear of foreign influence. This phenomenon, known as digital sovereignty, represents the ability of states to govern their data, infrastructure, and technologies independently.</p>
 
-<h3>Defining Digital Sovereignty Amid Rising Tensions
-Digital sovereignty encompasses control over the physical infrastructure (like servers and networks), the code layer (standards and algorithms), and the data layer (ownership and flows). Geopolitical tensions between the US and China are accelerating this trend. The US's CHIPS and Science Act aims to bolster domestic semiconductor production, reducing reliance on foreign supply chains.</h3>
+<h2>Defining Digital Sovereignty Amid Rising Tensions</h2>
+<p>Digital sovereignty encompasses control over the physical infrastructure (like servers and networks), the code layer (standards and algorithms), and the data layer (ownership and flows). Geopolitical tensions between the US and China are accelerating this trend. The US's CHIPS and Science Act aims to bolster domestic semiconductor production, reducing reliance on foreign supply chains.</p>
 
-<h3>The Global Battlegrounds: Regulations and Fragmentation
-Countries are enacting data localisation laws, requiring companies to store and process data within national borders. India's mandate for financial data localisation has compelled giants like Mastercard and Visa to build new facilities. Russia's strict rules led LinkedIn to exit the market entirely.</h3>
+<h2>The Global Battlegrounds: Regulations and Fragmentation</h2>
+<p>Countries are enacting data localisation laws, requiring companies to store and process data within national borders. India's mandate for financial data localisation has compelled giants like Mastercard and Visa to build new facilities. Russia's strict rules led LinkedIn to exit the market entirely.</p>
 
 <p>In Europe, the EU leads with GDPR (fines up to ~$25 million), the Digital Markets Act (DMA), and the AI Act. China pursues a state-centric model through the PIPL and Cybersecurity Law. The US ban on TikTok (signed 2024) symbolizes the "digital Cold War."</p>
 
-<h3>Implications for Executives
-Risks: data breaches, non-compliance fines, supply chain vulnerabilities, extraterritorial law conflicts.
-Opportunities: Sovereign cloud solutions, data localisation for trust, investment in resilient tech stacks.</h3>
+<h2>Implications for Executives</h2>
+<p><strong>Risks:</strong> data breaches, non-compliance fines, supply chain vulnerabilities, extraterritorial law conflicts.</p>
+<p><strong>Opportunities:</strong> Sovereign cloud solutions, data localisation for trust, investment in resilient tech stacks.</p>
 
-<p>The Urgency: Executives must audit data flows, engage in policy advocacy, and explore partnerships aligned with regional sovereignty goals. Proactive data governance is now a competitive advantage.</p>`
+<p><strong>The Urgency:</strong> Executives must audit data flows, engage in policy advocacy, and explore partnerships aligned with regional sovereignty goals. Proactive data governance is now a competitive advantage.</p>`
   },
   {
     id: '3',
@@ -551,31 +555,37 @@ Opportunities: Sovereign cloud solutions, data localisation for trust, investmen
     link: "https://www.linkedin.com/pulse/jobs-poised-disappear-2030-navigating-ai-revolution-dr-usman-zafar-xtijc/",
     content: `<p class="lead">By 2030, AI could expose the equivalent of 300 million full-time jobs to automation worldwide (Goldman Sachs Research). In the U.S. and Europe, two-thirds of jobs are exposed to some level of AI automation, with up to a quarter potentially fully automated.</p>
 
-<h3>Key Statistics:
-- Goldman Sachs: Generative AI could automate tasks equivalent to 300 million jobs, potentially raising global GDP by 7% (~$7 trillion).
-- McKinsey: Up to 30% of hours worked in the U.S. could be automated by 2030; 11.8 million workers needing to switch occupations.
-- WEF Future of Jobs Report 2025: AI may displace 92 million roles but create 170 million new ones.
-- Stanford (2025): AI linked to 77,999 tech job cuts in H1 2025 alone.</h3>
+<h2>Key Statistics</h2>
+<ul>
+<li><strong>Goldman Sachs:</strong> Generative AI could automate tasks equivalent to 300 million jobs, potentially raising global GDP by 7% (~$7 trillion).</li>
+<li><strong>McKinsey:</strong> Up to 30% of hours worked in the U.S. could be automated by 2030; 11.8 million workers needing to switch occupations.</li>
+<li><strong>WEF Future of Jobs Report 2025:</strong> AI may displace 92 million roles but create 170 million new ones.</li>
+<li><strong>Stanford (2025):</strong> AI linked to 77,999 tech job cuts in H1 2025 alone.</li>
+</ul>
 
-<h3>Jobs Most at Risk:
-1. Data Entry Clerks — 1.6 million clerical jobs at risk (McKinsey)
-2. Customer Service Representatives — 25-50% workload automation potential
-3. Retail Salespersons & Cashiers — 830,000 and 630,000 U.S. job losses projected
-4. Telemarketers
-5. Assembly Line Workers — up to 2 million manufacturing workers replaced by 2025 (MIT/Boston University)
-6. Administrative Assistants — ~710,000 job losses estimated
-7. Entry-Level Content Writers & Proofreaders
-8. Financial Analysts (Routine Roles)
-9. Receptionists
-10. Basic Software Coders</h3>
+<h2>Jobs Most at Risk</h2>
+<ol>
+<li>Data Entry Clerks — 1.6 million clerical jobs at risk (McKinsey)</li>
+<li>Customer Service Representatives — 25-50% workload automation potential</li>
+<li>Retail Salespersons & Cashiers — 830,000 and 630,000 U.S. job losses projected</li>
+<li>Telemarketers</li>
+<li>Assembly Line Workers — up to 2 million manufacturing workers replaced by 2025 (MIT/Boston University)</li>
+<li>Administrative Assistants — ~710,000 job losses estimated</li>
+<li>Entry-Level Content Writers & Proofreaders</li>
+<li>Financial Analysts (Routine Roles)</li>
+<li>Receptionists</li>
+<li>Basic Software Coders</li>
+</ol>
 
-<h3>Real-World Case Studies:
-- IBM: AI chatbots reduced customer service costs by 23.5%
-- Amazon: 750,000+ warehouse robots deployed; net reduction in logistics roles
-- Goldman Sachs: AI streamlining fraud detection and routine financial analysis
-- Stanford (2025): Generative AI accelerating declines for software engineers and customer service workers</h3>
+<h2>Real-World Case Studies</h2>
+<ul>
+<li><strong>IBM:</strong> AI chatbots reduced customer service costs by 23.5%</li>
+<li><strong>Amazon:</strong> 750,000+ warehouse robots deployed; net reduction in logistics roles</li>
+<li><strong>Goldman Sachs:</strong> AI streamlining fraud detection and routine financial analysis</li>
+<li><strong>Stanford (2025):</strong> Generative AI accelerating declines for software engineers and customer service workers</li>
+</ul>
 
-<p>Looking Ahead: With 170 million new jobs potentially emerging in AI ethics, data science, and sustainable tech, reskilling is essential. Governments, educators, and businesses must collaborate to bridge skill gaps.</p>`
+<p><strong>Looking Ahead:</strong> With 170 million new jobs potentially emerging in AI ethics, data science, and sustainable tech, reskilling is essential. Governments, educators, and businesses must collaborate to bridge skill gaps.</p>`
   },
   {
     id: '5',
@@ -591,28 +601,38 @@ Opportunities: Sovereign cloud solutions, data localisation for trust, investmen
     link: "https://www.linkedin.com/pulse/gcc-public-sector-ai-initiatives-dr-usman-zafar/",
     content: `<p class="lead">Governments in the GCC are investing heavily in AI to transform services across healthcare, education, and transportation.</p>
 
-<h3>Saudi Arabia:
-- Saudi Data and Artificial Intelligence Authority (SDAIA): Developing Saudi Arabia's national AI strategy; launched the AI Academy for government employee training.
-- Saudi Smart Cities Program: AI-optimized traffic flow and energy management pilot projects.
-- National Digital Transformation Program: Established a National AI Center.</h3>
+<h2>Saudi Arabia</h2>
+<ul>
+<li>Saudi Data and Artificial Intelligence Authority (SDAIA): Developing Saudi Arabia's national AI strategy; launched the AI Academy for government employee training.</li>
+<li><strong>Saudi Smart Cities Program:</strong> AI-optimized traffic flow and energy management pilot projects.</li>
+<li><strong>National Digital Transformation Program:</strong> Established a National AI Center.</li>
+</ul>
 
-<h3>United Arab Emirates:
-- Artificial Intelligence Office (AIO): National AI strategy; AI Summer Camp for students; AI Lab funding for startups.
-- Dubai Smart City: AI for personalized government services and public transportation optimisation.
-- Abu Dhabi Government Services Platform: Unified platform using AI for personalized recommendations and automated permit issuance.</h3>
+<h2>United Arab Emirates</h2>
+<ul>
+<li><strong>Artificial Intelligence Office (AIO):</strong> National AI strategy; AI Summer Camp for students; AI Lab funding for startups.</li>
+<li><strong>Dubai Smart City:</strong> AI for personalized government services and public transportation optimisation.</li>
+<li><strong>Abu Dhabi Government Services Platform:</strong> Unified platform using AI for personalized recommendations and automated permit issuance.</li>
+</ul>
 
-<h3>Other GCC Countries:
-- Qatar (MCIT): Qatar AI Research Lab and Qatar AI Hub for training and resources.
-- Kuwait (KDGA): Kuwait AI Center providing funding and support to AI startups.
-- Oman (MTC): Oman AI Lab for research and Oman AI Hub for training.</h3>
+<h2>Other GCC Countries</h2>
+<ul>
+<li><strong>Qatar (MCIT):</strong> Qatar AI Research Lab and Qatar AI Hub for training and resources.</li>
+<li><strong>Kuwait (KDGA):</strong> Kuwait AI Center providing funding and support to AI startups.</li>
+<li><strong>Oman (MTC):</strong> Oman AI Lab for research and Oman AI Hub for training.</li>
+</ul>
 
-<h3>Deep Dive — Dubai Smart City:
-- AI personalizes government services based on user preferences and past interactions.
-- AI manages public transportation using real-time traffic camera and sensor data to optimise bus routes and schedules.</h3>
+<h2>Deep Dive — Dubai Smart City</h2>
+<ul>
+<li>AI personalizes government services based on user preferences and past interactions.</li>
+<li>AI manages public transportation using real-time traffic camera and sensor data to optimise bus routes and schedules.</li>
+</ul>
 
-<h3>Deep Dive — Abu Dhabi Government Services Platform:
-- Unified digital gateway for all Abu Dhabi government services.
-- AI-powered personalized recommendations and automated task processing for permits and licenses.</h3>`
+<h2>Deep Dive — Abu Dhabi Government Services Platform</h2>
+<ul>
+<li>Unified digital gateway for all Abu Dhabi government services.</li>
+<li>AI-powered personalized recommendations and automated task processing for permits and licenses.</li>
+</ul>`
   },
   {
     id: '7',
@@ -628,31 +648,17 @@ Opportunities: Sovereign cloud solutions, data localisation for trust, investmen
     link: "https://www.linkedin.com/pulse/professional-tips-tech-companies-grow-middle-east-statistics-zafar/",
     content: `<p class="lead">The Middle East tech market is expected to grow at 10.2% CAGR (2023–2028), reaching $314.4 billion by 2028.</p>
 
-<h3>Key Tips with Statistics:</h3>
+<h2>Key Tips with Statistics</h2>
 
-<ul><li>Localize your product/service — 62% of Middle East internet users prefer websites in their native language (Statista).</li></ul>
+<ul><li>Localize your product/service — 62% of Middle East internet users prefer websites in their native language (Statista).</li><li>Build relationships with local partners — 73% of CEOs in the Middle East believe partnerships are essential for growth (Deloitte).</li><li>Attend industry events — ArabNet Digital Summit draws 10,000+ attendees annually.</li><li>Invest in digital marketing — Social media penetration in the Middle East is 62%, above the global average of 59% (Hootsuite). Top platforms: Instagram, Twitter, LinkedIn.</li><li>Hire local talent — 75% of CEOs in the Middle East say hiring local talent is essential for success (PwC).</li><li>Focus on mobile — Mobile penetration in the Middle East is 85%, vs. global average of 67% (GSMA).</li><li>Offer diverse payment options — 58% of consumers in the Middle East prefer to pay in cash (Visa).</li><li>Provide excellent customer service — 70% of consumers willing to pay more for excellent service (PwC).</li><li>Be patient — Expanding into a new market takes time.</li></ul>
 
-<ul><li>Build relationships with local partners — 73% of CEOs in the Middle East believe partnerships are essential for growth (Deloitte).</li></ul>
-
-<ul><li>Attend industry events — ArabNet Digital Summit draws 10,000+ attendees annually.</li></ul>
-
-<ul><li>Invest in digital marketing — Social media penetration in the Middle East is 62%, above the global average of 59% (Hootsuite). Top platforms: Instagram, Twitter, LinkedIn.</li></ul>
-
-<ul><li>Hire local talent — 75% of CEOs in the Middle East say hiring local talent is essential for success (PwC).</li></ul>
-
-<ul><li>Focus on mobile — Mobile penetration in the Middle East is 85%, vs. global average of 67% (GSMA).</li></ul>
-
-<ul><li>Offer diverse payment options — 58% of consumers in the Middle East prefer to pay in cash (Visa).</li></ul>
-
-<ul><li>Provide excellent customer service — 70% of consumers willing to pay more for excellent service (PwC).</li></ul>
-
-<ul><li>Be patient — Expanding into a new market takes time.</li></ul>
-
-<h3>Additional Strategic Tips:
-- Invest in R&D aligned to regional needs
-- Partner with local universities and research institutions
-- Support the startup ecosystem (funding, mentorship, co-development)
-- Give back to the community through educational and social initiatives</h3>`
+<h2>Additional Strategic Tips</h2>
+<ul>
+<li>Invest in R&D aligned to regional needs</li>
+<li>Partner with local universities and research institutions</li>
+<li>Support the startup ecosystem (funding, mentorship, co-development)</li>
+<li>Give back to the community through educational and social initiatives</li>
+</ul>`
   },
   {
     id: '10',
@@ -668,27 +674,41 @@ Opportunities: Sovereign cloud solutions, data localisation for trust, investmen
     link: "https://www.linkedin.com/pulse/ai-revolution-healthcare-glimpse-future-dr-usman-zafar/",
     content: `<p class="lead">AI is set to play a major role in transforming healthcare, processing vast data and identifying patterns humans may miss.</p>
 
-<p>Revolutionising Diagnosis: AI-powered tools (ML algorithms analysing X-rays, CT scans) detect diseases at earlier stages with greater precision.</p>
+<h2>Revolutionising Diagnosis</h2>
+<p>AI-powered tools (ML algorithms analysing X-rays, CT scans) detect diseases at earlier stages with greater precision.</p>
 
-<p>Transforming Drug Discovery: AI has already led to successful treatments for diseases like Ebola and multiple sclerosis; holds promise for cancer and Alzheimer's.</p>
+<h2>Transforming Drug Discovery</h2>
+<p>AI has already led to successful treatments for diseases like Ebola and multiple sclerosis; holds promise for cancer and Alzheimer's.</p>
 
-<p>Improving Patient Care: AI-powered telemedicine reduces in-person visit needs. Remote monitoring via sensors alerts providers of health changes, preventing complications.</p>
+<h2>Improving Patient Care</h2>
+<p>AI-powered telemedicine reduces in-person visit needs. Remote monitoring via sensors alerts providers of health changes, preventing complications.</p>
 
-<p>Ethical Considerations:<br/>- Privacy: Patient data must be kept secure and confidential<br/>- Bias in algorithms: Can perpetuate health disparities; transparency and accountability required</p>
+<h2>Ethical Considerations</h2>
+<ul>
+<li><strong>Privacy:</strong> Patient data must be kept secure and confidential</li>
+<li><strong>Bias in algorithms:</strong> Can perpetuate health disparities; transparency and accountability required</li>
+</ul>
 
-<p>AI and Medical Imaging: AI algorithms help radiologists detect early signs of cancer in mammograms and streamline imaging processes, reducing wait times.</p>
+<h2>AI and Medical Imaging</h2>
+<p>AI algorithms help radiologists detect early signs of cancer in mammograms and streamline imaging processes, reducing wait times.</p>
 
-<p>AI in Public Health: BlueDot predicted COVID-19 spread before WHO recognition. Google Flu Trends predicts flu outbreaks up to two weeks before traditional surveillance.</p>
+<h2>AI in Public Health</h2>
+<p>BlueDot predicted COVID-19 spread before WHO recognition. Google Flu Trends predicts flu outbreaks up to two weeks before traditional surveillance.</p>
 
-<p>AI and Healthcare Accessibility: AI-powered chatbots and virtual assistants provide personalized medical advice in remote areas without traditional healthcare facilities.</p>
+<h2>AI and Healthcare Accessibility</h2>
+<p>AI-powered chatbots and virtual assistants provide personalized medical advice in remote areas without traditional healthcare facilities.</p>
 
-<p>AI in Mental Health: ML algorithms analyse speech/language patterns to detect early signs of depression or anxiety; personalized treatment plans based on genetic and biometric data.</p>
+<h2>AI in Mental Health</h2>
+<p>ML algorithms analyse speech/language patterns to detect early signs of depression or anxiety; personalized treatment plans based on genetic and biometric data.</p>
 
-<p>AI in Aging Care: Remote monitoring via sensors/wearables tracks vital signs and behavioural changes; early intervention prevents serious complications.</p>
+<h2>AI in Aging Care</h2>
+<p>Remote monitoring via sensors/wearables tracks vital signs and behavioural changes; early intervention prevents serious complications.</p>
 
-<p>AI and Innovation: IBM Watson + Memorial Sloan Kettering Cancer Center — analysed millions of pages of medical literature to identify personalized cancer treatment options.</p>
+<h2>AI and Innovation</h2>
+<p>IBM Watson + Memorial Sloan Kettering Cancer Center — analysed millions of pages of medical literature to identify personalized cancer treatment options.</p>
 
-<p>Implementation Challenges: Data privacy/security, regulatory hurdles, workforce training. Solution: collaboration across healthcare providers, tech companies, regulators, and patient advocates.</p>`
+<h2>Implementation Challenges</h2>
+<p>Data privacy/security, regulatory hurdles, workforce training. Solution: collaboration across healthcare providers, tech companies, regulators, and patient advocates.</p>`
   },
   {
     id: '12',
@@ -704,21 +724,28 @@ Opportunities: Sovereign cloud solutions, data localisation for trust, investmen
     link: "https://www.linkedin.com/pulse/disruptive-technologies-future-work-dr-usman-zafar/",
     content: `<p class="lead">Over the next decade, a technological revolution will change how we live, work, and interact. Key disruptive technologies and their workforce impact:</p>
 
-<p>Robotics and Automation: Increasingly replacing repetitive/dangerous tasks in manufacturing and transportation. Creates new roles in robotics programming and maintenance.</p>
+<h2>Robotics and Automation</h2>
+<p>Increasingly replacing repetitive/dangerous tasks in manufacturing and transportation. Creates new roles in robotics programming and maintenance.</p>
 
-<p>Autonomous Vehicles: Disrupting trucking, delivery, and ride-sharing. New opportunities in software development, data analysis, and cybersecurity.</p>
+<h2>Autonomous Vehicles</h2>
+<p>Disrupting trucking, delivery, and ride-sharing. New opportunities in software development, data analysis, and cybersecurity.</p>
 
-<p>Augmented and Virtual Reality: Transforming healthcare, education, and entertainment. New roles in content creation, software development, and UX design; enabling remote collaboration and training.</p>
+<h2>Augmented and Virtual Reality</h2>
+<p>Transforming healthcare, education, and entertainment. New roles in content creation, software development, and UX design; enabling remote collaboration and training.</p>
 
-<p>Quantum Computing: Major impact on finance, healthcare, and logistics. Requires expertise in physics, mathematics, and computer science.</p>
+<h2>Quantum Computing</h2>
+<p>Major impact on finance, healthcare, and logistics. Requires expertise in physics, mathematics, and computer science.</p>
 
-<p>Blockchain Technology: Decentralised digital ledger revolutionising finance, healthcare, and logistics through secure, transparent transactions.</p>
+<h2>Blockchain Technology</h2>
+<p>Decentralised digital ledger revolutionising finance, healthcare, and logistics through secure, transparent transactions.</p>
 
-<p>Internet of Things (IoT): Connecting physical devices to exchange data — enabling smart homes, remote patient monitoring, and real-time logistics tracking.</p>
+<h2>Internet of Things (IoT)</h2>
+<p>Connecting physical devices to exchange data — enabling smart homes, remote patient monitoring, and real-time logistics tracking.</p>
 
 <p>Virtual and Augmented Reality (Entertainment and Beyond): Immersive experiences for entertainment but also transforming surgical training, historical education, and professional training.</p>
 
-<p>Conclusion: Embrace disruptive technologies rather than fear them. AI, blockchain, IoT, and VR/AR will unlock unprecedented potential, creating a brighter future for those who adapt. The key is building the right skills for the jobs these technologies create.</p>`
+<h2>Conclusion</h2>
+<p>Embrace disruptive technologies rather than fear them. AI, blockchain, IoT, and VR/AR will unlock unprecedented potential, creating a brighter future for those who adapt. The key is building the right skills for the jobs these technologies create.</p>`
   },
   {
     id: '13',
@@ -738,7 +765,7 @@ Opportunities: Sovereign cloud solutions, data localisation for trust, investmen
 
 <p>About Dr. Usman Zafar: UAE-based Business Management and Technology Executive with a successful track record in building and transforming result-oriented organisations. Specialised in Investment and Technology Management; held Executive-level positions in major Blue-Chip and Fortune 500 Technology Corporations. Trusted advisor to governments and private enterprises in UK, Europe, Canada, and the US.</p>
 
-<p>About WEBWORXTECH: Leading web and mobile app development company comprising 50+ tech professionals. Services include web design/development, mobile app development, eCommerce development, and Shopify store development. Vision: to become a one-stop-shop for IT solutions providing excellence in design, delivery, and user experience.</p>`
+<p><strong>About WEBWORXTECH:</strong> Leading web and mobile app development company comprising 50+ tech professionals. Services include web design/development, mobile app development, eCommerce development, and Shopify store development. Vision: to become a one-stop-shop for IT solutions providing excellence in design, delivery, and user experience.</p>`
   },
 ];
 

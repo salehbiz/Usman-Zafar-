@@ -118,7 +118,7 @@ const BlogDetail: React.FC<{ NotFound?: React.FC }> = ({ NotFound }) => {
        {/* Article Content */}
        <article className="px-6 md:px-12 max-w-[800px] mx-auto mb-24">
           <div 
-            className="prose prose-lg prose-headings:font-bold prose-headings:text-[#124442] prose-p:text-[#124442]/80 prose-p:leading-relaxed prose-a:text-[#124442] prose-a:underline hover:prose-a:text-[#C8F16B] prose-strong:text-[#124442] prose-li:text-[#124442]/80"
+            className="article-body"
             dangerouslySetInnerHTML={{ __html: article.content }} 
           />
           

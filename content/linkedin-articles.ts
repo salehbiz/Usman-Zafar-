@@ -84,32 +84,32 @@ const EDITION_03: ArticleItem = {
 <p>2026 was the year of the demo. Every organisation ran a pilot. Very few changed a decision because of it.</p>
 <p>The gap is no longer the technology. It is ownership. Who signs off when AI drafts a report, flags a risk or approves a step? Who is accountable when it gets something wrong?</p>
 <p>The strongest example I saw this year came from city permitting. In Honolulu, applications prepared with AI reached a decision in about 32 days, against 73 without it. But the AI approved nothing. City staff still made every decision. The value came from redesigning who does what, not from the software alone.</p>
-<p><strong>Board question:</strong> Which three decisions will AI change in our organisation by June 2027, and who owns each one?</p>
+<p class="callout"><strong>Board question:</strong> Which three decisions will AI change in our organisation by June 2027, and who owns each one?</p>
 
 <h2>2. Treat community consent as infrastructure.</h2>
 <p>This was the surprise of 2026. Cities started saying no.</p>
 <p>Seattle passed a one-year moratorium on new large data centres by nine votes to zero. Data Center Watch estimates that 45 projects worth 68 billion dollars were blocked or delayed by local opposition between April and June alone. Dozens of cities cancelled licence plate camera contracts. Barcelona is preparing to end more than ten thousand holiday apartment licences.</p>
 <p>None of these were votes against technology. They were votes against deals residents did not shape.</p>
 <p>For any business that needs a permit, a site or a public contract, the public hearing is now a material risk. Consent has to be built like any other asset: early, deliberately and with a clear local return.</p>
-<p><strong>Board question:</strong> For our biggest project in 2027, what does the community get, and have we told them yet?</p>
+<p class="callout"><strong>Board question:</strong> For our biggest project in 2027, what does the community get, and have we told them yet?</p>
 
 <h2>3. Know where your data lives and who can reach it.</h2>
 <p>Data control moved from the IT agenda to the board agenda this year.</p>
 <p>Several cities discovered their camera data was being searched far outside their own borders without council approval. Companies are finding the same issue with cloud contracts, AI vendors and third party platforms.</p>
 <p>Digital sovereignty is not about building everything yourself. It is about knowing, in writing, who can access your data, under which law, and how you exit if you need to.</p>
-<p><strong>Board question:</strong> If our main AI or cloud provider changed its terms tomorrow, how long would it take us to move?</p>
+<p class="callout"><strong>Board question:</strong> If our main AI or cloud provider changed its terms tomorrow, how long would it take us to move?</p>
 
 <h2>4. Compete on speed of approval.</h2>
 <p>Time is becoming a competitive advantage between cities, and between companies.</p>
 <p>A city that decides in 30 days will win projects from a city that takes a year. The same is true inside organisations. Approval cycles, procurement cycles and review cycles are where most strategies quietly die.</p>
 <p>The fix is rarely more people. It is removing steps that add nothing, then automating what is left.</p>
-<p><strong>Board question:</strong> What is our average time from a good idea to a signed decision, and who owns that number?</p>
+<p class="callout"><strong>Board question:</strong> What is our average time from a good idea to a signed decision, and who owns that number?</p>
 
 <h2>5. Fund execution, not just strategy.</h2>
 <p>Strategy is the easy part. Execution is where leaders are made.</p>
 <p>The most common failure I saw in 2026 was not a bad plan. It was a good plan with no one accountable for delivering it, no baseline to measure it and no budget for the change it required.</p>
 <p>In 2027, every major initiative on your agenda should come with three things: a named owner, a starting baseline and a 90 day milestone.</p>
-<p><strong>Board question:</strong> Which of our 2027 priorities has no single owner today?</p>
+<p class="callout"><strong>Board question:</strong> Which of our 2027 priorities has no single owner today?</p>
 
 <h2>The bottom line</h2>
 <p>The boards that move fastest in 2027 will not be the ones with the boldest strategy. They will be the ones that decide clearly, earn consent early and hold someone accountable for delivery.</p>
