@@ -399,7 +399,7 @@ export const BOOKS_CONTENT: Record<string, BookContent> = {
     description: "Some of life's most important lessons arrive in a single sentence.\n\nThe Wisdom Series brings together 81 reflections from Dr. Usman Zafar on the battles we fight in silence, the worth we forget to claim, the people we love and let go, and the time we can never recover.\n\nThe reflections began as short posts shared online, each drawn from a lesson lived, witnessed or struggled with across more than two decades of advising governments, boards and business leaders. Each one pairs a short, memorable quote with the thinking behind it and a question to carry with you, alongside a journal page for your own answers. Read one a day, or open to any page when you need it.",
     image: "/images/the-wisdom-series.webp",
     price: "",
-    amazonUrl: "https://www.amazon.com/s?k=9798156791569",
+    amazonUrl: "https://www.amazon.com/dp/B0HXT8PFK3",
     type: "Paperback · Hardcover · Kindle eBook",
     highlights: [
       "Part I, The Inner Battle: resilience and the private struggles that shape us",

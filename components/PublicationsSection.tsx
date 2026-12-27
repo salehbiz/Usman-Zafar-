@@ -30,9 +30,9 @@ const PublicationsSection: React.FC = () => {
     {
       title: "The Wisdom Series",
       teaser: "Reflections on Strength, Loyalty, Time and Legacy: 81 reflections with a guided journal.",
-      amazonLink: "https://www.amazon.com/s?k=9798156791569",
+      amazonLink: "https://www.amazon.com/dp/B0HXT8PFK3",
       image: "/images/the-wisdom-series.webp",
-      tag: "New Release"
+      tag: "Pre-order now"
     }
   ];
 

@@ -43,6 +43,6 @@
     {"@type":"Book","name":"Artificial Intelligence for SME Leaders","author":{"@id":"https://www.usmanzafar.com/#person"},"bookFormat":"https://schema.org/EBook","url":"https://www.amazon.com/SME-Leaders-Artificial-Intelligence-Customers-ebook/dp/B0FV1LXS1Z"},
     {"@type":"Book","name":"Digital Sovereignty","author":{"@id":"https://www.usmanzafar.com/#person"},"bookFormat":"https://schema.org/EBook","url":"https://www.amazon.com/Digital-Sovereignty-Silent-Control-Borderless-ebook/dp/B0G168HTCZ"},
     {"@type":"Book","name":"Sentient Cities: The Digital Twin Revolution","author":{"@id":"https://www.usmanzafar.com/#person"},"url":"https://www.amazon.com/dp/B0H8F8RG4B"},
-    {"@type":"Book","name":"The Wisdom Series: Reflections on Strength, Loyalty, Time and Legacy","author":{"@id":"https://www.usmanzafar.com/#person"},"isbn":"9798156791569","datePublished":"2027"}
+    {"@type":"Book","name":"The Wisdom Series: Reflections on Strength, Loyalty, Time and Legacy","author":{"@id":"https://www.usmanzafar.com/#person"},"isbn":"9798156791569","datePublished":"2027","url":"https://www.amazon.com/dp/B0HXT8PFK3"}
   ]
 }
