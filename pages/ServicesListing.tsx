@@ -15,43 +15,43 @@ const ServicesListing: React.FC = () => {
     {
       title: "Board Advisory & Market Acceleration",
       desc: "Strategic guidance for board decisions and accelerated market entry with proven methodologies.",
-      image: "https://i.postimg.cc/tJQsKHT7/image.png",
+      image: "/images/tJQsKHT7.webp",
       path: "/pages/board-advisory-market-acceleration"
     },
     {
       title: "Smart Cities Strategic Advisory",
       desc: "Comprehensive urban planning and smart infrastructure development consulting.",
-      image: "https://i.postimg.cc/xCHCyFR2/image.png",
+      image: "/images/xCHCyFR2.webp",
       path: "/pages/smart-cities-strategic-advisory"
     },
     {
       title: "Artificial Intelligence Advisory",
       desc: "Expert AI strategy development and implementation guidance for transformation.",
-      image: "https://i.postimg.cc/QdydLrYC/image.png",
+      image: "/images/QdydLrYC.webp",
       path: "/pages/artificial-intelligence-advisory"
     },
     {
       title: "Keynotes & Public Speaking",
       desc: "Inspiring presentations and thought leadership on emerging technologies and trends.",
-      image: "https://i.postimg.cc/28HzvDDx/image.png",
+      image: "/images/28HzvDDx.webp",
       path: "/pages/keynotes-public-speaking"
     },
     {
       title: "Academic Advisory & Accreditation",
       desc: "Educational programme development and institutional accreditation support services.",
-      image: "https://i.postimg.cc/4xDRb4F7/image.png",
+      image: "/images/4xDRb4F7.webp",
       path: "/pages/academic-advisory-accreditation"
     },
     {
       title: "Fundraising Services",
       desc: "Strategic fundraising support and investor relations for growth-stage companies.",
-      image: "https://i.postimg.cc/YS6Z66WX/image.png",
+      image: "/images/YS6Z66WX.webp",
       path: "/pages/fund-raising-services"
     },
     {
       title: "Executive Training & Coaching",
       desc: "Leadership development and executive coaching programmes for senior management teams.",
-      image: "https://i.postimg.cc/C5QQhJ3Z/image.png",
+      image: "/images/C5QQhJ3Z.webp",
       path: "/pages/executive-training-coaching"
     }
   ];
@@ -94,7 +94,7 @@ const ServicesListing: React.FC = () => {
       <section className="relative w-full h-[80vh] min-h-[600px] flex items-center justify-center overflow-hidden">
         {/* Background Image */}
         <img 
-            src="https://i.postimg.cc/Xq8D5sS6/image.png" 
+            src="/images/Xq8D5sS6.webp" 
             alt="Advisory Services" 
             className="absolute inset-0 w-full h-full object-cover z-0"
         />
@@ -170,7 +170,7 @@ const ServicesListing: React.FC = () => {
             {/* Left: Image Card */}
             <div className="relative rounded-[32px] overflow-hidden aspect-[4/5] lg:aspect-square shadow-2xl border border-white/10 group">
                <img 
-                  src="https://i.postimg.cc/cJSwq08q/image.png" 
+                  src="/images/cJSwq08q.webp" 
                   alt="Strategic Planning" 
                   className="w-full h-full object-cover opacity-80 group-hover:opacity-100 group-hover:scale-105 transition-all duration-700"
                />

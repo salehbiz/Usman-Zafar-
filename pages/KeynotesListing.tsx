@@ -9,352 +9,352 @@ const KEYNOTES_DATA = [
     {
         title: "Dubai Courts e-Notary Conference",
         description: "Under the patronage of His Highness Sheikh Maktoum bin Mohammed bin Rashid Al Maktoum, Deputy Ruler of Dubai, Al Taqnyah and Dubai Courts hosted an “e-Notary Conference” at Al Bustan Rotana Hotel, Dubai, UAE.",
-        image: "https://i.postimg.cc/fL2yM3d4/image.png"
+        image: "/images/fL2yM3d4.webp"
     },
     {
         title: "Prime Awards Global Edition 2025 – Guest of Honour & Honouree",
         description: "Dr. Usman Zafar attended the International Prime Awards as the Guest of Honour and delivered a keynote alongside UAE Royal Family members and global dignitaries. He was honoured with the Global Advisory Distinguished Guest Honouree 2025 award for his contributions to innovation, leadership, and business transformation.",
-        image: "https://i.postimg.cc/g0q61b2B/image.png"
+        image: "/images/g0q61b2B.webp"
     },
     {
         title: "Royal Rapchee Entertainment – Red Carpet Welcome & Guest of Honour",
         description: "Dr. Usman Zafar received a Red Carpet Welcome as the Guest of Honour after securing $50 million in funding to support the launch of a global, family-friendly OTT platform. The ceremony took place at Dusit Thani Dubai in March 2025, recognising his key role in structuring the investment.",
-        image: "https://i.postimg.cc/Vv5rSSB3/image.png"
+        image: "/images/Vv5rSSB3.webp"
     },
     {
         title: "UAE–China Chamber of Commerce – AI & FinTech Forum Panelist",
         description: "Dr. Usman participated as a panelist at the Artificial Intelligence FinTech Forum, discussing Regulatory Frameworks for Inclusive FinTech: Balancing Innovation and Protection. He highlighted policy approaches enabling innovation while ensuring consumer trust.",
-        image: "https://i.postimg.cc/MKMfqQGv/image.png"
+        image: "/images/MKMfqQGv.webp"
     },
     {
         title: "Innovation Provider of the Year – UAE & Venezuela Joint Ceremony",
         description: "Dr. Usman received the Innovation Provider of the Year Award for World Business Hub (WBH), presented by H.E. Sheikh Isa Al-Muallah and the Ambassador of Venezuela. The award recognised his contributions to innovation and market expansion initiatives.",
-        image: "https://i.postimg.cc/63pTS7SW/image.png"
+        image: "/images/63pTS7SW.webp"
     },
     {
         title: "Kenya Delegations – Smart Cities, Digital Transformation & National Projects",
         description: "During his official visits to Kenya, Dr. Usman delivered keynote briefings to government leaders, universities, and county officials on Smart Cities frameworks, national infrastructure planning, blockchain centres of excellence, and multi-million-dollar development projects. His engagements included collaborations with KCA University, Murang’a County, Nairobi Governor’s Office, and national strategic programmes.",
-        image: "https://i.postimg.cc/4yh4kp1J/image.png"
+        image: "/images/4yh4kp1J.webp"
     },
     {
         title: "Future IT Summit",
         description: "Dr. Usman Zafar was honoured to Chair the Panel discussion at Future IT Summit to talk about “GCC Organizations’ Digital Transformation Readiness Roadmap and How prepared are we?” at Burj Al Arab.",
-        image: "https://i.postimg.cc/tRLW15wv/image.png"
+        image: "/images/tRLW15wv.webp"
     },
     {
         title: "3rd Government Organisation Websites Global Competitiveness Strategy Development Conference",
         description: "Dr. Usman Zafar presenting “Technology, Innovation and Lateral Thinking for Web Services” and leading the panel discussion “Use of Social Media for eGovernment Services” during the 3rd GCC Government Organization Websites Global Competitiveness Conference at Radisson SAS Hotel Dubai.",
-        image: "https://i.postimg.cc/cCYK7p2k/image.png"
+        image: "/images/cCYK7p2k.webp"
     },
     {
         title: "2nd Annual Customer Engagement Technology with e-Government Conference",
         description: "Dr. Usman Zafar presenting “e-Government Transformation to Mobile Government: Opportunities & Challenges” as a keynote speaker at CET Middle Conference at the Address Hotel Dubai, UAE.",
-        image: "https://i.postimg.cc/Dw5ScdjG/image.png"
+        image: "/images/Dw5ScdjG.webp"
     },
     {
         title: "Open Data Forum by Emirates ID & United Nations Abu Dhabi",
         description: "Dr. Usman Zafar presenting “Open Data Strategies” as a speaker and moderating the distinguished panelist session during the 1st Open Data Forum organised by Emirates ID & United Nations at Ritz Carlton Hotel, Abu Dhabi, UAE.",
-        image: "https://i.postimg.cc/PxvNTGXj/image.png"
+        image: "/images/PxvNTGXj.webp"
     },
     {
         title: "GCC Fatal and Horrific Accidents Prevention Conference",
         description: "Dr. Usman Zafar presenting “How to Implement Highly Effective Safety Strategies and Initiatives” at the Burj Al Arab Hotel Dubai, UAE.",
-        image: "https://i.postimg.cc/0y5QrKkw/image.png"
+        image: "/images/0y5QrKkw.webp"
     },
     {
         title: "Ajman University International Conference on Trends for Information Technology and Applications",
         description: "Dr. Usman Zafar and Mr. Abdulraheem, IT Director Dubai Courts, jointly presenting the Dubai Courts eNotary Case Study at Ajman University, UAE.",
-        image: "https://i.postimg.cc/76zPjgVp/image.png"
+        image: "/images/76zPjgVp.webp"
     },
     {
         title: "UAE Government e-Services Marketing Strategy Conference – Burj Al Arab",
         description: "Dr. Usman Zafar presenting “Developing e-Government Marketing Capabilities” and leading panel discussions on benchmarking citizen engagement success and failure criteria.",
-        image: "https://i.postimg.cc/k50qN2mj/image.png"
+        image: "/images/k50qN2mj.webp"
     },
     {
         title: "Royal Returns Investment – Grand Inauguration Guest of Honour",
         description: "Dr. Usman Zafar served as Guest of Honour and received the Leading Global Advisor of the Year 2024 award.",
-        image: "https://i.postimg.cc/DypVdSQd/image.png"
+        image: "/images/DypVdSQd.webp"
     },
     {
         title: "Datamatix GITEX Conference – Government Social Media",
         description: "Dr. Usman Zafar presenting “Government Social Media – Global Trends and its Impact”.",
-        image: "https://i.postimg.cc/WzSsS3fR/image.png"
+        image: "/images/WzSsS3fR.webp"
     },
     {
         title: "VVS Estate Academy Launch – Red Carpet Welcome",
         description: "Dr. Usman Zafar participated in the VVS Estate Academy launch and media briefing.",
-        image: "https://i.postimg.cc/TwtQMDP8/image.png"
+        image: "/images/TwtQMDP8.webp"
     },
     {
         title: "HCT Dubai – Future Smart Cities Keynote",
         description: "Dr. Usman Zafar delivered a keynote on Technology Transformation and Future Smart Cities.",
-        image: "https://i.postimg.cc/jjX4P7PS/image.png"
+        image: "/images/jjX4P7PS.webp"
     },
     {
         title: "Smart Government & Smart City Conference – Burj Al Arab",
         description: "Panel discussion with senior ICT and government leaders.",
-        image: "https://i.postimg.cc/rFFVs1Kr/image.png"
+        image: "/images/rFFVs1Kr.webp"
     },
     {
         title: "eGovernment Programme in Judicial Legislation, e-Notary & e-Justice",
         description: "Dr. Usman Zafar presenting “Key Challenges in eCourts Systems”.",
-        image: "https://i.postimg.cc/bvb8WLBP/image.png"
+        image: "/images/bvb8WLBP.webp"
     },
     {
         title: "Datamatix GITEX Conference – Web 2.0 & Semantic Web 3.0",
         description: "",
-        image: "https://i.postimg.cc/3J59MY8J/image.png"
+        image: "/images/3J59MY8J.webp"
     },
     {
         title: "Launch of Properties Guild with Taqnyah",
         description: "",
-        image: "https://i.postimg.cc/C5rWzfQL/image.png"
+        image: "/images/C5rWzfQL.webp"
     },
     {
         title: "17th GCC e-Government and e-Services Conference",
         description: "",
-        image: "https://i.postimg.cc/023TvDSB/image.png"
+        image: "/images/023TvDSB.webp"
     },
     {
         title: "Manipal / IEEE Conference on Technology Management",
         description: "",
-        image: "https://i.postimg.cc/V6YTgRyb/image.png"
+        image: "/images/V6YTgRyb.webp"
     },
     {
         title: "10th GCC Government Excellence Services Conference",
         description: "",
-        image: "https://i.postimg.cc/dVrxKXw2/image.png"
+        image: "/images/dVrxKXw2.webp"
     },
     {
         title: "GCC e-Tourism Development Conference",
         description: "",
-        image: "https://i.postimg.cc/J0spYYp8/image.png"
+        image: "/images/J0spYYp8.webp"
     },
     {
         title: "9th Leading CEO Conference – Burj Al Arab",
         description: "",
-        image: "https://i.postimg.cc/cJTTxGjY/image.png"
+        image: "/images/cJTTxGjY.webp"
     },
     {
         title: "Under Secretaries and Directors Leadership Conference",
         description: "",
-        image: "https://i.postimg.cc/8cfbmJCc/image.png"
+        image: "/images/8cfbmJCc.webp"
     },
     {
         title: "3rd GCC Government Corporate & Media Communication Conference",
         description: "",
-        image: "https://i.postimg.cc/PfBGs11G/image.png"
+        image: "/images/PfBGs11G.webp"
     },
     {
         title: "19th GCC e-Government and e-Services Conference",
         description: "",
-        image: "https://i.postimg.cc/pT4SvthG/image.png"
+        image: "/images/pT4SvthG.webp"
     },
     {
         title: "GCC Government & Private Sector Knowledge Management Conference",
         description: "",
-        image: "https://i.postimg.cc/sDFL0sRD/image.png"
+        image: "/images/sDFL0sRD.webp"
     },
     {
         title: "M-Government Conference Dubai",
         description: "",
-        image: "https://i.postimg.cc/gJCg5qQT/image.png"
+        image: "/images/gJCg5qQT.webp"
     },
     {
         title: "ID World Conference Abu Dhabi",
         description: "",
-        image: "https://i.postimg.cc/MKb9PBDY/image.png"
+        image: "/images/MKb9PBDY.webp"
     },
     {
         title: "Datamatix GITEX Conference – Big Data & Analytics",
         description: "",
-        image: "https://i.postimg.cc/tg7D4MHN/image.png"
+        image: "/images/tg7D4MHN.webp"
     },
     {
         title: "CPI Big Data Symposium",
         description: "",
-        image: "https://i.postimg.cc/jdZzn4cM/image.png"
+        image: "/images/jdZzn4cM.webp"
     },
     {
         title: "Avaya Video Conferencing & Mobility Roadshow",
         description: "",
-        image: "https://i.postimg.cc/Bv1Dy90R/image.png"
+        image: "/images/Bv1Dy90R.webp"
     },
     {
         title: "20th GCC eGovernment & eServices Conference",
         description: "",
-        image: "https://i.postimg.cc/tJDVP93d/image.png"
+        image: "/images/tJDVP93d.webp"
     },
     {
         title: "11th Government & Business Leading CEO Conference",
         description: "",
-        image: "https://i.postimg.cc/9fTRbdP5/image.png"
+        image: "/images/9fTRbdP5.webp"
     },
     {
         title: "6th GCC Smart Government & Cities Portals Conference",
         description: "",
-        image: "https://i.postimg.cc/y6nJLYRN/image.png"
+        image: "/images/y6nJLYRN.webp"
     },
     {
         title: "4th UAE Leading Government Executives Conference",
         description: "",
-        image: "https://i.postimg.cc/W4Mzg2jc/image.png"
+        image: "/images/W4Mzg2jc.webp"
     },
     {
         title: "4th GCC Municipalities & Smart Cities Conference",
         description: "",
-        image: "https://i.postimg.cc/VvNkxnt1/image.png"
+        image: "/images/VvNkxnt1.webp"
     },
     {
         title: "3rd Smart Government & City Conference",
         description: "",
-        image: "https://i.postimg.cc/t464GXsN/image.png"
+        image: "/images/t464GXsN.webp"
     },
     {
         title: "Smart Cities & Smart Governance Conference – Qatar",
         description: "",
-        image: "https://i.postimg.cc/3RtKFNqK/image.png"
+        image: "/images/3RtKFNqK.webp"
     },
     {
         title: "Global Innovation Summit – Jumeirah Beach Hotel",
         description: "",
-        image: "https://i.postimg.cc/TYzT9ZtV/image.png"
+        image: "/images/TYzT9ZtV.webp"
     },
     {
         title: "3rd Annual Critical Communications Conference",
         description: "",
-        image: "https://i.postimg.cc/vTxpxmFk/image.png"
+        image: "/images/vTxpxmFk.webp"
     },
     {
         title: "21st GCC Government & Smart Services Conference",
         description: "",
-        image: "https://i.postimg.cc/WpQ4WF3z/image.png"
+        image: "/images/WpQ4WF3z.webp"
     },
     {
         title: "14th GCC Smart Government Customer Care Excellence Conference",
         description: "",
-        image: "https://i.postimg.cc/gJxY4mbt/image.png"
+        image: "/images/gJxY4mbt.webp"
     },
     {
         title: "5th GCC Government Future Leaders Conference",
         description: "",
-        image: "https://i.postimg.cc/Gp2rhd27/image.png"
+        image: "/images/Gp2rhd27.webp"
     },
     {
         title: "5th GCC Municipalities & Smart Cities Conference",
         description: "",
-        image: "https://i.postimg.cc/RVBBJchp/image.png"
+        image: "/images/RVBBJchp.webp"
     },
     {
         title: "3rd M2M Middle East Forum",
         description: "",
-        image: "https://i.postimg.cc/YCXKPZ3L/image.png"
+        image: "/images/YCXKPZ3L.webp"
     },
     {
         title: "15th GCC Smart Government Customer Care Excellence Conference",
         description: "",
-        image: "https://i.postimg.cc/BvX9fp7v/image.png"
+        image: "/images/BvX9fp7v.webp"
     },
     {
         title: "IQPC Biometric Conference",
         description: "",
-        image: "https://i.postimg.cc/fy71fryL/image.png"
+        image: "/images/fy71fryL.webp"
     },
     {
         title: "6th GCC Smart Municipalities Conference",
         description: "",
-        image: "https://i.postimg.cc/7YVpCdjF/image.png"
+        image: "/images/7YVpCdjF.webp"
     },
     {
         title: "Nationals Working in Private Sector Conference",
         description: "",
-        image: "https://i.postimg.cc/vmpjFs6x/image.png"
+        image: "/images/vmpjFs6x.webp"
     },
     {
         title: "23rd GCC Smart Cities & Smart Government Conference",
         description: "",
-        image: "https://i.postimg.cc/DwNpLT66/image.png"
+        image: "/images/DwNpLT66.webp"
     },
     {
         title: "7th GCC Municipalities & Smart Cities Conference",
         description: "",
-        image: "https://i.postimg.cc/W3L9YwQY/image.png"
+        image: "/images/W3L9YwQY.webp"
     },
     {
         title: "Al Ain SME Expo Forum",
         description: "",
-        image: "https://i.postimg.cc/65jMxXkG/image.png"
+        image: "/images/65jMxXkG.webp"
     },
     {
         title: "CEO Klub Investment Forum Dubai",
         description: "",
-        image: "https://i.postimg.cc/t48D7zCg/image.png"
+        image: "/images/t48D7zCg.webp"
     },
     {
         title: "20th GCC Green HR Management Conference",
         description: "",
-        image: "https://i.postimg.cc/fLfv2n7y/image.png"
+        image: "/images/fLfv2n7y.webp"
     },
     {
         title: "CIO 200 Awards",
         description: "",
-        image: "https://i.postimg.cc/7ZJnvT1g/image.png"
+        image: "/images/7ZJnvT1g.webp"
     },
     {
         title: "Blockchain Investment Conference",
         description: "",
-        image: "https://i.postimg.cc/W38MmmjG/image.png"
+        image: "/images/W38MmmjG.webp"
     },
     {
         title: "24th GCC Smart Cities & Smart Government Conference",
         description: "",
-        image: "https://i.postimg.cc/Hx6y8p4Q/image.png"
+        image: "/images/Hx6y8p4Q.webp"
     },
     {
         title: "5G MENA Conference",
         description: "",
-        image: "https://i.postimg.cc/Nf9HLvyX/image.png"
+        image: "/images/Nf9HLvyX.webp"
     },
     {
         title: "18th GCC HR Transformation Conference",
         description: "",
-        image: "https://i.postimg.cc/6Q07F9PP/image.png"
+        image: "/images/6Q07F9PP.webp"
     },
     {
         title: "17th GCC Customer Care Conference",
         description: "",
-        image: "https://i.postimg.cc/KcV16p06/image.png"
+        image: "/images/KcV16p06.webp"
     },
     {
         title: "Global Online Shopping Portals & GCC Retail Conference",
         description: "",
-        image: "https://i.postimg.cc/GmnH28w5/image.png"
+        image: "/images/GmnH28w5.webp"
     },
     {
         title: "Innovation Conference – Federal Authority of Identity & Citizenship",
         description: "",
-        image: "https://i.postimg.cc/DZ0zD1Lb/image.png"
+        image: "/images/DZ0zD1Lb.webp"
     },
     {
         title: "8th Smart City Expo",
         description: "",
-        image: "https://i.postimg.cc/mZ0QYrWp/image.png"
+        image: "/images/mZ0QYrWp.webp"
     },
     {
         title: "26th GCC Smart Government & Smart City Conference",
         description: "",
-        image: "https://i.postimg.cc/nrG50y23/image.png"
+        image: "/images/nrG50y23.webp"
     },
     {
         title: "25th GCC Smart Government & Smart Cities Conference",
         description: "",
-        image: "https://i.postimg.cc/s2GNtQKH/image.png"
+        image: "/images/s2GNtQKH.webp"
     },
     {
         title: "17th GCC Human Resources Conference",
         description: "",
-        image: "https://i.postimg.cc/Jn1jjSyX/image.png"
+        image: "/images/Jn1jjSyX.webp"
     }
 ];
 
@@ -371,7 +371,7 @@ const KeynotesListing: React.FC = () => {
             <section className="relative w-full h-[60vh] min-h-[500px] flex items-end justify-start overflow-hidden">
                 {/* Background Image */}
                 <img 
-                    src="https://i.postimg.cc/gJCg5qQT/image.png" 
+                    src="/images/gJCg5qQT.webp" 
                     alt="Keynote Stage" 
                     className="absolute inset-0 w-full h-full object-cover z-0"
                 />

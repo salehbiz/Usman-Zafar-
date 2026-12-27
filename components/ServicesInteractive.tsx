@@ -7,28 +7,28 @@ const SERVICES = [
     id: 1,
     title: "Board Advisory & Market Acceleration",
     description: "Strategic guidance for board decisions and accelerated market entry with proven methodologies.",
-    image: "https://i.postimg.cc/zvW2Sh8H/image.png",
+    image: "/images/zvW2Sh8H.webp",
     path: "/pages/board-advisory-market-acceleration"
   },
   {
     id: 2,
     title: "Smart Cities Strategic Advisory",
     description: "Comprehensive urban planning and smart infrastructure development consulting.",
-    image: "https://i.postimg.cc/0QKVPSMg/image.png",
+    image: "/images/0QKVPSMg.webp",
     path: "/pages/smart-cities-strategic-advisory"
   },
   {
     id: 3,
     title: "Artificial Intelligence Advisory",
     description: "Expert AI strategy development and implementation guidance for transformation.",
-    image: "https://i.postimg.cc/SKJrf9fP/image.png",
+    image: "/images/SKJrf9fP.webp",
     path: "/pages/artificial-intelligence-advisory"
   },
   {
     id: 4,
     title: "Keynotes & Public Speaking",
     description: "Inspiring presentations and thought leadership on emerging technologies and trends.",
-    image: "https://i.postimg.cc/MGM7QSWK/image.png",
+    image: "/images/MGM7QSWK.webp",
     path: "/pages/keynotes-public-speaking"
   },
   {

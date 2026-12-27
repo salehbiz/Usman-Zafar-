@@ -5,7 +5,7 @@ const content = {
   id: 'essential-market-entry',
   title: 'Essential Market Entry Advisory',
   subtitle: 'Light-touch board-level support for companies entering a new market. Ideal for early-stage firms needing structured market entry and initial network access.',
-  heroImage: 'https://i.postimg.cc/ZR8ZnKK5/image.png',
+  heroImage: '/images/ZR8ZnKK5.webp',
   sections: [
     {
       title: 'Engagement Fee',

@@ -4,15 +4,15 @@ import { Link } from 'react-router-dom';
 import { ServicePageContent } from '../types';
 import { SERVICES } from '../constants';
 
-// Replace these with your direct image links (postimg/postimage direct URL)
+// Images are self-hosted under /public/images.
 const HERO_IMAGES: Record<string, string> = {
-  'board-advisory-market-acceleration': "https://i.postimg.cc/tJQsKHT7/image.png",
-  'smart-cities-strategic-advisory': "https://i.postimg.cc/xCHCyFR2/image.png",
-  'artificial-intelligence-advisory': "https://i.postimg.cc/QdydLrYC/image.png",
-  'keynotes-public-speaking': "https://i.postimg.cc/28HzvDDx/image.png",
-  'academic-advisory-accreditation': "https://i.postimg.cc/4xDRb4F7/image.png",
-  'fund-raising-services': "https://i.postimg.cc/YS6Z66WX/image.png",
-  'executive-training-coaching': "https://i.postimg.cc/C5QQhJ3Z/image.png",
+  'board-advisory-market-acceleration': "/images/tJQsKHT7.webp",
+  'smart-cities-strategic-advisory': "/images/xCHCyFR2.webp",
+  'artificial-intelligence-advisory': "/images/QdydLrYC.webp",
+  'keynotes-public-speaking': "/images/28HzvDDx.webp",
+  'academic-advisory-accreditation': "/images/4xDRb4F7.webp",
+  'fund-raising-services': "/images/YS6Z66WX.webp",
+  'executive-training-coaching': "/images/C5QQhJ3Z.webp",
 };
 
 const DEFAULT_HERO_IMAGE = "PASTE_IMAGE_LINK_HERE";

@@ -5,7 +5,7 @@ const content = {
   id: 'premium-strategic-advisory',
   title: 'Premium Strategic Advisory',
   subtitle: 'High-impact advisory for growth-stage companies requiring C-level access and execution oversight.',
-  heroImage: 'https://i.postimg.cc/wxhqwFzV/image.png',
+  heroImage: '/images/wxhqwFzV.webp',
   sections: [
     {
       title: 'Engagement Fee',

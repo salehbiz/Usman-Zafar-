@@ -5,7 +5,7 @@ const content = {
   id: 'growth-acceleration',
   title: 'Growth Acceleration Advisory',
   subtitle: 'Mid-tier support for scaling companies with deeper market access and structured execution.',
-  heroImage: 'https://i.postimg.cc/QCLMHy3J/image.png',
+  heroImage: '/images/QCLMHy3J.webp',
   sections: [
     {
       title: 'Engagement Fee',
