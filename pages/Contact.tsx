@@ -15,18 +15,9 @@ const Contact: React.FC = () => {
     <div className="bg-[#F6F5EF] min-h-screen pt-32 pb-24 px-6 md:px-12 font-sans text-[#124442] selection:bg-[#C8F16B] selection:text-[#0B1F1C]">
       <div className="max-w-[1200px] mx-auto text-center">
         
-        {/* Hero Pill */}
-        <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#C8F16B] text-[#124442] text-xs font-bold uppercase tracking-widest mb-8 animate-fade-in shadow-md">
-           <span className="relative flex h-2 w-2">
-              <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#124442] opacity-75"></span>
-              <span className="relative inline-flex rounded-full h-2 w-2 bg-[#124442]"></span>
-            </span>
-           Limited Spots Available
-        </div>
-
         {/* Headlines */}
         <h1 className="text-5xl md:text-7xl font-bold mb-6 tracking-tight leading-[1.1] animate-slide-up-fade">
-           Ready to Transform <br/> Your Business?
+           Discuss Your Board or <br/> Market-Entry Plans
         </h1>
         <p className="text-xl text-[#124442]/70 max-w-2xl mx-auto mb-16 font-light animate-slide-up-fade" style={{ animationDelay: '0.1s' }}>
            Book a 30-minute strategic call with Dr. Usman Zafar to discuss your market entry, board or growth plans.
@@ -62,7 +53,7 @@ const Contact: React.FC = () => {
               <div className="w-12 h-12 rounded-xl bg-[#C8F16B] flex items-center justify-center text-[#124442] mb-6 shadow-lg shadow-[#C8F16B]/20 shrink-0">
                  <Zap size={24} />
               </div>
-              <h3 className="text-white text-xl font-bold mb-3">Instant Results</h3>
+              <h3 className="text-white text-xl font-bold mb-3">Clear Next Steps</h3>
               <p className="text-[#F6F5EF]/70 leading-relaxed text-sm">
                  Walk away with a clear roadmap and next steps for immediate implementation.
               </p>
