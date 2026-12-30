@@ -50,6 +50,16 @@ const Footer: React.FC = () => {
                   <a key={label} href={href} target="_blank" rel="noopener me" aria-label={label} title={label} className="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center text-white/60 hover:text-[#C8F16B] hover:border-[#C8F16B] transition-all">{icon}</a>
                 ))}
             </div>
+            <div className="flex flex-wrap gap-2 pt-1" aria-label="Verified identifiers">
+              <a href="https://orcid.org/0009-0009-7695-615X" target="_blank" rel="noopener me" title="ORCID iD 0009-0009-7695-615X" className="inline-flex items-center gap-2 rounded-full border border-white/10 pl-1.5 pr-3 py-1.5 text-xs text-white/60 hover:text-[#C8F16B] hover:border-[#C8F16B] transition-all">
+                <svg width="18" height="18" viewBox="0 0 256 256" aria-hidden="true"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><g fill="#fff"><rect x="70" y="105" width="20" height="95"/><circle cx="80" cy="73" r="13"/><path d="M112 105h42c40 0 57 28 57 47.5 0 21-16.5 47.5-56.5 47.5H112zm20 77h21.5c30.5 0 37.5-23 37.5-29.5 0-11-7-29.5-37-29.5h-22z"/></g></svg>
+                ORCID 0009-0009-7695-615X
+              </a>
+              <a href="https://www.wikidata.org/wiki/Q143306185" target="_blank" rel="noopener me" title="Wikidata Q143306185" className="inline-flex items-center gap-2 rounded-full border border-white/10 pl-2 pr-3 py-1.5 text-xs text-white/60 hover:text-[#C8F16B] hover:border-[#C8F16B] transition-all">
+                <svg width="20" height="12" viewBox="0 0 30 18" aria-hidden="true"><g><rect x="0" y="0" width="2.5" height="18" fill="#990000"/><rect x="4" y="0" width="2.5" height="18" fill="#990000"/><rect x="8" y="0" width="5" height="18" fill="#339966"/><rect x="15" y="0" width="5" height="18" fill="#339966"/><rect x="22" y="0" width="2.5" height="18" fill="#006699"/><rect x="26" y="0" width="1.5" height="18" fill="#006699"/><rect x="28.5" y="0" width="1.5" height="18" fill="#006699"/></g></svg>
+                Wikidata Q143306185
+              </a>
+            </div>
           </div>
 
           {/* Links Column 1 */}
