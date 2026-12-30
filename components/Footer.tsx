@@ -1,10 +1,26 @@
 import React from 'react';
-import { Linkedin, Youtube, ArrowUpRight } from 'lucide-react';
+import { Linkedin, Youtube, Facebook, Instagram, ArrowUpRight } from 'lucide-react';
 import { Link, useLocation } from 'react-router-dom';
 import NewsletterSignup from './NewsletterSignup';
 
+const XIcon = () => (
+  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+);
+const TikTokIcon = () => (
+  <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1.04-.1z"/></svg>
+);
+
+const SOCIALS = [
+  { label: 'LinkedIn', href: 'https://www.linkedin.com/in/drusmanzafar', icon: <Linkedin size={18}/> },
+  { label: 'YouTube', href: 'https://www.youtube.com/@drusmansofficial', icon: <Youtube size={18}/> },
+  { label: 'Instagram', href: 'https://www.instagram.com/dr_usmanzafar', icon: <Instagram size={18}/> },
+  { label: 'Facebook', href: 'https://www.facebook.com/usman.zafar.54966', icon: <Facebook size={18}/> },
+  { label: 'X', href: 'https://x.com/drusmanzafar', icon: <XIcon/> },
+  { label: 'TikTok', href: 'https://www.tiktok.com/@usmanzafar583', icon: <TikTokIcon/> },
+];
+
+
 const Footer: React.FC = () => {
-  const year = new Date().getFullYear();
   const { pathname } = useLocation();
   // Pages that already show their own sign-up box
   const hasOwnSignup = /^\/(execution-brief|newsletter|books\/|blogs($|\/)|insights($|\/))/.test(pathname);
@@ -29,9 +45,10 @@ const Footer: React.FC = () => {
             <p className="text-[#F3F6F4]/60 leading-relaxed max-w-xs font-light">
               Board advisor and C-level market accelerator helping companies, investors and governments enter new markets and grow worldwide.
             </p>
-            <div className="flex gap-4 pt-4">
-                <a href="https://www.linkedin.com/in/drusmanzafar" target="_blank" rel="noopener me" aria-label="LinkedIn" className="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center text-white/60 hover:text-[#C8F16B] hover:border-[#C8F16B] transition-all"><Linkedin size={18}/></a>
-                <a href="https://www.youtube.com/@drusmansofficial" target="_blank" rel="noopener me" aria-label="YouTube" className="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center text-white/60 hover:text-[#C8F16B] hover:border-[#C8F16B] transition-all"><Youtube size={18}/></a>
+            <div className="flex flex-wrap gap-3 pt-4">
+                {SOCIALS.map(({ href, label, icon }) => (
+                  <a key={label} href={href} target="_blank" rel="noopener me" aria-label={label} title={label} className="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center text-white/60 hover:text-[#C8F16B] hover:border-[#C8F16B] transition-all">{icon}</a>
+                ))}
             </div>
           </div>
 
@@ -86,9 +103,8 @@ const Footer: React.FC = () => {
 
         </div>
 
-        <div className="max-w-[1400px] mx-auto pt-16 border-t border-white/5 flex flex-col md:flex-row justify-between items-center text-xs text-[#F3F6F4]/30 mt-12 relative z-10 font-medium tracking-wide">
-          <p>© {year} Dr. Usman Zafar. All rights reserved.</p>
-          <div className="flex gap-8 mt-4 md:mt-0">
+        <div className="max-w-[1400px] mx-auto pt-16 border-t border-white/5 flex flex-col md:flex-row justify-center md:justify-end items-center text-xs text-[#F3F6F4]/30 mt-12 relative z-10 font-medium tracking-wide">
+          <div className="flex gap-8">
             <Link to="/contact" className="hover:text-white transition-colors">Contact</Link>
             <Link to="/about" className="hover:text-white transition-colors">About</Link>
           </div>
