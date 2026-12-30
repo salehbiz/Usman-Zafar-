@@ -21,7 +21,6 @@ const SOCIALS = [
 
 
 const Footer: React.FC = () => {
-  const year = new Date().getFullYear();
   const { pathname } = useLocation();
   // Pages that already show their own sign-up box
   const hasOwnSignup = /^\/(execution-brief|newsletter|books\/|blogs($|\/)|insights($|\/))/.test(pathname);
@@ -104,9 +103,8 @@ const Footer: React.FC = () => {
 
         </div>
 
-        <div className="max-w-[1400px] mx-auto pt-16 border-t border-white/5 flex flex-col md:flex-row justify-between items-center text-xs text-[#F3F6F4]/30 mt-12 relative z-10 font-medium tracking-wide">
-          <p>© {year} Dr. Usman Zafar. All rights reserved.</p>
-          <div className="flex gap-8 mt-4 md:mt-0">
+        <div className="max-w-[1400px] mx-auto pt-16 border-t border-white/5 flex flex-col md:flex-row justify-center md:justify-end items-center text-xs text-[#F3F6F4]/30 mt-12 relative z-10 font-medium tracking-wide">
+          <div className="flex gap-8">
             <Link to="/contact" className="hover:text-white transition-colors">Contact</Link>
             <Link to="/about" className="hover:text-white transition-colors">About</Link>
           </div>
