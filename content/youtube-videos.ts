@@ -4,6 +4,15 @@ import { YouTubeVideo } from '../types';
 // To add a new video, put it at the top with its YouTube ID, title, date and a one-line description.
 export const YOUTUBE_VIDEOS: YouTubeVideo[] = [
   {
+    "id": "v-0",
+    "youtubeId": "lThkGax-rMc",
+    "title": "Who Owns Your City's Data? (Hint: Not the City)",
+    "description": "Cities deploy sensors, Wi-Fi and platforms without securing who owns the data they produce.",
+    "category": "Digital Sovereignty & Security",
+    "publishDate": "Dec 30, 2026",
+    "duration": "9:44"
+  },
+  {
     "id": "v-1",
     "youtubeId": "6YuxSy3i_wo",
     "title": "Why 75% of Smart Transport Projects Fail (It's Not the Technology)",
@@ -75,15 +84,6 @@ export const YOUTUBE_VIDEOS: YouTubeVideo[] = [
     "category": "Smart Cities",
     "publishDate": "Nov 19, 2026",
     "duration": "10:52"
-  },
-  {
-    "id": "v-9",
-    "youtubeId": "ILzFwGGfe-s",
-    "title": "Big Tech Is Keeping Your City's Data. Here's How to Stop It",
-    "description": "Cities deploy sensors, Wi-Fi and platforms without securing who owns the data. Using the U.S.",
-    "category": "Digital Sovereignty & Security",
-    "publishDate": "Nov 16, 2026",
-    "duration": "9:44"
   },
   {
     "id": "v-10",
