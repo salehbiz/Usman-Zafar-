@@ -63,6 +63,53 @@ const SMART_CITY_FAIL: ArticleItem = {
 <p>The cities of tomorrow are being built today. The decisions being made right now will shape urban life for the next 30 years. That is worth getting right.</p>`,
 };
 
+const EDITION_04: ArticleItem = {
+  id: 'li-2027-01-execution-brief-04',
+  slug: 'the-city-gets-a-dashboard-the-vendor-gets-the-city',
+  title: 'The City Gets a Dashboard. The Vendor Gets the City.',
+  category: 'The Execution Brief',
+  date: 'January 2, 2027',
+  readTime: '4 min read',
+  image: '/blogs/execution-brief-04-city-data-vendor.webp',
+  excerpt: 'Who owns smart city data once it is collected? In most contracts, not the city. Three questions to put to your board before you sign.',
+  author: 'Dr. Usman Zafar',
+  tags: ['The Execution Brief', 'Smart Cities', 'Digital Sovereignty'],
+  link: 'https://www.linkedin.com/pulse/city-gets-dashboard-vendor-dr-usman-zafar-gpghf/',
+  content: `<p class="lead">One idea, three questions for your next board meeting, and the gaps I see when strategy meets reality.</p>
+
+<h2>The idea</h2>
+<p>Smart city budgets are growing fast. The market is projected to reach close to two trillion dollars by 2030, and most of that money goes to private technology companies that build, run and often own the systems behind a modern city.</p>
+<p>Every one of those systems produces data. Movement patterns. Energy use by household. Emergency response times by neighbourhood. Vehicle flow by hour and by route.</p>
+<p>So here is the question every city leader should ask before signing: who owns that data once it is collected?</p>
+<p>In most contracts I have reviewed, the honest answer is: not the city.</p>
+<p>The city keeps access rights. It can see its own data on a dashboard. The vendor keeps processing rights, analytical rights and often the intellectual property in the insights. Access means you can look. Processing means someone else decides.</p>
+<p class="callout">The platform is not the product. The data is the product.</p>
+
+<h2>Where the gaps are</h2>
+<ol>
+<li><strong>Contracts only cover the first layer.</strong> Procurement teams negotiate operational data, the raw feeds from sensors and cameras. The real value sits in the third layer: the long-term intelligence on how the city works. That layer is usually owned or co-owned by the vendor through intellectual property clauses nobody read.</li>
+<li><strong>Local storage is not sovereignty.</strong> Several cities now say, correctly, that their data sits in municipal data centers. The more important questions are who holds the encryption keys, who has remote access, and what telemetry flows back to the vendor during normal operations.</li>
+<li><strong>Nobody defined ownership before the first meeting.</strong> The US Government Accountability Office found in 2025 that procurement officials often lack the expertise to define data ownership in these contracts. If a city cannot define it before the vendor arrives, the vendor defines it instead.</li>
+</ol>
+<p>The cities getting this right, particularly in Europe under GAIA-X, are designing for exit from day one: open standards, portable data, no lock-in.</p>
+
+<h2>Three questions for your next board meeting</h2>
+<p class="callout"><strong>1. Ownership.</strong> Who owns the insights and models built from our data, not just the raw data? Show me the clause.</p>
+<p class="callout"><strong>2. Exit.</strong> If we changed vendors next year, could we take our data, models and analytics with us without interrupting service? How long would it take?</p>
+<p class="callout"><strong>3. Audit.</strong> Do we have an independent right to audit how our data is used, stored and accessed, including remote access and telemetry?</p>
+<p>Sovereignty before specifications. Not after the contract is signed.</p>
+<p>The cities that define data ownership before they define the technology will govern their platforms. The rest will spend the next decade negotiating to get back what they already gave away.</p>
+<p>One question for you: which of these three would your organisation struggle to answer today? <a href="https://www.linkedin.com/pulse/city-gets-dashboard-vendor-dr-usman-zafar-gpghf/" target="_blank" rel="noopener">Tell me in the comments on LinkedIn</a>. I read every one.</p>
+
+<h2>Go deeper</h2>
+<ul>
+<li>Full breakdown on YouTube: <a href="https://youtu.be/lThkGax-rMc" target="_blank" rel="noopener">Who Owns Your City's Data? (Hint: Not the City)</a></li>
+<li>Heading into a smart city or AI procurement? <a href="/contact">Book a strategic consultation</a>.</li>
+<li>New this week: my fourth book, <a href="/books/the-wisdom-series">The Wisdom Series</a>, is out now on Amazon.</li>
+</ul>
+<p><em>Sources: smart city market projection, US GAO 2025 assessment of smart city technology, and GAIA-X examples as covered in my 30 December video.</em></p>`,
+};
+
 const EDITION_03: ArticleItem = {
   id: 'li-2026-12-execution-brief-03',
   slug: 'the-2027-board-agenda',
@@ -222,4 +269,4 @@ const EDITION_01: ArticleItem = {
 </ul>`,
 };
 
-export const LINKEDIN_ARTICLES: ArticleItem[] = [EDITION_03, EDITION_02, EDITION_01, SMART_CITY_FAIL];
+export const LINKEDIN_ARTICLES: ArticleItem[] = [EDITION_04, EDITION_03, EDITION_02, EDITION_01, SMART_CITY_FAIL];
